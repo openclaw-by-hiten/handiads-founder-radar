@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:53:11.172Z",
+  "generatedAt": "2026-11-30T03:11:14.815Z",
   "timezone": "Asia/Kolkata",
   "status": "multi-source-fetched-needs-human-verification",
   "searchedFeeds": 72,
@@ -8,12 +8,12 @@
     "trustedRssFeeds": 8,
     "gdeltQueries": 6,
     "googleBackupFeeds": 11,
-    "fetchedSignals": 902,
-    "uniqueSignals": 784,
-    "recentSignals": 542,
-    "candidatePagesQueued": 389,
-    "candidatePagesVerified": 48,
-    "finalItems": 4,
+    "fetchedSignals": 873,
+    "uniqueSignals": 760,
+    "recentSignals": 538,
+    "candidatePagesQueued": 394,
+    "candidatePagesVerified": 47,
+    "finalItems": 3,
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
   },
@@ -78,7 +78,7 @@
       "fetched": 13,
       "candidates": 4,
       "verified": 2,
-      "final": 1,
+      "final": 0,
       "error": ""
     },
     {
@@ -95,7 +95,7 @@
       "type": "html",
       "fetched": 20,
       "candidates": 11,
-      "verified": 0,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -383,7 +383,7 @@
       "type": "html",
       "fetched": 9,
       "candidates": 6,
-      "verified": 3,
+      "verified": 2,
       "final": 0,
       "error": ""
     },
@@ -534,11 +534,11 @@
     {
       "name": "MarTech",
       "type": "rss",
-      "fetched": 10,
+      "fetched": 0,
       "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": ""
+      "error": "MarTech failed with 429"
     },
     {
       "name": "GDELT Global News",
@@ -570,7 +570,7 @@
     {
       "name": "Google Backup - Gujarat events and investor networking",
       "type": "rss",
-      "fetched": 15,
+      "fetched": 17,
       "candidates": 0,
       "verified": 0,
       "final": 0,
@@ -580,8 +580,8 @@
       "name": "Google Backup - India founder programs with applications",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -607,7 +607,7 @@
       "name": "Google Backup - Startup grants and accelerators near India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 7,
+      "candidates": 5,
       "verified": 4,
       "final": 2,
       "error": ""
@@ -616,7 +616,7 @@
       "name": "Google Backup - MNC startup credits and founder programs",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 2,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -624,8 +624,8 @@
     {
       "name": "Google Backup - Google AI startup events India",
       "type": "rss",
-      "fetched": 20,
-      "candidates": 1,
+      "fetched": 19,
+      "candidates": 2,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -634,7 +634,7 @@
       "name": "Google Backup - Ad tech and performance marketing intelligence",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
+      "candidates": 5,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -652,7 +652,7 @@
       "name": "Google Backup - Top MNC Startup Events",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 4,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -723,49 +723,13 @@
     {
       "name": "India AI Events",
       "error": "India AI Events failed with 403"
+    },
+    {
+      "name": "MarTech",
+      "error": "MarTech failed with 429"
     }
   ],
   "items": [
-    {
-      "title": "AI & ML 5 new ways Google is advancing sustainable innovation in India Posted by Vrushali Gaud",
-      "summary": "Google is advancing five new sustainability initiatives in India, leveraging digital innovation and AI to deliver tangible climate solutions across agriculture, clean energy, and green workforce development.",
-      "source": "Google for Startups Immersion",
-      "sourceUrl": "https://blog.google/intl/en-in/company-news/5-new-ways-google-is-advancing-sustainable-innovation-in-india/",
-      "date": "Recent",
-      "location": "India",
-      "sourceType": "Official",
-      "id": "ai-ml-5-new-ways-google-is-advancing-sustainable-innovation-in-india-posted-by-v",
-      "tags": [
-        "ai",
-        "market",
-        "founder"
-      ],
-      "sponsorship": "No sponsorship found in headline or snippet.",
-      "distanceFromIndia": "near",
-      "airTravel": "unknown",
-      "influencerValue": "high",
-      "authenticity": "Official source scan. Verify exact eligibility and dates before applying.",
-      "fit": "High fit",
-      "why": "This may reveal a market, partnership, or founder network that HandiAds can use for growth.",
-      "cost": "No sponsorship found in headline or snippet.",
-      "nextMoves": [
-        "Open the source and verify the official application page.",
-        "Prepare an AI and performance marketing partnership angle for HandiAds.",
-        "Save the lead if it can create meetings, content, or revenue."
-      ],
-      "priority": {
-        "score": 93,
-        "reasons": [
-          "Top-Tier Ecosystem / Sponsored Priority",
-          "Rank 2: Near India / Low Travel Cost Location (+30)",
-          "Founder and business growth relevance",
-          "Strong influencer and networking value",
-          "AI relevance for HandiAds positioning",
-          "Official source"
-        ],
-        "label": "Priority 1"
-      }
-    },
     {
       "title": "GITEX GLOBAL 2026 Brings 6,000 Exhibitors to Dubai With a New AI Summit - أراجيك - Arageek",
       "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
@@ -808,10 +772,10 @@
       }
     },
     {
-      "title": "Lululemon founder stuns audience at a women’s leadership conference, saying men bring brides from Thailand because women wait too long to have children - AOL.ca",
+      "title": "Lululemon founder stuns audience at a women’s leadership conference, saying men bring brides from Thailand because women wait too long to have children - AOL.com",
       "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "source": "Google Backup - Startup grants and accelerators near India",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU5FdEppRF81UzRDMG5RTzRldmVIc010OU9xaUYzMzNyVWlnWENYakd5OEluY3dPWDNTWHVGS3VIcHFuNkhwaHJyZThKZ1FvczNZR0xJTmNKLTNpYnJLOTQ4YnRtWk1vMVlUTUJVZGd2MzRveUs1XzVxWmZWNE1icEtLUUxLamEx?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSjZaOGhxVHk0RVY2MDM0SWQyZzBFa000alZKWnRNNzVlYTJtYm1ZUlJiOUFMOW1hWnAwcmNUMDVaZWhtQlo3d1lvSHNLSlRXY1h3SGJGajlsR2hWTkc0dG1rWlZLSnBlZ09QT0tKLW92RWc2cUktMlc0eEt6YlBtbTZ6UjJPV19rRUE?oc=5&hl=en-US&gl=US&ceid=US:en",
       "date": "Thu, 26 Nov 2026 13:45:24 GMT",
       "location": "Global",
       "sourceType": "Aggregator Backup",
