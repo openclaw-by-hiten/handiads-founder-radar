@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:11:14.815Z",
+  "generatedAt": "2026-12-01T10:27:06.139Z",
   "timezone": "Asia/Kolkata",
   "status": "multi-source-fetched-needs-human-verification",
   "searchedFeeds": 72,
@@ -8,12 +8,12 @@
     "trustedRssFeeds": 8,
     "gdeltQueries": 6,
     "googleBackupFeeds": 11,
-    "fetchedSignals": 873,
-    "uniqueSignals": 760,
-    "recentSignals": 538,
-    "candidatePagesQueued": 394,
-    "candidatePagesVerified": 47,
-    "finalItems": 3,
+    "fetchedSignals": 854,
+    "uniqueSignals": 747,
+    "recentSignals": 519,
+    "candidatePagesQueued": 367,
+    "candidatePagesVerified": 40,
+    "finalItems": 2,
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
   },
@@ -77,7 +77,7 @@
       "type": "html",
       "fetched": 13,
       "candidates": 4,
-      "verified": 2,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -95,7 +95,7 @@
       "type": "html",
       "fetched": 20,
       "candidates": 11,
-      "verified": 1,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -201,11 +201,11 @@
     {
       "name": "JETRO Startups",
       "type": "html",
-      "fetched": 20,
-      "candidates": 18,
+      "fetched": 0,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": ""
+      "error": "JETRO Startups failed with 403"
     },
     {
       "name": "Global AI Summit",
@@ -363,27 +363,27 @@
     {
       "name": "LinkedIn Marketing Events",
       "type": "html",
-      "fetched": 20,
-      "candidates": 16,
-      "verified": 3,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "LinkedIn Pressroom",
-      "type": "html",
       "fetched": 0,
       "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": "LinkedIn Pressroom failed with 403"
+      "error": "LinkedIn Marketing Events failed with 502"
+    },
+    {
+      "name": "LinkedIn Pressroom",
+      "type": "html",
+      "fetched": 10,
+      "candidates": 9,
+      "verified": 1,
+      "final": 0,
+      "error": ""
     },
     {
       "name": "US AI.gov",
       "type": "html",
       "fetched": 9,
       "candidates": 6,
-      "verified": 2,
+      "verified": 3,
       "final": 0,
       "error": ""
     },
@@ -391,7 +391,7 @@
       "name": "NIST Events Calendar",
       "type": "html",
       "fetched": 20,
-      "candidates": 18,
+      "candidates": 19,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -463,16 +463,16 @@
       "name": "Techmeme Events",
       "type": "html",
       "fetched": 60,
-      "candidates": 23,
-      "verified": 21,
-      "final": 0,
+      "candidates": 21,
+      "verified": 19,
+      "final": 1,
       "error": ""
     },
     {
       "name": "Meta Newsroom Feed",
       "type": "rss",
       "fetched": 10,
-      "candidates": 1,
+      "candidates": 2,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -534,11 +534,11 @@
     {
       "name": "MarTech",
       "type": "rss",
-      "fetched": 0,
+      "fetched": 10,
       "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": "MarTech failed with 429"
+      "error": ""
     },
     {
       "name": "GDELT Global News",
@@ -571,7 +571,7 @@
       "name": "Google Backup - Gujarat events and investor networking",
       "type": "rss",
       "fetched": 17,
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -580,8 +580,8 @@
       "name": "Google Backup - India founder programs with applications",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
-      "verified": 1,
+      "candidates": 2,
+      "verified": 2,
       "final": 0,
       "error": ""
     },
@@ -589,9 +589,9 @@
       "name": "Google Backup - India AI and startup conferences",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 1,
-      "final": 1,
+      "candidates": 0,
+      "verified": 0,
+      "final": 0,
       "error": ""
     },
     {
@@ -607,16 +607,16 @@
       "name": "Google Backup - Startup grants and accelerators near India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 5,
-      "verified": 4,
-      "final": 2,
+      "candidates": 3,
+      "verified": 2,
+      "final": 1,
       "error": ""
     },
     {
       "name": "Google Backup - MNC startup credits and founder programs",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
+      "candidates": 3,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -624,8 +624,8 @@
     {
       "name": "Google Backup - Google AI startup events India",
       "type": "rss",
-      "fetched": 19,
-      "candidates": 2,
+      "fetched": 20,
+      "candidates": 3,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -643,7 +643,7 @@
       "name": "Google Backup - Global Funded Founder Travel",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -652,7 +652,7 @@
       "name": "Google Backup - Top MNC Startup Events",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -693,6 +693,10 @@
       "error": "Devpost Hackathons failed with 403"
     },
     {
+      "name": "JETRO Startups",
+      "error": "JETRO Startups failed with 403"
+    },
+    {
       "name": "Meta Connect",
       "error": "Meta Connect failed with 400"
     },
@@ -713,8 +717,8 @@
       "error": "Meta Investor Events failed with 403"
     },
     {
-      "name": "LinkedIn Pressroom",
-      "error": "LinkedIn Pressroom failed with 403"
+      "name": "LinkedIn Marketing Events",
+      "error": "LinkedIn Marketing Events failed with 502"
     },
     {
       "name": "European AI Alliance",
@@ -723,22 +727,55 @@
     {
       "name": "India AI Events",
       "error": "India AI Events failed with 403"
-    },
-    {
-      "name": "MarTech",
-      "error": "MarTech failed with 429"
     }
   ],
   "items": [
     {
-      "title": "GITEX GLOBAL 2026 Brings 6,000 Exhibitors to Dubai With a New AI Summit - أراجيك - Arageek",
+      "title": "Jensen Huang testifies before Senate Banking CommitteeWashington, DC",
+      "summary": "Jensen Huang testifies before Senate Banking CommitteeWashington, DC - verified event and founder opportunity.",
+      "source": "Techmeme Events",
+      "sourceUrl": "https://www.techmeme.com/r2/www.techmeme.com_261130_p16_a261130p16-x39fh6hO.htm",
+      "date": "Recent",
+      "location": "Global",
+      "sourceType": "Aggregator Backup",
+      "id": "jensen-huang-testifies-before-senate-banking-committeewashington-dc",
+      "tags": [
+        "market",
+        "founder"
+      ],
+      "sponsorship": "No sponsorship found in headline or snippet.",
+      "distanceFromIndia": "remote",
+      "airTravel": "unknown",
+      "influencerValue": "medium",
+      "authenticity": "Aggregator backup scan. Open and verify the original publisher.",
+      "fit": "Watch",
+      "why": "This may reveal a market, partnership, or founder network that HandiAds can use for growth.",
+      "cost": "No sponsorship found in headline or snippet.",
+      "nextMoves": [
+        "Open the source and verify the official application page.",
+        "Save the lead if it can create meetings, content, or revenue."
+      ],
+      "priority": {
+        "score": 80,
+        "reasons": [
+          "VIP / Celebrity Star-Power Detected",
+          "Global Networking Opportunity (+10)",
+          "Rank 3: Executive Leadership / C-Suite / Head of State Detected (+25)",
+          "Founder and business growth relevance",
+          "Techmeme curated event"
+        ],
+        "label": "Priority 1"
+      }
+    },
+    {
+      "title": "Georgia's GITA signs startup pact with Dubai incubator NQUBATOR - Dealroom",
       "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "source": "Google Backup - Startup grants and accelerators near India",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQWtDV1RGNlBocXZtNmdkbmVaVmtjbHpCWUJUdEk5Z1E4S2JEUFFaSURxdVI4ZWVpUGFfOGZsZWNpdjI5ZWIzODVFZXhPQXplY1lvQ0s3ZFZWN2U0bkRQSnE0b3JhUXdIQkNzLTBmUTdxcVVBck5FMzdxM3BZZ3o3SWo0Z2lnY2dmZFp0cF9wZ01BbFNIWVIzaGJTc21GQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "date": "Thu, 26 Nov 2026 17:01:04 GMT",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTFJfZGxOVU9pQ0MwRnNHc1VvS3NGRmZLMGF5dEVNWllxb1M0YnFXcUNCTjF6czdEaGFwM3diaHE2eUZ6YklMdWdmOU9uQ2ZMUFRpa0o3NjNrWk9TSW1UUnlTZ0FaX1dzNHgwaWpjdnB3TkE1ei1CX1lnU05QRlVXTEgtQlR4cXd4YmFVZ01LU0JENFRGSWNmajBKOXJHQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "date": "Mon, 30 Nov 2026 09:46:38 GMT",
       "location": "UAE",
       "sourceType": "Aggregator Backup",
-      "id": "gitex-global-2026-brings-6-000-exhibitors-to-dubai-with-a-new-ai-summit-arageek",
+      "id": "georgia-s-gita-signs-startup-pact-with-dubai-incubator-nqubator-dealroom",
       "tags": [
         "funded",
         "ai",
@@ -760,90 +797,11 @@
         "Save the lead if it can create meetings, content, or revenue."
       ],
       "priority": {
-        "score": 88,
-        "reasons": [
-          "Top-Tier Ecosystem / Sponsored Priority",
-          "Rank 2: Near India / Low Travel Cost Location (+30)",
-          "Founder and business growth relevance",
-          "Sponsored business opportunity",
-          "AI relevance for HandiAds positioning"
-        ],
-        "label": "Priority 1"
-      }
-    },
-    {
-      "title": "Lululemon founder stuns audience at a women’s leadership conference, saying men bring brides from Thailand because women wait too long to have children - AOL.com",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "source": "Google Backup - Startup grants and accelerators near India",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSjZaOGhxVHk0RVY2MDM0SWQyZzBFa000alZKWnRNNzVlYTJtYm1ZUlJiOUFMOW1hWnAwcmNUMDVaZWhtQlo3d1lvSHNLSlRXY1h3SGJGajlsR2hWTkc0dG1rWlZLSnBlZ09QT0tKLW92RWc2cUktMlc0eEt6YlBtbTZ6UjJPV19rRUE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "date": "Thu, 26 Nov 2026 13:45:24 GMT",
-      "location": "Global",
-      "sourceType": "Aggregator Backup",
-      "id": "lululemon-founder-stuns-audience-at-a-women-s-leadership-conference-saying-men-b",
-      "tags": [
-        "funded",
-        "ai",
-        "market",
-        "founder"
-      ],
-      "sponsorship": "Possible sponsored or partly sponsored support. Needs official verification.",
-      "distanceFromIndia": "near",
-      "airTravel": "self-funded",
-      "influencerValue": "medium",
-      "authenticity": "Aggregator backup scan. Open and verify the original publisher.",
-      "fit": "High fit",
-      "why": "This can help HandiAds build international presence in Global while keeping founder travel cost controlled.",
-      "cost": "Possible sponsored or partly sponsored support. Needs official verification. Flight may still need to be paid by the founder.",
-      "nextMoves": [
-        "Open the source and verify the official application page.",
-        "Check eligibility, deadline, covered costs, visa needs, and flight cost.",
-        "Prepare an AI and performance marketing partnership angle for HandiAds.",
-        "Save the lead if it can create meetings, content, or revenue."
-      ],
-      "priority": {
         "score": 73,
         "reasons": [
           "Rank 2: Near India / Low Travel Cost Location (+30)",
           "Founder and business growth relevance",
           "Sponsored business opportunity",
-          "AI relevance for HandiAds positioning"
-        ],
-        "label": "Priority 2"
-      }
-    },
-    {
-      "title": "Sharda Cropchem to attend Anand Rathi investor conference in Mumbai - scanx.trade",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "source": "Google Backup - India AI and startup conferences",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWExOVhQLU5kT2lhSXNzN0hzb3FrMXlFRi1fSG9oTFI5UW4xaXVieW1xNmZTUmo0QW5IQm5LTnNySDFMTk1sQWUtVEpGWllHcm1GS1ZJcXJFb1Q3dlpQV3dQc0ZBcmFpZkNXVFB4Tzd2UVpZNm5QT1VuLWxMT0pRYjd3MHpnOFh2QzlBR1ZyM09DdkhndDlRbmw4NFZfR05STWtNZWNoRUVNMVFZQkdJNVhjRWNvMldFR3c?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "date": "Sat, 28 Nov 2026 01:44:13 GMT",
-      "location": "Global",
-      "sourceType": "Aggregator Backup",
-      "id": "sharda-cropchem-to-attend-anand-rathi-investor-conference-in-mumbai-scanx-trade",
-      "tags": [
-        "ai",
-        "market",
-        "founder"
-      ],
-      "sponsorship": "No sponsorship found in headline or snippet.",
-      "distanceFromIndia": "near",
-      "airTravel": "unknown",
-      "influencerValue": "high",
-      "authenticity": "Aggregator backup scan. Open and verify the original publisher.",
-      "fit": "High fit",
-      "why": "This may reveal a market, partnership, or founder network that HandiAds can use for growth.",
-      "cost": "No sponsorship found in headline or snippet.",
-      "nextMoves": [
-        "Open the source and verify the official application page.",
-        "Prepare an AI and performance marketing partnership angle for HandiAds.",
-        "Save the lead if it can create meetings, content, or revenue."
-      ],
-      "priority": {
-        "score": 68,
-        "reasons": [
-          "Rank 2: Near India / Low Travel Cost Location (+30)",
-          "Founder and business growth relevance",
-          "Strong influencer and networking value",
           "AI relevance for HandiAds positioning"
         ],
         "label": "Priority 2"
