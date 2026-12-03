@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:19:37.501Z",
+  "generatedAt": "2026-12-03T21:23:53.775Z",
   "timezone": "Asia/Kolkata",
   "status": "multi-source-fetched-needs-human-verification",
   "searchedFeeds": 72,
@@ -8,12 +8,12 @@
     "trustedRssFeeds": 8,
     "gdeltQueries": 6,
     "googleBackupFeeds": 11,
-    "fetchedSignals": 871,
-    "uniqueSignals": 768,
-    "recentSignals": 551,
-    "candidatePagesQueued": 385,
-    "candidatePagesVerified": 39,
-    "finalItems": 2,
+    "fetchedSignals": 857,
+    "uniqueSignals": 754,
+    "recentSignals": 540,
+    "candidatePagesQueued": 381,
+    "candidatePagesVerified": 35,
+    "finalItems": 1,
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
   },
@@ -95,7 +95,7 @@
       "type": "html",
       "fetched": 20,
       "candidates": 11,
-      "verified": 0,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -462,9 +462,9 @@
     {
       "name": "Techmeme Events",
       "type": "html",
-      "fetched": 58,
-      "candidates": 18,
-      "verified": 16,
+      "fetched": 56,
+      "candidates": 16,
+      "verified": 14,
       "final": 1,
       "error": ""
     },
@@ -472,7 +472,7 @@
       "name": "Meta Newsroom Feed",
       "type": "rss",
       "fetched": 10,
-      "candidates": 2,
+      "candidates": 4,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -490,8 +490,8 @@
       "name": "TechCrunch Startups",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
-      "verified": 1,
+      "candidates": 0,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -534,11 +534,11 @@
     {
       "name": "MarTech",
       "type": "rss",
-      "fetched": 10,
+      "fetched": 0,
       "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": ""
+      "error": "MarTech failed with 429"
     },
     {
       "name": "GDELT Global News",
@@ -563,15 +563,15 @@
       "type": "rss",
       "fetched": 20,
       "candidates": 1,
-      "verified": 1,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
     {
       "name": "Google Backup - Gujarat events and investor networking",
       "type": "rss",
-      "fetched": 17,
-      "candidates": 3,
+      "fetched": 14,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -607,9 +607,9 @@
       "name": "Google Backup - Startup grants and accelerators near India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
-      "verified": 2,
-      "final": 1,
+      "candidates": 3,
+      "verified": 1,
+      "final": 0,
       "error": ""
     },
     {
@@ -624,8 +624,8 @@
     {
       "name": "Google Backup - Google AI startup events India",
       "type": "rss",
-      "fetched": 19,
-      "candidates": 0,
+      "fetched": 20,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -652,7 +652,7 @@
       "name": "Google Backup - Top MNC Startup Events",
       "type": "rss",
       "fetched": 20,
-      "candidates": 3,
+      "candidates": 2,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -723,6 +723,10 @@
     {
       "name": "India AI Events",
       "error": "India AI Events failed with 403"
+    },
+    {
+      "name": "MarTech",
+      "error": "MarTech failed with 429"
     }
   ],
   "items": [
@@ -761,46 +765,6 @@
           "Techmeme curated event"
         ],
         "label": "Priority 1"
-      }
-    },
-    {
-      "title": "NEXT Conclave 2026 Business Summit and Leadership Awards Conclude in Dubai - The Des Moines Register",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "source": "Google Backup - Startup grants and accelerators near India",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM2dCMTZUSnNmaTVKNm5KcmtfLXlfQVV6WFRXLU1VUWtFak45UlNvQlRZcjlma3hiYjRqb2F3SjZSQWhWSWJfV1FlNWxNblQ2YnVLaV83a3RCVFBnTW1hQy0yVU1WdWVVcjBEbGJEazg5SVNvU0hrY0xGQnNxVFIwVFJLaXVVRTdDX1ppMHdlR2VyRmZSei1LajN6akU4cW1OajJ0YmdMczg3aUcxM0dPQm9kXzNZRURUaEc4Mnk0cFFveTRhWkNKb1Y4S1pDSnBzRUE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "date": "Wed, 02 Dec 2026 15:29:57 GMT",
-      "location": "UAE",
-      "sourceType": "Aggregator Backup",
-      "id": "next-conclave-2026-business-summit-and-leadership-awards-conclude-in-dubai-the-d",
-      "tags": [
-        "funded",
-        "ai",
-        "market",
-        "founder"
-      ],
-      "sponsorship": "Possible sponsored or partly sponsored support. Needs official verification.",
-      "distanceFromIndia": "near",
-      "airTravel": "self-funded",
-      "influencerValue": "medium",
-      "authenticity": "Aggregator backup scan. Open and verify the original publisher.",
-      "fit": "High fit",
-      "why": "This can help HandiAds build international presence in UAE while keeping founder travel cost controlled.",
-      "cost": "Possible sponsored or partly sponsored support. Needs official verification. Flight may still need to be paid by the founder.",
-      "nextMoves": [
-        "Open the source and verify the official application page.",
-        "Check eligibility, deadline, covered costs, visa needs, and flight cost.",
-        "Prepare an AI and performance marketing partnership angle for HandiAds.",
-        "Save the lead if it can create meetings, content, or revenue."
-      ],
-      "priority": {
-        "score": 73,
-        "reasons": [
-          "Rank 2: Near India / Low Travel Cost Location (+30)",
-          "Founder and business growth relevance",
-          "Sponsored business opportunity",
-          "AI relevance for HandiAds positioning"
-        ],
-        "label": "Priority 2"
       }
     }
   ]
