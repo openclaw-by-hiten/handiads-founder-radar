@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:00:02.889Z",
+  "generatedAt": "2026-12-05T03:24:11.883Z",
   "timezone": "Asia/Kolkata",
   "status": "multi-source-fetched-needs-human-verification",
   "searchedFeeds": 72,
@@ -8,12 +8,12 @@
     "trustedRssFeeds": 8,
     "gdeltQueries": 6,
     "googleBackupFeeds": 11,
-    "fetchedSignals": 906,
-    "uniqueSignals": 799,
-    "recentSignals": 587,
-    "candidatePagesQueued": 415,
-    "candidatePagesVerified": 32,
-    "finalItems": 0,
+    "fetchedSignals": 874,
+    "uniqueSignals": 772,
+    "recentSignals": 562,
+    "candidatePagesQueued": 386,
+    "candidatePagesVerified": 38,
+    "finalItems": 1,
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
   },
@@ -201,11 +201,11 @@
     {
       "name": "JETRO Startups",
       "type": "html",
-      "fetched": 20,
-      "candidates": 18,
+      "fetched": 0,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": ""
+      "error": "JETRO Startups failed with 403"
     },
     {
       "name": "Global AI Summit",
@@ -337,7 +337,7 @@
       "name": "Microsoft Investor Events",
       "type": "html",
       "fetched": 20,
-      "candidates": 19,
+      "candidates": 18,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -391,7 +391,7 @@
       "name": "NIST Events Calendar",
       "type": "html",
       "fetched": 20,
-      "candidates": 18,
+      "candidates": 19,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -435,11 +435,11 @@
     {
       "name": "India AI Events",
       "type": "html",
-      "fetched": 20,
-      "candidates": 17,
+      "fetched": 0,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": ""
+      "error": "India AI Events failed with 403"
     },
     {
       "name": "ITU AI for Good Global Summit",
@@ -462,8 +462,8 @@
     {
       "name": "Techmeme Events",
       "type": "html",
-      "fetched": 52,
-      "candidates": 14,
+      "fetched": 59,
+      "candidates": 13,
       "verified": 12,
       "final": 0,
       "error": ""
@@ -489,7 +489,7 @@
     {
       "name": "TechCrunch Startups",
       "type": "rss",
-      "fetched": 20,
+      "fetched": 19,
       "candidates": 0,
       "verified": 0,
       "final": 0,
@@ -562,7 +562,7 @@
       "name": "Google Backup - Gujarat founder opportunities",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -570,8 +570,8 @@
     {
       "name": "Google Backup - Gujarat events and investor networking",
       "type": "rss",
-      "fetched": 18,
-      "candidates": 2,
+      "fetched": 19,
+      "candidates": 3,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -581,7 +581,7 @@
       "type": "rss",
       "fetched": 20,
       "candidates": 4,
-      "verified": 2,
+      "verified": 4,
       "final": 0,
       "error": ""
     },
@@ -589,8 +589,8 @@
       "name": "Google Backup - India AI and startup conferences",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
-      "verified": 0,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -607,16 +607,16 @@
       "name": "Google Backup - Startup grants and accelerators near India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 1,
-      "final": 0,
+      "candidates": 5,
+      "verified": 4,
+      "final": 1,
       "error": ""
     },
     {
       "name": "Google Backup - MNC startup credits and founder programs",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
+      "candidates": 5,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -624,7 +624,7 @@
     {
       "name": "Google Backup - Google AI startup events India",
       "type": "rss",
-      "fetched": 19,
+      "fetched": 20,
       "candidates": 0,
       "verified": 0,
       "final": 0,
@@ -634,7 +634,7 @@
       "name": "Google Backup - Ad tech and performance marketing intelligence",
       "type": "rss",
       "fetched": 20,
-      "candidates": 12,
+      "candidates": 11,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -652,7 +652,7 @@
       "name": "Google Backup - Top MNC Startup Events",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -693,6 +693,10 @@
       "error": "Devpost Hackathons failed with 403"
     },
     {
+      "name": "JETRO Startups",
+      "error": "JETRO Startups failed with 403"
+    },
+    {
       "name": "Meta Connect",
       "error": "Meta Connect failed with 400"
     },
@@ -715,7 +719,53 @@
     {
       "name": "European AI Alliance",
       "error": "European AI Alliance failed with 403"
+    },
+    {
+      "name": "India AI Events",
+      "error": "India AI Events failed with 403"
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "New AI Accelerator launches in Singapore with industry support from Tribe, DISG and NVIDIA - Singapore Economic Development Board (EDB)",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "source": "Google Backup - Startup grants and accelerators near India",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNGZxSldBbWVabEJmbkt6d2Q2VXpJNXozamg3Z25LQTctSDdaYnpyNkxvOEJYUW9jOTFGNEI3OEJmbWJlb3RrY0VIZVJ5QUlTdjJQcFJNenBvNGxUeG1tenZ2aDk5OEs0SUpDeHd1Wng4OVRZOGRRUnpYWnBqaWU3TmZpMEdRSnVjdDIzY0c2MzFTYXpiOWJ3OWpaRnFJY20ySDhSaFN1Y1dnbmlHTDNWOHZzbXlZUktHZWpaYzRhTnFJSVA4UGh0cFZB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "location": "Singapore",
+      "sourceType": "Aggregator Backup",
+      "id": "new-ai-accelerator-launches-in-singapore-with-industry-support-from-tribe-disg-a",
+      "tags": [
+        "funded",
+        "ai",
+        "market",
+        "founder"
+      ],
+      "sponsorship": "Possible sponsored or partly sponsored support. Needs official verification.",
+      "distanceFromIndia": "near",
+      "airTravel": "self-funded",
+      "influencerValue": "medium",
+      "authenticity": "Aggregator backup scan. Open and verify the original publisher.",
+      "fit": "High fit",
+      "why": "This can help HandiAds build international presence in Singapore while keeping founder travel cost controlled.",
+      "cost": "Possible sponsored or partly sponsored support. Needs official verification. Flight may still need to be paid by the founder.",
+      "nextMoves": [
+        "Open the source and verify the official application page.",
+        "Check eligibility, deadline, covered costs, visa needs, and flight cost.",
+        "Prepare an AI and performance marketing partnership angle for HandiAds.",
+        "Save the lead if it can create meetings, content, or revenue."
+      ],
+      "priority": {
+        "score": 88,
+        "reasons": [
+          "Top-Tier Ecosystem / Sponsored Priority",
+          "Rank 2: Near India / Low Travel Cost Location (+30)",
+          "Founder and business growth relevance",
+          "Sponsored business opportunity",
+          "AI relevance for HandiAds positioning"
+        ],
+        "label": "Priority 1"
+      }
+    }
+  ]
 }
