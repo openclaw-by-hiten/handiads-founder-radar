@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:30:48.726Z",
+  "generatedAt": "2026-12-10T10:12:38.334Z",
   "timezone": "Asia/Kolkata",
   "status": "multi-source-fetched-needs-human-verification",
   "searchedFeeds": 72,
@@ -8,11 +8,11 @@
     "trustedRssFeeds": 8,
     "gdeltQueries": 6,
     "googleBackupFeeds": 11,
-    "fetchedSignals": 852,
-    "uniqueSignals": 751,
-    "recentSignals": 558,
-    "candidatePagesQueued": 378,
-    "candidatePagesVerified": 34,
+    "fetchedSignals": 869,
+    "uniqueSignals": 768,
+    "recentSignals": 553,
+    "candidatePagesQueued": 366,
+    "candidatePagesVerified": 31,
     "finalItems": 2,
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
@@ -30,10 +30,10 @@
     {
       "name": "Meta Company News",
       "type": "html",
-      "fetched": 20,
-      "candidates": 18,
-      "verified": 1,
-      "final": 1,
+      "fetched": 19,
+      "candidates": 17,
+      "verified": 0,
+      "final": 0,
       "error": ""
     },
     {
@@ -48,8 +48,8 @@
     {
       "name": "Google for Startups Programs",
       "type": "html",
-      "fetched": 12,
-      "candidates": 12,
+      "fetched": 10,
+      "candidates": 9,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -85,7 +85,7 @@
       "name": "Google Cloud Events",
       "type": "html",
       "fetched": 20,
-      "candidates": 18,
+      "candidates": 19,
       "verified": 2,
       "final": 0,
       "error": ""
@@ -95,7 +95,7 @@
       "type": "html",
       "fetched": 20,
       "candidates": 11,
-      "verified": 0,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -229,7 +229,7 @@
       "name": "Google Developers Events Directory",
       "type": "html",
       "fetched": 19,
-      "candidates": 13,
+      "candidates": 14,
       "verified": 1,
       "final": 0,
       "error": ""
@@ -372,9 +372,9 @@
     {
       "name": "LinkedIn Pressroom",
       "type": "html",
-      "fetched": 10,
-      "candidates": 9,
-      "verified": 1,
+      "fetched": 9,
+      "candidates": 8,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -462,9 +462,9 @@
     {
       "name": "Techmeme Events",
       "type": "html",
-      "fetched": 58,
-      "candidates": 10,
-      "verified": 9,
+      "fetched": 64,
+      "candidates": 8,
+      "verified": 7,
       "final": 0,
       "error": ""
     },
@@ -472,7 +472,7 @@
       "name": "Meta Newsroom Feed",
       "type": "rss",
       "fetched": 10,
-      "candidates": 4,
+      "candidates": 3,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -562,16 +562,16 @@
       "name": "Google Backup - Gujarat founder opportunities",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
-      "verified": 0,
-      "final": 0,
+      "candidates": 1,
+      "verified": 1,
+      "final": 1,
       "error": ""
     },
     {
       "name": "Google Backup - Gujarat events and investor networking",
       "type": "rss",
-      "fetched": 18,
-      "candidates": 3,
+      "fetched": 13,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -580,8 +580,8 @@
       "name": "Google Backup - India founder programs with applications",
       "type": "rss",
       "fetched": 20,
-      "candidates": 5,
-      "verified": 4,
+      "candidates": 7,
+      "verified": 6,
       "final": 0,
       "error": ""
     },
@@ -607,8 +607,8 @@
       "name": "Google Backup - Startup grants and accelerators near India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 5,
-      "verified": 3,
+      "candidates": 2,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -616,7 +616,7 @@
       "name": "Google Backup - MNC startup credits and founder programs",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
+      "candidates": 3,
       "verified": 1,
       "final": 0,
       "error": ""
@@ -625,7 +625,7 @@
       "name": "Google Backup - Google AI startup events India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -643,7 +643,7 @@
       "name": "Google Backup - Global Funded Founder Travel",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -651,11 +651,11 @@
     {
       "name": "Google Backup - Top MNC Startup Events",
       "type": "rss",
-      "fetched": 0,
+      "fetched": 20,
       "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": "Google Backup - Top MNC Startup Events failed with 429"
+      "error": ""
     },
     {
       "name": "NewsAPI optional",
@@ -723,10 +723,6 @@
     {
       "name": "India AI Events",
       "error": "India AI Events failed with 403"
-    },
-    {
-      "name": "Google Backup - Top MNC Startup Events",
-      "error": "Google Backup - Top MNC Startup Events failed with 429"
     }
   ],
   "items": [
@@ -771,24 +767,25 @@
       }
     },
     {
-      "title": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
-      "summary": "We brought researchers together for the Open Source AI For Science Summit, where they shared how they’re using AI to accelerate scientific discovery.",
-      "source": "Meta Company News",
-      "sourceUrl": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/",
-      "date": "Recent",
-      "location": "Global",
-      "sourceType": "Official",
-      "id": "researchers-are-using-meta-s-open-weight-ai-models-to-transform-medicine",
+      "title": "Global Startup Summit Ahmedabad to cover funding and AI in practice - Indianweb2.com",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "source": "Google Backup - Gujarat founder opportunities",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JSjREQ2RSUDJDU2JsaWJEMkMtbGprQjdhVXRJMDZ1bW5NamE3M1JjYVlhaUdzTjB4QXE2MTdQWmUzaC1KaDdwVjJteVZ2QkNDb0M4Njg3N3RwTWNraTBrbGtLcWxWV1NpWk16cE9qVXh6b1dCNDdYRW1kT0swRFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "date": "Thu, 10 Dec 2026 05:06:00 GMT",
+      "location": "Gujarat",
+      "sourceType": "Aggregator Backup",
+      "id": "global-startup-summit-ahmedabad-to-cover-funding-and-ai-in-practice-indianweb2-c",
       "tags": [
         "ai",
         "market",
+        "gujarat",
         "founder"
       ],
       "sponsorship": "No sponsorship found in headline or snippet.",
-      "distanceFromIndia": "medium",
+      "distanceFromIndia": "near",
       "airTravel": "unknown",
       "influencerValue": "medium",
-      "authenticity": "Official source scan. Verify exact eligibility and dates before applying.",
+      "authenticity": "Aggregator backup scan. Open and verify the original publisher.",
       "fit": "High fit",
       "why": "This may reveal a market, partnership, or founder network that HandiAds can use for growth.",
       "cost": "No sponsorship found in headline or snippet.",
@@ -800,11 +797,9 @@
       "priority": {
         "score": 68,
         "reasons": [
-          "Top-Tier Ecosystem / Sponsored Priority",
-          "Rank 2: Moderate Distance (+20)",
+          "Rank 2: Gujarat Local Opportunity (+45)",
           "Founder and business growth relevance",
-          "AI relevance for HandiAds positioning",
-          "Official source"
+          "AI relevance for HandiAds positioning"
         ],
         "label": "Priority 2"
       }
