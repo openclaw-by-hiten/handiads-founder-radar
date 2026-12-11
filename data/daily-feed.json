@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:12:38.334Z",
+  "generatedAt": "2026-12-11T11:26:37.745Z",
   "timezone": "Asia/Kolkata",
   "status": "multi-source-fetched-needs-human-verification",
   "searchedFeeds": 72,
@@ -8,11 +8,11 @@
     "trustedRssFeeds": 8,
     "gdeltQueries": 6,
     "googleBackupFeeds": 11,
-    "fetchedSignals": 869,
-    "uniqueSignals": 768,
-    "recentSignals": 553,
-    "candidatePagesQueued": 366,
-    "candidatePagesVerified": 31,
+    "fetchedSignals": 894,
+    "uniqueSignals": 789,
+    "recentSignals": 574,
+    "candidatePagesQueued": 383,
+    "candidatePagesVerified": 30,
     "finalItems": 2,
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
@@ -30,8 +30,8 @@
     {
       "name": "Meta Company News",
       "type": "html",
-      "fetched": 19,
-      "candidates": 17,
+      "fetched": 20,
+      "candidates": 18,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -95,7 +95,7 @@
       "type": "html",
       "fetched": 20,
       "candidates": 11,
-      "verified": 1,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -201,11 +201,11 @@
     {
       "name": "JETRO Startups",
       "type": "html",
-      "fetched": 0,
-      "candidates": 0,
+      "fetched": 20,
+      "candidates": 18,
       "verified": 0,
       "final": 0,
-      "error": "JETRO Startups failed with 403"
+      "error": ""
     },
     {
       "name": "Global AI Summit",
@@ -391,7 +391,7 @@
       "name": "NIST Events Calendar",
       "type": "html",
       "fetched": 20,
-      "candidates": 19,
+      "candidates": 18,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -417,7 +417,7 @@
     {
       "name": "UK AI Safety Institute",
       "type": "html",
-      "fetched": 9,
+      "fetched": 10,
       "candidates": 0,
       "verified": 0,
       "final": 0,
@@ -462,9 +462,9 @@
     {
       "name": "Techmeme Events",
       "type": "html",
-      "fetched": 64,
-      "candidates": 8,
-      "verified": 7,
+      "fetched": 65,
+      "candidates": 6,
+      "verified": 5,
       "final": 0,
       "error": ""
     },
@@ -472,7 +472,7 @@
       "name": "Meta Newsroom Feed",
       "type": "rss",
       "fetched": 10,
-      "candidates": 3,
+      "candidates": 2,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -570,7 +570,7 @@
     {
       "name": "Google Backup - Gujarat events and investor networking",
       "type": "rss",
-      "fetched": 13,
+      "fetched": 15,
       "candidates": 0,
       "verified": 0,
       "final": 0,
@@ -580,8 +580,8 @@
       "name": "Google Backup - India founder programs with applications",
       "type": "rss",
       "fetched": 20,
-      "candidates": 7,
-      "verified": 6,
+      "candidates": 8,
+      "verified": 7,
       "final": 0,
       "error": ""
     },
@@ -589,7 +589,7 @@
       "name": "Google Backup - India AI and startup conferences",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -607,8 +607,8 @@
       "name": "Google Backup - Startup grants and accelerators near India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 0,
+      "candidates": 3,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -616,7 +616,7 @@
       "name": "Google Backup - MNC startup credits and founder programs",
       "type": "rss",
       "fetched": 20,
-      "candidates": 3,
+      "candidates": 4,
       "verified": 1,
       "final": 0,
       "error": ""
@@ -625,7 +625,7 @@
       "name": "Google Backup - Google AI startup events India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -634,7 +634,7 @@
       "name": "Google Backup - Ad tech and performance marketing intelligence",
       "type": "rss",
       "fetched": 20,
-      "candidates": 9,
+      "candidates": 6,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -691,10 +691,6 @@
     {
       "name": "Devpost Hackathons",
       "error": "Devpost Hackathons failed with 403"
-    },
-    {
-      "name": "JETRO Startups",
-      "error": "JETRO Startups failed with 403"
     },
     {
       "name": "Meta Connect",
