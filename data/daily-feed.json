@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:46:24.624Z",
+  "generatedAt": "2026-12-13T09:29:19.962Z",
   "timezone": "Asia/Kolkata",
   "status": "multi-source-fetched-needs-human-verification",
   "searchedFeeds": 72,
@@ -8,10 +8,10 @@
     "trustedRssFeeds": 8,
     "gdeltQueries": 6,
     "googleBackupFeeds": 11,
-    "fetchedSignals": 895,
-    "uniqueSignals": 791,
-    "recentSignals": 578,
-    "candidatePagesQueued": 387,
+    "fetchedSignals": 894,
+    "uniqueSignals": 787,
+    "recentSignals": 572,
+    "candidatePagesQueued": 383,
     "candidatePagesVerified": 31,
     "finalItems": 1,
     "newsApiEnabled": false,
@@ -86,7 +86,7 @@
       "type": "html",
       "fetched": 20,
       "candidates": 19,
-      "verified": 2,
+      "verified": 3,
       "final": 0,
       "error": ""
     },
@@ -130,7 +130,7 @@
       "name": "NVIDIA Events",
       "type": "html",
       "fetched": 20,
-      "candidates": 6,
+      "candidates": 4,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -446,7 +446,7 @@
       "type": "html",
       "fetched": 20,
       "candidates": 17,
-      "verified": 1,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -462,7 +462,7 @@
     {
       "name": "Techmeme Events",
       "type": "html",
-      "fetched": 65,
+      "fetched": 64,
       "candidates": 6,
       "verified": 5,
       "final": 0,
@@ -562,7 +562,7 @@
       "name": "Google Backup - Gujarat founder opportunities",
       "type": "rss",
       "fetched": 20,
-      "candidates": 3,
+      "candidates": 4,
       "verified": 1,
       "final": 1,
       "error": ""
@@ -580,8 +580,8 @@
       "name": "Google Backup - India founder programs with applications",
       "type": "rss",
       "fetched": 20,
-      "candidates": 9,
-      "verified": 8,
+      "candidates": 7,
+      "verified": 7,
       "final": 0,
       "error": ""
     },
@@ -607,8 +607,8 @@
       "name": "Google Backup - Startup grants and accelerators near India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
-      "verified": 0,
+      "candidates": 2,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -616,7 +616,7 @@
       "name": "Google Backup - MNC startup credits and founder programs",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
+      "candidates": 5,
       "verified": 1,
       "final": 0,
       "error": ""
@@ -625,7 +625,7 @@
       "name": "Google Backup - Google AI startup events India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -634,7 +634,7 @@
       "name": "Google Backup - Ad tech and performance marketing intelligence",
       "type": "rss",
       "fetched": 20,
-      "candidates": 8,
+      "candidates": 6,
       "verified": 0,
       "final": 0,
       "error": ""
