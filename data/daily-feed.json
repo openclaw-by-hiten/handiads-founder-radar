@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:58:42.020Z",
+  "generatedAt": "2026-12-16T09:45:31.201Z",
   "timezone": "Asia/Kolkata",
   "status": "multi-source-fetched-needs-human-verification",
   "searchedFeeds": 72,
@@ -8,11 +8,11 @@
     "trustedRssFeeds": 8,
     "gdeltQueries": 6,
     "googleBackupFeeds": 11,
-    "fetchedSignals": 901,
-    "uniqueSignals": 797,
-    "recentSignals": 577,
-    "candidatePagesQueued": 382,
-    "candidatePagesVerified": 31,
+    "fetchedSignals": 868,
+    "uniqueSignals": 759,
+    "recentSignals": 558,
+    "candidatePagesQueued": 363,
+    "candidatePagesVerified": 25,
     "finalItems": 0,
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
@@ -112,7 +112,7 @@
       "name": "AWS Startups",
       "type": "html",
       "fetched": 20,
-      "candidates": 18,
+      "candidates": 17,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -246,8 +246,8 @@
     {
       "name": "NVIDIA GTC Hub",
       "type": "html",
-      "fetched": 20,
-      "candidates": 17,
+      "fetched": 7,
+      "candidates": 4,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -372,9 +372,9 @@
     {
       "name": "LinkedIn Pressroom",
       "type": "html",
-      "fetched": 11,
-      "candidates": 10,
-      "verified": 1,
+      "fetched": 9,
+      "candidates": 8,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -463,8 +463,8 @@
       "name": "Techmeme Events",
       "type": "html",
       "fetched": 66,
-      "candidates": 6,
-      "verified": 5,
+      "candidates": 5,
+      "verified": 4,
       "final": 0,
       "error": ""
     },
@@ -570,18 +570,18 @@
     {
       "name": "Google Backup - Gujarat events and investor networking",
       "type": "rss",
-      "fetched": 18,
+      "fetched": 0,
       "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": ""
+      "error": "Google Backup - Gujarat events and investor networking failed with 429"
     },
     {
       "name": "Google Backup - India founder programs with applications",
       "type": "rss",
       "fetched": 20,
-      "candidates": 8,
-      "verified": 7,
+      "candidates": 4,
+      "verified": 3,
       "final": 0,
       "error": ""
     },
@@ -616,7 +616,7 @@
       "name": "Google Backup - MNC startup credits and founder programs",
       "type": "rss",
       "fetched": 20,
-      "candidates": 3,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -625,7 +625,7 @@
       "name": "Google Backup - Google AI startup events India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -634,7 +634,7 @@
       "name": "Google Backup - Ad tech and performance marketing intelligence",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
+      "candidates": 4,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -719,6 +719,10 @@
     {
       "name": "India AI Events",
       "error": "India AI Events failed with 403"
+    },
+    {
+      "name": "Google Backup - Gujarat events and investor networking",
+      "error": "Google Backup - Gujarat events and investor networking failed with 429"
     }
   ],
   "items": []
