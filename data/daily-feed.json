@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:45:31.201Z",
+  "generatedAt": "2026-12-17T02:06:22.122Z",
   "timezone": "Asia/Kolkata",
   "status": "multi-source-fetched-needs-human-verification",
   "searchedFeeds": 72,
@@ -8,11 +8,11 @@
     "trustedRssFeeds": 8,
     "gdeltQueries": 6,
     "googleBackupFeeds": 11,
-    "fetchedSignals": 868,
-    "uniqueSignals": 759,
-    "recentSignals": 558,
-    "candidatePagesQueued": 363,
-    "candidatePagesVerified": 25,
+    "fetchedSignals": 863,
+    "uniqueSignals": 755,
+    "recentSignals": 555,
+    "candidatePagesQueued": 357,
+    "candidatePagesVerified": 26,
     "finalItems": 0,
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
@@ -31,7 +31,7 @@
       "name": "Meta Company News",
       "type": "html",
       "fetched": 20,
-      "candidates": 18,
+      "candidates": 19,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -85,7 +85,7 @@
       "name": "Google Cloud Events",
       "type": "html",
       "fetched": 20,
-      "candidates": 19,
+      "candidates": 18,
       "verified": 3,
       "final": 0,
       "error": ""
@@ -229,7 +229,7 @@
       "name": "Google Developers Events Directory",
       "type": "html",
       "fetched": 19,
-      "candidates": 13,
+      "candidates": 12,
       "verified": 1,
       "final": 0,
       "error": ""
@@ -472,7 +472,7 @@
       "name": "Meta Newsroom Feed",
       "type": "rss",
       "fetched": 10,
-      "candidates": 2,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -517,8 +517,8 @@
       "name": "MIT Technology Review",
       "type": "rss",
       "fetched": 10,
-      "candidates": 0,
-      "verified": 0,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -561,20 +561,20 @@
     {
       "name": "Google Backup - Gujarat founder opportunities",
       "type": "rss",
-      "fetched": 20,
-      "candidates": 4,
-      "verified": 0,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "Google Backup - Gujarat events and investor networking",
-      "type": "rss",
       "fetched": 0,
       "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": "Google Backup - Gujarat events and investor networking failed with 429"
+      "error": "fetch failed"
+    },
+    {
+      "name": "Google Backup - Gujarat events and investor networking",
+      "type": "rss",
+      "fetched": 15,
+      "candidates": 0,
+      "verified": 0,
+      "final": 0,
+      "error": ""
     },
     {
       "name": "Google Backup - India founder programs with applications",
@@ -625,7 +625,7 @@
       "name": "Google Backup - Google AI startup events India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -652,7 +652,7 @@
       "name": "Google Backup - Top MNC Startup Events",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -721,8 +721,8 @@
       "error": "India AI Events failed with 403"
     },
     {
-      "name": "Google Backup - Gujarat events and investor networking",
-      "error": "Google Backup - Gujarat events and investor networking failed with 429"
+      "name": "Google Backup - Gujarat founder opportunities",
+      "error": "fetch failed"
     }
   ],
   "items": []
