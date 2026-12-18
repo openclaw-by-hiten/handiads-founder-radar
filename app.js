@@ -1,695 +1,1188 @@
-let feedMode = "demo";
-let signals = [
-  {
-    id: "japan-ai-summit",
-    title: "Japan youth AI summit with sponsor support",
-    source: "Founder opportunity watch",
-    sourceUrl: "https://www.japan.go.jp/",
-    authenticity: "Demo sample, not verified live news",
-    date: "May 11-14",
-    location: "Japan",
-    fit: "High fit",
-    tags: ["funded", "ai", "market"],
-    sponsorship: "Stay, food, local travel",
-    distanceFromIndia: "medium",
-    airTravel: "self-funded",
-    influencerValue: "high",
-    summary:
-      "A youth and AI-focused international program can help HandiAds meet founders, government teams, and AI builders while travel costs stay controlled.",
-    why:
-      "HandiAds can position itself as an Indian performance marketing partner for AI startups entering South Asia.",
-    cost:
-      "Food, stay, and local taxi support are covered in this example. Founder may need to cover flight tickets and visa costs.",
-    nextMoves: [
-      "Prepare a one-page HandiAds international partnership deck.",
-      "Book meetings with AI startup exhibitors before arrival.",
-      "Create daily founder content from the visit."
-    ]
-  },
-  {
-    id: "ai-ad-automation",
-    title: "Brands are shifting budgets toward AI-generated ad testing",
-    source: "Marketing technology signal",
-    sourceUrl: "https://www.thinkwithgoogle.com/",
-    authenticity: "Demo sample, not verified live news",
-    date: "This week",
-    location: "Global",
-    fit: "High fit",
-    tags: ["ai", "ads"],
-    sponsorship: "No trip",
-    distanceFromIndia: "remote",
-    airTravel: "not needed",
-    influencerValue: "medium",
-    summary:
-      "New creative automation tools are making fast campaign testing cheaper, which creates a service opportunity for performance agencies.",
-    why:
-      "HandiAds can launch an AI creative testing package for D2C and app clients.",
-    cost: "Low setup cost if the team starts with existing creative and reporting tools.",
-    nextMoves: [
-      "Package 30 creatives in 30 days as a clear offer.",
-      "Add before-and-after ad testing case studies to the website.",
-      "Build a dashboard view for creative win rates."
-    ]
-  },
-  {
-    id: "mena-startups",
-    title: "MENA startup programs are looking for India growth partners",
-    source: "Market expansion watch",
-    sourceUrl: "https://hub71.com/",
-    authenticity: "Demo sample, not verified live news",
-    date: "Open calls rotate monthly",
-    location: "UAE, Saudi Arabia, Qatar",
-    fit: "Medium fit",
-    tags: ["market", "funded"],
-    sponsorship: "Partial delegate support",
-    distanceFromIndia: "near",
-    airTravel: "self-funded",
-    influencerValue: "medium",
-    summary:
-      "Accelerators and government-backed startup programs in the Middle East often need go-to-market support for companies expanding across regions.",
-    why:
-      "HandiAds can become the India acquisition partner for funded startups testing new markets.",
-    cost: "Founder trips may be partially sponsored through startup events, trade missions, or accelerator invites.",
-    nextMoves: [
-      "Create a UAE landing page for performance marketing for startups.",
-      "Track accelerator demo days and apply as a partner.",
-      "Offer pilot campaigns with clear CAC targets."
-    ]
-  },
-  {
-    id: "privacy-attribution",
-    title: "Privacy changes are increasing demand for better attribution",
-    source: "Ad operations signal",
-    sourceUrl: "https://business.google.com/",
-    authenticity: "Demo sample, not verified live news",
-    date: "Ongoing",
-    location: "Global",
-    fit: "High fit",
-    tags: ["ads"],
-    sponsorship: "No trip",
-    distanceFromIndia: "remote",
-    airTravel: "not needed",
-    influencerValue: "low",
-    summary:
-      "As tracking becomes harder, founders need clearer reporting, first-party data setup, and stronger campaign measurement.",
-    why:
-      "HandiAds can sell attribution cleanup as a premium service before scaling ad spend.",
-    cost: "Mostly team time and analytics expertise.",
-    nextMoves: [
-      "Build an attribution audit checklist.",
-      "Create a fixed-price tracking cleanup offer.",
-      "Use reports as content for LinkedIn and Instagram."
-    ]
-  }
-];
+/* ==========================================================================
+   HandiAds Founder Radar v2 — Frontend Workspace Engine
+   - Exact 4-lane priority rendering (1 Sponsored -> 2 Near India -> 3 VIPs -> 4 Funded)
+   - Inline factual highlights, perks, VIPs, and expandable company dossiers
+   - 100% Live-Data Growth Ops (Sales Pipeline, Travel Calendar, VIP Rooms, Engine Telemetry)
+   - Fact-grounded, non-AI Content Studio (IG Reel / LinkedIn / 5-Slide Carousel + 1-click Copy)
+   - Strict XSS sanitization (escapeHtml / safeUrl) + Light/Dark theme persistence
+   ========================================================================== */
 
-const growthIdeas = [
-  {
-    label: "International",
-    title: "Build a founder travel pipeline",
-    points: [
-      "Track sponsored AI, startup, and youth leadership programs every morning.",
-      "Prioritize events that cover stay, food, local transport, or delegate passes.",
-      "Use each trip to meet 10 potential partners and publish proof of presence."
-    ]
-  },
-  {
-    label: "Revenue",
-    title: "Launch AI creative testing as a product",
-    points: [
-      "Sell a monthly package for ad angles, creatives, testing, and learning reports.",
-      "Price by speed and business outcome, not only by media buying effort.",
-      "Turn top-performing ad learnings into public content."
-    ]
-  },
-  {
-    label: "Partnership",
-    title: "Become India growth partner for global startups",
-    points: [
-      "Target AI, SaaS, app, and D2C companies entering India.",
-      "Create region-specific proof pages on handiads.com.",
-      "Offer a 45-day market entry pilot with clear spend and CAC targets."
-    ]
-  },
-  {
-    label: "Technology",
-    title: "Add an intelligence layer to HandiAds",
-    points: [
-      "Monitor trends, competitor ads, funding news, and new platform features.",
-      "Create client alerts when a trend affects their category.",
-      "Use the app internally before making it a client-facing dashboard."
-    ]
-  },
-  {
-    label: "Brand",
-    title: "Turn founder movement into trust",
-    points: [
-      "Post from events, airports, meetings, and learnings.",
-      "Show HandiAds as a company that goes where the market is moving.",
-      "Use simple stories: what changed, why it matters, what brands should do."
-    ]
-  },
-  {
-    label: "Operations",
-    title: "Make daily opportunity review a habit",
-    points: [
-      "Review 10 signals each morning.",
-      "Save 2 outreach targets and 1 content idea daily.",
-      "Convert the best weekly signal into a business experiment."
-    ]
-  }
-];
-
-const sectionTitles = {
-  radar: "Opportunity Radar",
-  growth: "Growth Suggestions",
-  content: "Instagram Content",
-  saved: "Saved Leads"
+const STORAGE_KEYS = {
+  saved: "handiads-saved-leads-v2",
+  legacySaved: "handiads-saved-leads",
+  theme: "handiads-radar-theme"
 };
 
-const savedStorageKey = "handiads-saved-leads";
-const refreshWorkflowUrl =
+const REFRESH_WORKFLOW_URL =
   "https://github.com/openclaw-by-hiten/handiads-founder-radar/actions/workflows/refresh-news.yml";
-let latestFeedAgeHours = Infinity;
+
+const RANK_META = {
+  1: {
+    label: "Rank 1",
+    short: "Sponsored",
+    name: "Sponsored Trips (Hotel & Flight)",
+    note: "Organiser covers travel, hotel stay, grant, or delegate pass"
+  },
+  2: {
+    label: "Rank 2",
+    short: "Near India",
+    name: "Near India (Low Travel Cost)",
+    note: "Gujarat, India, UAE, Qatar & Singapore — short flight from Ahmedabad"
+  },
+  3: {
+    label: "Rank 3",
+    short: "VIPs & Leaders",
+    name: "MNC VIPs & Heads of State",
+    note: "C-suite executives, tech leaders & government heads in the room"
+  },
+  4: {
+    label: "Rank 4",
+    short: "Funded Leads",
+    name: "Newly Funded Startups (Agency Pitch)",
+    note: "Companies with fresh funding ready to scale paid acquisition"
+  },
+  5: {
+    label: "Watchlist",
+    short: "Watchlist",
+    name: "Ad Tech & Global Watchlist",
+    note: "Secondary industry shifts worth monitoring"
+  }
+};
+
+const SECTION_COPY = {
+  radar: {
+    title: "Opportunity Radar",
+    sub: "Ranked strictly by founder leverage: sponsored travel first, then near-India reach, executive rooms, and newly funded pitch targets."
+  },
+  growth: {
+    title: "Growth Operations",
+    sub: "Live operational view built directly from today's scan: agency pitch pipeline, travel schedule from Ahmedabad, VIP rooms, and engine telemetry."
+  },
+  content: {
+    title: "Content Studio",
+    sub: "Turn any verified lead into a sharp, fact-grounded Instagram Reel, LinkedIn post, or carousel without generic AI fluff."
+  },
+  saved: {
+    title: "Saved Leads",
+    sub: "Shortlisted trips, VIP events, and funded client prospects bookmarked for follow-up."
+  }
+};
+
+let feedPayload = null;
+let signals = [];
+let activeLane = "all";
+let activeQuickView = "all";
+let activeFormat = "reel";
+let activeSection = "radar";
+let searchQuery = "";
+let variationSeed = 0;
+
+// DOM refs
+const sectionTitle = document.querySelector("#sectionTitle");
+const sectionSubtitle = document.querySelector("#sectionSubtitle");
+const feedStatus = document.querySelector("#feedStatus");
 const newsStack = document.querySelector("#newsStack");
 const growthGrid = document.querySelector("#growthGrid");
-const sectionTitle = document.querySelector("#sectionTitle");
 const postOutput = document.querySelector("#postOutput");
-const feedStatus = document.querySelector("#feedStatus");
-const contentSignal = document.querySelector("#contentSignal");
 const savedList = document.querySelector("#savedList");
+const contentSignal = document.querySelector("#contentSignal");
+const contentTone = document.querySelector("#contentTone");
+const radarSearch = document.querySelector("#radarSearch");
 const savedSearch = document.querySelector("#savedSearch");
-const metricSignals = document.querySelector("#metricSignals");
-const metricPriority = document.querySelector("#metricPriority");
-const metricContent = document.querySelector("#metricContent");
+const savedCountBadge = document.querySelector("#savedCountBadge");
+const toastRegion = document.querySelector("#toastRegion");
 
-function scoreSignal(signal) {
-  if (signal.priority) return signal.priority;
+// ---- Security & Formatting Helpers ----------------------------------------
 
-  let score = 0;
-  const reasons = [];
-
-  if (signal.tags.includes("funded")) {
-    score += 45;
-    reasons.push("Sponsored or partly sponsored program");
-  }
-
-  if (signal.distanceFromIndia === "near") {
-    score += 25;
-    reasons.push("Close to India");
-  } else if (signal.distanceFromIndia === "medium") {
-    score += 15;
-    reasons.push("Reachable from India");
-  }
-
-  if (signal.airTravel === "self-funded") {
-    score += 10;
-    reasons.push("Only air travel may be self-funded");
-  } else if (signal.airTravel === "not needed") {
-    score += 6;
-    reasons.push("No air travel needed");
-  }
-
-  if (signal.influencerValue === "high") {
-    score += 20;
-    reasons.push("Strong influencer and networking value");
-  } else if (signal.influencerValue === "medium") {
-    score += 12;
-    reasons.push("Useful founder network value");
-  }
-
-  return {
-    score,
-    reasons,
-    label: score >= 80 ? "Priority 1" : score >= 60 ? "Priority 2" : "Watchlist"
-  };
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 }
 
-function renderSignals() {
-  const activeFilters = [...document.querySelectorAll("[data-filter]:checked")].map(
-    (input) => input.dataset.filter
-  );
-  const filtered = signals
-    .filter((signal) => signal.tags.some((tag) => activeFilters.includes(tag)))
-    .map((signal) => ({ ...signal, priority: scoreSignal(signal) }))
-    .sort((a, b) => b.priority.score - a.priority.score);
+function safeUrl(value) {
+  const url = String(value ?? "").trim();
+  return /^https?:\/\//i.test(url) ? escapeHtml(url) : "";
+}
 
-  newsStack.innerHTML = filtered
-    .map(
-      (signal, index) => `
-      <article class="news-card ${index === 0 ? "active expanded" : ""}" data-id="${signal.id}">
-        <button class="news-main" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
-          <div class="score-top">
-            <div>
-              <span class="score-label">HandiAds relevance</span>
-              <strong>${signal.priority.score}/100</strong>
-            </div>
-            <span>${signal.priority.label}</span>
-          </div>
-          <div class="auth-banner ${feedMode === "live" ? "live" : ""}">
-            ${feedMode === "live" ? "Backend feed - verify source before action" : "Demo content - not verified live news"}
-          </div>
-          <div class="tag-row">
-            <span class="tag source-type">${signal.sourceType || "Source"}</span>
-            ${signal.tags.map((tag) => `<span class="tag">${tag.toUpperCase()}</span>`).join("")}
-          </div>
-          <h3>${signal.title}</h3>
-          <p>${signal.summary}</p>
-          <div class="card-meta">
-            <span>${signal.source}</span>
-            <span>${signal.date}</span>
-            <span>${signal.location}</span>
-          </div>
-        </button>
-        <div class="news-details">
-          ${renderInlineDetail(signal)}
-        </div>
-      </article>
-    `
-    )
-    .join("");
+function showToast(message) {
+  if (!toastRegion) return;
+  const el = document.createElement("div");
+  el.className = "toast";
+  el.textContent = message;
+  toastRegion.appendChild(el);
+  setTimeout(() => {
+    el.style.opacity = "0";
+    el.style.transform = "translateY(6px)";
+    el.style.transition = "opacity 200ms ease, transform 200ms ease";
+    setTimeout(() => el.remove(), 220);
+  }, 2400);
+}
 
-  if (!filtered[0]) {
-    newsStack.innerHTML = `
-      <article class="news-card empty-card">
-        <div class="news-main">
-          <h3>No signals match</h3>
-          <p class="muted">Turn on more focus areas to widen the agent search.</p>
-        </div>
-      </article>
-    `;
+async function copyText(text, label = "Copied to clipboard") {
+  try {
+    await navigator.clipboard.writeText(text);
+    showToast(label);
+  } catch {
+    const area = document.createElement("textarea");
+    area.value = text;
+    document.body.appendChild(area);
+    area.select();
+    document.execCommand("copy");
+    area.remove();
+    showToast(label);
   }
-
-  updateSummaryMetrics();
 }
 
-function getRankedSignals() {
-  const activeFilters = [...document.querySelectorAll("[data-filter]:checked")].map(
-    (input) => input.dataset.filter
-  );
-  return signals
-    .filter((signal) => signal.tags.some((tag) => activeFilters.includes(tag)))
-    .map((signal) => ({ ...signal, priority: scoreSignal(signal) }))
-    .sort((a, b) => b.priority.score - a.priority.score);
+function formatSignalDate(signal) {
+  if (signal.eventStart) {
+    const start = new Date(signal.eventStart);
+    const end = signal.eventEnd ? new Date(signal.eventEnd) : start;
+    if (!Number.isNaN(start.getTime())) {
+      const opts = { day: "numeric", month: "short" };
+      const from = start.toLocaleDateString("en-IN", opts);
+      const to = !Number.isNaN(end.getTime()) ? end.toLocaleDateString("en-IN", opts) : from;
+      const year = start.getFullYear();
+      const days = Math.ceil((start.getTime() - Date.now()) / 86400000);
+      const countdown = days > 0 ? ` · in ${days}d` : days === 0 ? " · today" : "";
+      return `${from === to ? `${from} ${year}` : `${from} – ${to}, ${year}`}${countdown}`;
+    }
+  }
+  if (signal.date && signal.date !== "Recent" && signal.date !== "Upcoming") {
+    const parsed = new Date(signal.date);
+    if (!Number.isNaN(parsed.getTime())) {
+      return parsed.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+    }
+    return signal.date;
+  }
+  return signal.date || "Upcoming";
 }
 
-function updateSummaryMetrics() {
-  const ranked = signals
-    .map((signal) => ({ ...signal, priority: scoreSignal(signal) }))
-    .sort((a, b) => b.priority.score - a.priority.score);
-  const priorityLeads = ranked.filter((signal) => signal.priority.score >= 60).length;
-  const contentAngles = ranked.filter((signal) => signal.summary && signal.sourceUrl).length;
-
-  if (metricSignals) metricSignals.textContent = String(ranked.length);
-  if (metricPriority) metricPriority.textContent = String(priorityLeads);
-  if (metricContent) metricContent.textContent = String(contentAngles);
+function getRank(signal) {
+  return Number(signal?.priority?.rank) || 5;
 }
 
-function renderInlineDetail(signal) {
-  const priority = signal.priority || scoreSignal(signal);
-  const saved = isLeadSaved(signal.id);
-  return `
-    <p class="panel-title">Why this score</p>
-    <ul class="score-list">${priority.reasons.map((reason) => `<li>${reason}</li>`).join("")}</ul>
-    <p class="muted"><strong>Why it matters:</strong> ${signal.why}</p>
-    <p class="muted"><strong>Cost note:</strong> ${signal.cost}</p>
-    <p class="muted"><strong>Trip support:</strong> ${signal.sponsorship}</p>
-    <p class="muted"><strong>Source type:</strong> ${signal.sourceType || "Unknown source type"}</p>
-    <p class="muted"><strong>Authenticity:</strong> ${signal.authenticity}. The source button is for reference only until the live agent verifies exact program pages.</p>
-    <p class="panel-title">Next moves</p>
-    <ul>${signal.nextMoves.map((move) => `<li>${move}</li>`).join("")}</ul>
-    <div class="source-row">
-      <a class="source-button" href="${signal.sourceUrl}" target="_blank" rel="noopener noreferrer">
-        Open Source
-      </a>
-      <button class="save-lead-button ${saved ? "saved" : ""}" type="button" data-save-id="${signal.id}">
-        ${saved ? "Saved" : "Save Lead"}
-      </button>
-      <span>Verify before applying or booking travel.</span>
-    </div>
-  `;
+function getScore(signal) {
+  return Number(signal?.priority?.score) || 0;
 }
+
+// ---- Theme Persistence ----------------------------------------------------
+
+function initTheme() {
+  const saved = window.localStorage.getItem(STORAGE_KEYS.theme);
+  const theme = saved === "light" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", theme);
+}
+
+function toggleTheme() {
+  const current = document.documentElement.getAttribute("data-theme") || "dark";
+  const next = current === "dark" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", next);
+  window.localStorage.setItem(STORAGE_KEYS.theme, next);
+}
+
+// ---- Saved Leads Storage --------------------------------------------------
 
 function getSavedLeads() {
   try {
-    return JSON.parse(window.localStorage.getItem(savedStorageKey)) || [];
+    const raw = window.localStorage.getItem(STORAGE_KEYS.saved) || window.localStorage.getItem(STORAGE_KEYS.legacySaved);
+    return raw ? JSON.parse(raw) : [];
   } catch {
     return [];
   }
 }
 
 function setSavedLeads(leads) {
-  window.localStorage.setItem(savedStorageKey, JSON.stringify(leads));
+  window.localStorage.setItem(STORAGE_KEYS.saved, JSON.stringify(leads));
+  updateSavedBadge();
 }
 
 function isLeadSaved(id) {
   return getSavedLeads().some((lead) => lead.id === id);
 }
 
-function findSignalById(id) {
-  return signals.find((signal) => signal.id === id);
+function updateSavedBadge() {
+  if (savedCountBadge) savedCountBadge.textContent = String(getSavedLeads().length);
 }
 
-function saveLead(id) {
-  const signal = findSignalById(id);
-  if (!signal) return;
+function toggleSaveLead(id) {
   const leads = getSavedLeads();
-  if (leads.some((lead) => lead.id === id)) return;
-  const priority = signal.priority || scoreSignal(signal);
-  leads.unshift({
-    id: signal.id,
-    title: signal.title,
-    summary: signal.summary,
-    source: signal.source,
-    sourceUrl: signal.sourceUrl,
-    sourceType: signal.sourceType || "Source",
-    location: signal.location,
-    date: signal.date,
-    score: priority.score,
-    label: priority.label,
-    savedAt: new Date().toISOString(),
-    nextMoves: signal.nextMoves || []
-  });
-  setSavedLeads(leads);
-  renderSavedLeads();
+  const exists = leads.some((lead) => lead.id === id);
+  if (exists) {
+    setSavedLeads(leads.filter((lead) => lead.id !== id));
+    showToast("Removed from saved leads");
+  } else {
+    const signal = signals.find((item) => item.id === id);
+    if (!signal) return;
+    leads.unshift({
+      id: signal.id,
+      title: signal.title,
+      summary: signal.summary,
+      source: signal.source,
+      sourceUrl: signal.sourceUrl,
+      extractionMethod: signal.extractionMethod || signal.sourceType || "Verified",
+      location: signal.location,
+      date: formatSignalDate(signal),
+      rank: getRank(signal),
+      score: getScore(signal),
+      highlights: signal.highlights || null,
+      savedAt: new Date().toISOString()
+    });
+    setSavedLeads(leads);
+    showToast("Saved lead to shortlist");
+  }
+  renderRadar();
+  if (activeSection === "saved") renderSavedLeads();
 }
 
-function deleteLead(id) {
-  setSavedLeads(getSavedLeads().filter((lead) => lead.id !== id));
-  renderSavedLeads();
-  renderSignals();
+// ---- Filtering & Selection ------------------------------------------------
+
+function getFilteredSignals() {
+  const q = searchQuery.trim().toLowerCase();
+
+  let list = [...signals].sort((a, b) => getRank(a) - getRank(b) || getScore(b) - getScore(a));
+
+  if (activeQuickView === "top10") {
+    // Balanced Top 10 strictly respecting the 4-lane priority hierarchy (1 -> 2 -> 3 -> 4)
+    const targetCaps = { 1: 3, 2: 3, 3: 2, 4: 2 };
+    const picked = [];
+    const pool = list.filter((item) => getRank(item) <= 4);
+    for (const rank of [1, 2, 3, 4]) {
+      const laneItems = pool.filter((item) => getRank(item) === rank).slice(0, targetCaps[rank]);
+      picked.push(...laneItems);
+    }
+    // Backfill up to 10 in strict rank order if any lane had fewer items than its cap
+    for (const item of pool) {
+      if (picked.length >= 10) break;
+      if (!picked.includes(item)) picked.push(item);
+    }
+    list = picked.sort((a, b) => getRank(a) - getRank(b) || getScore(b) - getScore(a));
+  } else if (activeQuickView === "travel") {
+    list = list.filter((item) => getRank(item) <= 2);
+  } else if (activeQuickView === "outreach") {
+    list = list.filter((item) => getRank(item) === 4);
+  }
+
+  if (activeLane !== "all") {
+    const targetRank = Number(activeLane);
+    list = list.filter((item) => getRank(item) === targetRank);
+  } else if (activeQuickView === "all") {
+    // Keep main default view strictly on Ranks 1–4 unless Watchlist chip is explicitly selected
+    list = list.filter((item) => getRank(item) <= 4);
+  }
+
+  if (q) {
+    list = list.filter((item) => {
+      const hay = [
+        item.title,
+        item.summary,
+        item.location,
+        item.source,
+        item.extractionMethod,
+        ...(item.tags || []),
+        ...(item.highlights?.perks || []),
+        ...(item.highlights?.leaders || []),
+        ...(item.highlights?.bullets || []),
+        item.dossier?.company
+      ]
+        .filter(Boolean)
+        .join(" ")
+        .toLowerCase();
+      return hay.includes(q);
+    });
+  }
+
+  return list;
 }
+
+function updateMetricsAndCounts() {
+  const priorityPool = signals.filter((s) => getRank(s) <= 4);
+  const byRank = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+  signals.forEach((s) => {
+    const r = getRank(s);
+    if (byRank[r] !== undefined) byRank[r] += 1;
+  });
+
+  const setText = (sel, val) => {
+    const el = document.querySelector(sel);
+    if (el) el.textContent = String(val);
+  };
+
+  setText("#metricSignals", priorityPool.length);
+  setText("#metricTop10", Math.min(priorityPool.length, 10));
+  setText("#metricTravel", byRank[1] + byRank[2]);
+  setText("#metricOutreach", byRank[4]);
+  setText("#countAll", priorityPool.length);
+  setText("#countR1", byRank[1]);
+  setText("#countR2", byRank[2]);
+  setText("#countR3", byRank[3]);
+  setText("#countR4", byRank[4]);
+  setText("#countR5", byRank[5]);
+}
+
+// ---- TAB 1: Radar Board Rendering -----------------------------------------
+
+function renderRadar() {
+  updateMetricsAndCounts();
+  const filtered = getFilteredSignals();
+
+  if (filtered.length === 0) {
+    newsStack.innerHTML = `
+      <div class="empty-state">
+        <h3>No opportunities match this filter</h3>
+        <p>Clear your search query or switch back to All Lanes to view every verified opportunity from today's scan.</p>
+        <button class="btn-primary-sm" type="button" data-reset-filters>Reset Filters</button>
+      </div>
+    `;
+    return;
+  }
+
+  // Group into ordered priority lanes
+  const groups = new Map();
+  for (const item of filtered) {
+    const rank = getRank(item);
+    if (!groups.has(rank)) groups.set(rank, []);
+    groups.get(rank).push(item);
+  }
+
+  let cardIndex = 0;
+  let html = "";
+  for (const [rank, groupItems] of groups.entries()) {
+    const meta = RANK_META[rank] || RANK_META[5];
+    html += `
+      <section class="lane-section rank-${rank}">
+        <div class="lane-section-head">
+          <div class="lane-section-title">
+            <span class="lane-badge rank-${rank}">${escapeHtml(meta.label)}</span>
+            <h2>${escapeHtml(meta.name)}</h2>
+          </div>
+          <span class="lane-section-note">${escapeHtml(meta.note)} · ${groupItems.length}</span>
+        </div>
+        <div class="cards-grid">
+          ${groupItems.map((signal) => renderCard(signal, cardIndex++)).join("")}
+        </div>
+      </section>
+    `;
+  }
+
+  newsStack.innerHTML = html;
+}
+
+function renderCard(signal, index) {
+  const rank = getRank(signal);
+  const score = getScore(signal);
+  const saved = isLeadSaved(signal.id);
+  const hl = signal.highlights || {};
+  const perks = hl.perks || [];
+  const leaders = hl.leaders || [];
+  const bullets = hl.bullets || [];
+  const funding = signal.priority?.signals?.funding || {};
+  const href = safeUrl(signal.sourceUrl);
+  const delay = Math.min(index * 45, 360);
+
+  const fundingChip = rank === 4 && funding.amountDisplay
+    ? `<span class="meta-chip funding">${escapeHtml(funding.amountDisplay)}${funding.series ? ` · Series ${escapeHtml(funding.series)}` : ""}</span>`
+    : "";
+
+  const perkChips = perks
+    .map((perk) => `<span class="meta-chip perk">${escapeHtml(perk)}</span>`)
+    .join("");
+
+  const leadersBlock = leaders.length > 0
+    ? `
+      <div class="leaders-row">
+        ${leaders.map((leader) => `<span class="leader-chip">${escapeHtml(leader)}</span>`).join("")}
+      </div>
+    `
+    : "";
+
+  const wrapperWarning = signal.linkIsWrapper
+    ? `<p class="wrapper-note">Google News redirect link — search "${escapeHtml(signal.title.slice(0, 48))}" for the direct organizer page.</p>`
+    : "";
+
+  return `
+    <article class="bezel-shell radar-card rank-${rank}" data-id="${escapeHtml(signal.id)}" style="animation-delay:${delay}ms">
+      <div class="bezel-core">
+        <div class="card-top-row">
+          <div class="card-source-cluster">
+            <span class="tech-pill">${escapeHtml(signal.extractionMethod || signal.sourceType || "Verified")}</span>
+            <span class="source-name">${escapeHtml(signal.source)}</span>
+          </div>
+          <div class="score-cluster">
+            <span class="score-pill" title="Priority score within lane">${escapeHtml(score)}/100</span>
+            <button
+              class="bookmark-btn ${saved ? "saved" : ""}"
+              type="button"
+              data-save-id="${escapeHtml(signal.id)}"
+              title="${saved ? "Remove from saved" : "Save lead"}"
+              aria-label="${saved ? "Remove from saved" : "Save lead"}"
+            >
+              <svg class="icon" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4V4z" ${saved ? 'fill="currentColor"' : ""}/></svg>
+            </button>
+          </div>
+        </div>
+
+        <h3 class="card-title">${escapeHtml(signal.title)}</h3>
+        <p class="card-summary">${escapeHtml(signal.summary)}</p>
+
+        <div class="meta-chips">
+          <span class="meta-chip mono">${escapeHtml(formatSignalDate(signal))}</span>
+          <span class="meta-chip">${escapeHtml(signal.location || "Global")}</span>
+          ${fundingChip}
+          ${perkChips}
+        </div>
+
+        <div class="highlights-box">
+          <div class="highlights-head">
+            <span>Key highlights</span>
+            <span>${escapeHtml(hl.travelNote || signal.cost || "")}</span>
+          </div>
+          <ul class="highlights-list">
+            ${(bullets.length ? bullets : [signal.why || "Verified opportunity for HandiAds."])
+              .map((b) => `<li>${escapeHtml(b)}</li>`)
+              .join("")}
+          </ul>
+          ${leadersBlock}
+        </div>
+
+        ${wrapperWarning}
+
+        <div class="card-actions">
+          <div class="action-group">
+            ${href ? `<a class="btn-primary-sm" href="${href}" target="_blank" rel="noopener noreferrer">Open Official ↗</a>` : ""}
+            <button class="btn-subtle-sm" type="button" data-toggle-details="${escapeHtml(signal.id)}">
+              ${rank === 4 ? "Dossier &amp; Pitch" : "Details"}
+            </button>
+          </div>
+          <button class="btn-subtle-sm" type="button" data-create-content="${escapeHtml(signal.id)}">
+            Create Reel
+          </button>
+        </div>
+
+        <div class="card-drawer">
+          ${renderCardDrawer(signal)}
+        </div>
+      </div>
+    </article>
+  `;
+}
+
+function renderCardDrawer(signal) {
+  const reasons = signal.priority?.reasons || [];
+  const nextMoves = signal.nextMoves || [];
+  const outreach = signal.outreach || null;
+  const dossier = signal.dossier || null;
+
+  let outreachHtml = "";
+  if (dossier || outreach) {
+    const people = dossier?.people?.length ? dossier.people : outreach?.people || [];
+    const emails = dossier?.emails || [];
+    const channels = outreach?.channels || [];
+    const opener = dossier?.conversationOpener || outreach?.pitchAngle || "";
+
+    outreachHtml = `
+      <div class="dossier-panel">
+        <div class="drawer-block">
+          <h4>${getRank(signal) === 4 ? "Company research dossier &amp; ad audit" : "Contacts &amp; speaker prep"}</h4>
+          ${dossier?.website ? `<p><strong>Website:</strong> <a class="channel-pill" href="${safeUrl(dossier.website)}" target="_blank" rel="noopener noreferrer">${escapeHtml(dossier.website.replace(/^https?:\/\//, ""))}</a> ${dossier.websiteConfidence < 50 ? "(unconfirmed name match)" : ""}</p>` : ""}
+          ${dossier?.description ? `<p style="margin-top:6px">${escapeHtml(dossier.description)}</p>` : ""}
+          ${emails.length ? `<p style="margin-top:6px"><strong>Public email:</strong> <span class="mono">${emails.map((e) => escapeHtml(e)).join(", ")}</span></p>` : ""}
+          ${people.length ? `<p style="margin-top:6px"><strong>Key people:</strong> ${people.map((p) => `${escapeHtml(p.name)} (${escapeHtml(p.role)})`).join(" · ")}</p>` : ""}
+        </div>
+
+        ${channels.length ? `
+          <div class="channel-links">
+            ${channels
+              .filter((c) => safeUrl(c.url))
+              .map((c) => `<a class="channel-pill ${c.kind === "audit" ? "audit" : ""}" href="${safeUrl(c.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(c.label)} ↗</a>`)
+              .join("")}
+          </div>
+        ` : ""}
+
+        ${opener ? `
+          <div class="drawer-block">
+            <h4>Ready-to-send pitch opener</h4>
+            <div class="pitch-box">${escapeHtml(opener)}</div>
+            <div style="margin-top:8px">
+              <button class="btn-subtle-sm" type="button" data-copy-text="${escapeHtml(opener)}">Copy Pitch DM</button>
+            </div>
+          </div>
+        ` : ""}
+      </div>
+    `;
+  }
+
+  return `
+    <div class="drawer-block">
+      <h4>Why it matters for HandiAds</h4>
+      <p>${escapeHtml(signal.why || signal.highlights?.whyHandiAds || "")}</p>
+    </div>
+
+    ${outreachHtml}
+
+    <div class="drawer-block">
+      <h4>Recommended next moves</h4>
+      <ul class="drawer-list">
+        ${nextMoves.map((move) => `<li>${escapeHtml(move)}</li>`).join("")}
+      </ul>
+    </div>
+
+    <div class="drawer-block">
+      <h4>Score breakdown (${escapeHtml(getScore(signal))}/100)</h4>
+      <ul class="drawer-list">
+        ${reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}
+      </ul>
+    </div>
+  `;
+}
+
+// ---- TAB 2: Growth Ops (100% Live Data-Driven) ----------------------------
+
+function renderGrowthOps() {
+  if (!growthGrid) return;
+
+  const fundedLeads = signals.filter((s) => getRank(s) === 4);
+  const travelLeads = signals
+    .filter((s) => getRank(s) <= 2)
+    .sort((a, b) => {
+      const ta = a.eventStart ? new Date(a.eventStart).getTime() : Number.MAX_SAFE_INTEGER;
+      const tb = b.eventStart ? new Date(b.eventStart).getTime() : Number.MAX_SAFE_INTEGER;
+      return ta - tb;
+    });
+  const vipLeads = signals.filter((s) => getRank(s) === 3);
+
+  const plan = feedPayload?.sourcePlan || {};
+  const protocols = plan.protocolsUsed || {};
+  const failed = feedPayload?.failedFeeds || [];
+
+  growthGrid.innerHTML = `
+    <!-- 1. Live Agency Sales Pipeline (Rank 4 Funded Leads) -->
+    <section>
+      <div class="ops-panel-head">
+        <h2>Agency Pitch Pipeline (Newly Funded Startups)</h2>
+        <span>${fundedLeads.length} live prospects with instant Meta &amp; Google Ad audit links</span>
+      </div>
+      ${fundedLeads.length ? `
+        <div class="ops-grid-2">
+          ${fundedLeads.map((lead) => {
+            const funding = lead.priority?.signals?.funding || {};
+            const opener = lead.dossier?.conversationOpener || lead.outreach?.pitchAngle || "";
+            const metaAudit = lead.outreach?.channels?.find((c) => /meta ad/i.test(c.label));
+            const googleAudit = lead.outreach?.channels?.find((c) => /google ads/i.test(c.label));
+            const linkedinLink = lead.outreach?.channels?.find((c) => c.kind === "linkedin");
+            return `
+              <article class="bezel-shell">
+                <div class="bezel-core">
+                  <div class="card-top-row">
+                    <span class="meta-chip funding">${escapeHtml(funding.amountDisplay || "Funded")}${funding.series ? ` · Series ${escapeHtml(funding.series)}` : ""}</span>
+                    <span class="source-name">${escapeHtml(lead.location)} · ${escapeHtml(lead.source)}</span>
+                  </div>
+                  <h3 class="card-title">${escapeHtml(funding.company || lead.title)}</h3>
+                  <p class="card-summary">${escapeHtml(lead.title)}</p>
+                  ${lead.dossier?.emails?.length ? `<p class="mono" style="font-size:12px;color:var(--accent);margin:0 0 10px">Email: ${escapeHtml(lead.dossier.emails.join(", "))}</p>` : ""}
+                  <div class="channel-links" style="margin-bottom:12px">
+                    ${metaAudit ? `<a class="channel-pill audit" href="${safeUrl(metaAudit.url)}" target="_blank" rel="noopener noreferrer">Audit Meta Ads ↗</a>` : ""}
+                    ${googleAudit ? `<a class="channel-pill audit" href="${safeUrl(googleAudit.url)}" target="_blank" rel="noopener noreferrer">Google Ads Check ↗</a>` : ""}
+                    ${linkedinLink ? `<a class="channel-pill" href="${safeUrl(linkedinLink.url)}" target="_blank" rel="noopener noreferrer">Founder LinkedIn ↗</a>` : ""}
+                    ${lead.dossier?.website ? `<a class="channel-pill" href="${safeUrl(lead.dossier.website)}" target="_blank" rel="noopener noreferrer">Website ↗</a>` : ""}
+                  </div>
+                  <div class="card-actions">
+                    <button class="btn-primary-sm" type="button" data-copy-text="${escapeHtml(opener)}">Copy Founder Pitch DM</button>
+                    <button class="btn-subtle-sm" type="button" data-create-content="${escapeHtml(lead.id)}">Turn into Reel</button>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join("")}
+        </div>
+      ` : `<div class="empty-state"><h3>No funded leads in current scan</h3><p>Trigger a fresh scan to pull new Indian and global startup rounds.</p></div>`}
+    </section>
+
+    <!-- 2. Chronological Founder Travel Calendar (Rank 1 & Rank 2) -->
+    <section>
+      <div class="ops-panel-head">
+        <h2>Founder Travel Calendar (Sponsored &amp; Near India)</h2>
+        <span>Sorted chronologically from Ahmedabad · ${travelLeads.length} upcoming opportunities</span>
+      </div>
+      <div class="ops-timeline">
+        ${travelLeads.map((ev) => `
+          <div class="timeline-row">
+            <div class="timeline-date">${escapeHtml(formatSignalDate(ev))}</div>
+            <div class="timeline-info">
+              <strong>
+                <span class="lane-badge rank-${getRank(ev)}" style="margin-right:8px">${escapeHtml(RANK_META[getRank(ev)].short)}</span>
+                ${escapeHtml(ev.title)}
+              </strong>
+              <span>${escapeHtml(ev.location)} · ${escapeHtml(ev.highlights?.travelNote || "")}${ev.highlights?.perks?.length ? ` · Perks: ${escapeHtml(ev.highlights.perks.join(", "))}` : ""}</span>
+            </div>
+            <a class="btn-subtle-sm" href="${safeUrl(ev.sourceUrl)}" target="_blank" rel="noopener noreferrer">Open ↗</a>
+          </div>
+        `).join("")}
+      </div>
+    </section>
+
+    <!-- 3. VIP & Executive Rooms (Rank 3) -->
+    <section>
+      <div class="ops-panel-head">
+        <h2>Executive &amp; Policy Rooms (Rank 3)</h2>
+        <span>High-leverage conferences with MNC CEOs, VPs, and Government Heads</span>
+      </div>
+      <div class="ops-grid-2">
+        ${vipLeads.map((ev) => `
+          <article class="bezel-shell">
+            <div class="bezel-core">
+              <div class="card-top-row">
+                <span class="lane-badge rank-3">${escapeHtml(formatSignalDate(ev))}</span>
+                <span class="source-name">${escapeHtml(ev.location)}</span>
+              </div>
+              <h3 class="card-title">${escapeHtml(ev.title)}</h3>
+              ${ev.highlights?.leaders?.length ? `
+                <div class="leaders-row" style="margin:0 0 12px;padding:0;border:0">
+                  ${ev.highlights.leaders.map((l) => `<span class="leader-chip">${escapeHtml(l)}</span>`).join("")}
+                </div>
+              ` : ""}
+              <div class="card-actions">
+                <a class="btn-primary-sm" href="${safeUrl(ev.sourceUrl)}" target="_blank" rel="noopener noreferrer">Official Summit ↗</a>
+                ${ev.outreach?.channels?.[0] ? `<a class="btn-subtle-sm" href="${safeUrl(ev.outreach.channels[0].url)}" target="_blank" rel="noopener noreferrer">Speakers on LinkedIn ↗</a>` : ""}
+              </div>
+            </div>
+          </article>
+        `).join("")}
+      </div>
+    </section>
+
+    <!-- 4. Live Multi-Protocol Data Engine Telemetry -->
+    <section>
+      <div class="ops-panel-head">
+        <h2>Data Engine &amp; Technology Telemetry</h2>
+        <span>Multi-protocol ingestion (JSON APIs + Schema.org JSON-LD + Next.js Hydration + Curated Calendars + RSS)</span>
+      </div>
+      <div class="telemetry-grid">
+        <div class="telemetry-card">
+          <strong>${escapeHtml(feedPayload?.searchedFeeds || 0)}</strong>
+          <span>Live feeds &amp; official sources scanned</span>
+        </div>
+        <div class="telemetry-card">
+          <strong>${escapeHtml(plan.fetchedSignals || 0)} → ${escapeHtml(plan.finalItems || signals.length)}</strong>
+          <span>Raw signals filtered down to elite ranked leads</span>
+        </div>
+        <div class="telemetry-card">
+          <strong>${escapeHtml(failed.length)}</strong>
+          <span>Sources unavailable on latest run</span>
+        </div>
+      </div>
+
+      <div class="bezel-shell" style="margin-top:14px">
+        <div class="bezel-core">
+          <div class="drawer-block">
+            <h4>Active extraction protocols delivering today's leads</h4>
+            <div class="meta-chips" style="margin:8px 0 0">
+              ${Object.entries(protocols).map(([proto, count]) => `
+                <span class="tech-pill">${escapeHtml(proto)}: <strong style="margin-left:5px;color:var(--accent)">${escapeHtml(count)}</strong></span>
+              `).join("") || `<span class="tech-pill">Waiting for telemetry</span>`}
+            </div>
+            ${failed.length ? `<p style="margin-top:12px;font-size:12.5px;color:var(--rank-3)">Temporary upstream errors on last run: ${failed.map((f) => escapeHtml(f.name)).join(", ")}</p>` : ""}
+          </div>
+        </div>
+      </div>
+    </section>
+  `;
+}
+
+// ---- TAB 3: Content Studio (Fact-Grounded, Non-AI-Slop) -------------------
+
+function populateContentSelector() {
+  if (!contentSignal) return;
+  const previous = contentSignal.value;
+  const ordered = [...signals]
+    .filter((s) => getRank(s) <= 4)
+    .sort((a, b) => getRank(a) - getRank(b) || getScore(b) - getScore(a));
+
+  contentSignal.innerHTML = ordered
+    .map((s) => `<option value="${escapeHtml(s.id)}">[R${getRank(s)} · ${getScore(s)}] ${escapeHtml(s.title.slice(0, 72))}</option>`)
+    .join("");
+
+  if (previous && ordered.some((s) => s.id === previous)) {
+    contentSignal.value = previous;
+  }
+}
+
+function buildContentPack(signal, format, tone) {
+  const rank = getRank(signal);
+  const hl = signal.highlights || {};
+  const bullets = hl.bullets || [];
+  const perks = hl.perks || [];
+  const leaders = hl.leaders || [];
+  const funding = signal.priority?.signals?.funding || {};
+  const dateText = formatSignalDate(signal);
+  const shortTitle = signal.title.replace(/\s*\|\s*.*$/, "").trim();
+  const fact1 = bullets[0] || signal.summary;
+  const fact2 = bullets[1] || hl.whyHandiAds || signal.why;
+
+  // Tailored 3-second hooks by lane + tone
+  const hookPools = {
+    1: [
+      `You don't need a ₹5L travel budget to get in international founder rooms — ${shortTitle} covers ${perks.join(" + ") || "funded travel"}.`,
+      `Most Indian agency founders ignore funded global programs. Here's one open right now: ${shortTitle}.`,
+      `Stop paying full price for global conferences until you check funded cohorts like ${shortTitle}.`
+    ],
+    2: [
+      `${shortTitle} is ${hl.travelNote?.toLowerCase() || "a short flight from Gujarat"} — and here is why we're tracking it at HandiAds.`,
+      `One 3-hour flight from Ahmedabad puts you in front of ${hl.scale || "thousands of founders & investors"} at ${shortTitle}.`,
+      `Why I'm putting ${shortTitle} (${signal.location}) on our founder travel calendar for ${dateText}.`
+    ],
+    3: [
+      `${leaders[0] || "Top global tech executives"} are gathering at ${shortTitle} (${dateText}) — here's the real marketing signal.`,
+      `What happens when ${leaders.slice(0, 2).join(" & ") || "enterprise AI leaders"} share one stage at ${shortTitle}?`,
+      `If you run paid ads in 2027, pay attention to what's coming out of ${shortTitle}.`
+    ],
+    4: [
+      `${funding.company || "This startup"} just raised ${funding.amountDisplay || "fresh capital"} — here is the exact 90-day ad playbook they'll run next.`,
+      `Breaking down ${funding.company || shortTitle}'s ${funding.amountDisplay || "new"} raise through a performance marketer's lens.`,
+      `When an Indian startup closes ${funding.amountDisplay || "a big round"}, ad spend scales fast — unless they miss this one funnel leak.`
+    ]
+  };
+
+  const hooks = hookPools[rank] || hookPools[2];
+  const primaryHook = hooks[variationSeed % hooks.length];
+
+  const angleLead = {
+    founder: `As a founder building HandiAds out of Gujarat, I scan these signals every morning for distribution, not headlines.`,
+    teardown: `Looking at this strictly through CAC, creative velocity, and funnel conversion — here's where real ad budgets shift next.`,
+    travel: `Here is our exact founder prep checklist before booking a seat or applying: verify dates, map 10 meetings, film daily proof.`,
+    advisory: `If you're a D2C or SaaS brand planning next quarter's ad spend, this changes how you should budget.`
+  }[tone] || "";
+
+  if (format === "linkedin") {
+    const postBody = [
+      primaryHook,
+      "",
+      `The concrete details (${dateText} · ${signal.location}):`,
+      `• ${fact1}`,
+      `• ${fact2}`,
+      leaders.length ? `• Decision makers in the room: ${leaders.slice(0, 3).join(", ")}` : "",
+      "",
+      angleLead,
+      "",
+      rank === 4
+        ? `At HandiAds, whenever a ${funding.indiaBased ? "homegrown Indian" : "fast-scaling"} company like ${funding.company || "this"} closes ${funding.amountDisplay || "a round"}, we audit two things immediately: creative testing cadence in Meta Ad Library and landing-page message match.`
+        : `Our 3-step filter at HandiAds before committing founder time: (1) direct cost vs. sponsored support, (2) confirmed decision-makers attending, (3) 10 booked meetings before boarding.`,
+      "",
+      `Source: ${signal.sourceUrl}`,
+      "",
+      `Are you tracking ${rank === 4 ? "post-funding acquisition plays" : "high-ROI founder rooms"} for 2027? Drop a comment if you want our checklist.`
+    ]
+      .filter((line, idx, arr) => !(line === "" && arr[idx - 1] === ""))
+      .join("\n");
+
+    return {
+      mode: "linkedin",
+      headline: `LinkedIn Founder Post · ${shortTitle}`,
+      hooks,
+      primaryText: postBody,
+      caption: postBody
+    };
+  }
+
+  if (format === "carousel") {
+    const slides = [
+      { label: "Slide 1 · Cover", title: primaryHook, note: "Bold high-contrast text over dark canvas + HandiAds mark." },
+      { label: "Slide 2 · The Signal", title: shortTitle, note: `${dateText} · ${signal.location}. ${fact1}` },
+      { label: "Slide 3 · Why It Matters", title: "The business leverage", note: `${fact2}` },
+      {
+        label: "Slide 4 · Playbook",
+        title: rank === 4 ? "What we'd audit first" : "Founder action checklist",
+        note: (signal.nextMoves || []).slice(0, 2).join(" ")
+      },
+      {
+        label: "Slide 5 · CTA",
+        title: "Save this for your Q1/Q2 roadmap",
+        note: "Follow @handiads for daily founder radar breakdowns & performance ad teardowns."
+      }
+    ];
+    const caption = `${primaryHook}\n\nSwipe through the 5-slide breakdown of ${shortTitle} (${signal.location}).\n\nSave this post if you're planning growth moves for 2027.\n\n#HandiAds #PerformanceMarketing #FounderRadar #IndianStartups`;
+    return { mode: "carousel", headline: `5-Slide Carousel · ${shortTitle}`, hooks, slides, caption };
+  }
+
+  // Default: 35-second Instagram Reel
+  const beats = [
+    { time: "0:00–0:04", title: "Hook (Face to camera + screen pop)", text: primaryHook },
+    { time: "0:04–0:12", title: "Proof & Specifics (Show official page)", text: `Show ${signal.source} on screen. Read exact fact: ${fact1}` },
+    { time: "0:12–0:22", title: "Founder / Agency Angle", text: `${angleLead} ${fact2}` },
+    {
+      time: "0:22–0:30",
+      title: "Concrete Next Move",
+      text: (signal.nextMoves || [])[0] || "Verify eligibility and map out 10 decision-maker meetings before committing."
+    },
+    {
+      time: "0:30–0:35",
+      title: "Tight CTA",
+      text: `Comment "RADAR" if you want the direct official link to ${shortTitle}.`
+    }
+  ];
+
+  const fullScript = beats.map((b) => `[${b.time}] ${b.title}\n${b.text}`).join("\n\n");
+  const caption = `${primaryHook}\n\nDetails:\n• ${fact1}\n• ${dateText} · ${signal.location}\n\nComment "RADAR" and I'll DM you the official link.\n\n#HandiAds #PerformanceMarketing #GujaratFounders #StartupGrowth`;
+
+  return { mode: "reel", headline: `35s Instagram Reel · ${shortTitle}`, hooks, beats, primaryText: fullScript, caption };
+}
+
+function renderContentStudio() {
+  if (!postOutput) return;
+  const selected = signals.find((s) => s.id === contentSignal?.value) || signals[0];
+  if (!selected) {
+    postOutput.innerHTML = `<div class="empty-state"><h3>No live leads loaded yet</h3><p>Wait for the feed to load to build fact-grounded scripts.</p></div>`;
+    return;
+  }
+
+  const tone = contentTone?.value || "founder";
+  const pack = buildContentPack(selected, activeFormat, tone);
+
+  let bodyHtml = "";
+  if (pack.mode === "reel") {
+    bodyHtml = `
+      <div class="bezel-shell">
+        <div class="bezel-core">
+          <div class="script-block-head">
+            <h3>${escapeHtml(pack.headline)}</h3>
+            <button class="btn-primary-sm" type="button" data-copy-text="${escapeHtml(pack.primaryText)}">Copy Script</button>
+          </div>
+          <div class="beat-list">
+            ${pack.beats.map((b) => `
+              <div class="beat-row">
+                <span class="beat-time">${escapeHtml(b.time)}</span>
+                <div class="beat-copy">
+                  <strong>${escapeHtml(b.title)}</strong>
+                  <span>${escapeHtml(b.text)}</span>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      </div>
+    `;
+  } else if (pack.mode === "carousel") {
+    const copySlides = pack.slides.map((s) => `${s.label}\n${s.title}\n${s.note}`).join("\n\n");
+    bodyHtml = `
+      <div class="bezel-shell">
+        <div class="bezel-core">
+          <div class="script-block-head">
+            <h3>${escapeHtml(pack.headline)}</h3>
+            <button class="btn-primary-sm" type="button" data-copy-text="${escapeHtml(copySlides)}">Copy All Slides</button>
+          </div>
+          <div class="beat-list">
+            ${pack.slides.map((s) => `
+              <div class="beat-row" style="grid-template-columns:125px minmax(0,1fr)">
+                <span class="beat-time">${escapeHtml(s.label)}</span>
+                <div class="beat-copy">
+                  <strong>${escapeHtml(s.title)}</strong>
+                  <span>${escapeHtml(s.note)}</span>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      </div>
+    `;
+  } else {
+    bodyHtml = `
+      <div class="bezel-shell">
+        <div class="bezel-core">
+          <div class="script-block-head">
+            <h3>${escapeHtml(pack.headline)}</h3>
+            <button class="btn-primary-sm" type="button" data-copy-text="${escapeHtml(pack.primaryText)}">Copy LinkedIn Post</button>
+          </div>
+          <pre class="script-pre">${escapeHtml(pack.primaryText)}</pre>
+        </div>
+      </div>
+    `;
+  }
+
+  postOutput.innerHTML = `
+    <div class="bezel-shell">
+      <div class="bezel-core">
+        <div class="script-block-head">
+          <h3>Alternative 3-second hooks</h3>
+          <span class="tech-pill">Rank ${getRank(selected)} · ${escapeHtml(selected.location)}</span>
+        </div>
+        <ul class="highlights-list">
+          ${pack.hooks.map((h) => `<li>${escapeHtml(h)}</li>`).join("")}
+        </ul>
+      </div>
+    </div>
+
+    ${bodyHtml}
+
+    <div class="bezel-shell">
+      <div class="bezel-core">
+        <div class="script-block-head">
+          <h3>Ready-to-paste caption</h3>
+          <button class="btn-subtle-sm" type="button" data-copy-text="${escapeHtml(pack.caption)}">Copy Caption</button>
+        </div>
+        <pre class="script-pre">${escapeHtml(pack.caption)}</pre>
+      </div>
+    </div>
+  `;
+}
+
+// ---- TAB 4: Saved Leads ---------------------------------------------------
 
 function renderSavedLeads() {
   if (!savedList) return;
-  const query = (savedSearch?.value || "").trim().toLowerCase();
+  const q = (savedSearch?.value || "").trim().toLowerCase();
   const leads = getSavedLeads().filter((lead) =>
-    [lead.title, lead.summary, lead.source, lead.location, lead.label]
+    [lead.title, lead.summary, lead.source, lead.location]
       .filter(Boolean)
       .join(" ")
       .toLowerCase()
-      .includes(query)
+      .includes(q)
   );
 
   if (leads.length === 0) {
     savedList.innerHTML = `
-      <article class="saved-empty">
-        <p class="panel-title">No saved leads</p>
-        <h3>${query ? "No saved leads match your search." : "Save leads from the Radar feed."}</h3>
-      </article>
+      <div class="empty-state" style="grid-column:1/-1">
+        <h3>${q ? "No saved leads match your search" : "No saved leads yet"}</h3>
+        <p>${q ? "Try a different keyword." : "Click the bookmark icon on any Radar card to shortlist sponsored trips, VIP events, or funded companies."}</p>
+      </div>
     `;
     return;
   }
 
   savedList.innerHTML = leads
-    .map(
-      (lead) => `
-      <article class="saved-card">
-        <div class="saved-card-top">
-          <span>${lead.score}/100 · ${lead.label}</span>
-          <button class="delete-button" type="button" data-delete-id="${lead.id}">Delete</button>
-        </div>
-        <h3>${lead.title}</h3>
-        <p>${lead.summary}</p>
-        <div class="card-meta">
-          <span>${lead.source}</span>
-          <span>${lead.sourceType || "Source"}</span>
-          <span>${lead.location}</span>
-          <span>Saved ${new Date(lead.savedAt).toLocaleDateString("en-IN")}</span>
-        </div>
-        <div class="source-row">
-          <a class="source-button" href="${lead.sourceUrl}" target="_blank" rel="noopener noreferrer">
-            Open Source
-          </a>
+    .map((lead) => `
+      <article class="bezel-shell">
+        <div class="bezel-core">
+          <div class="card-top-row">
+            <span class="lane-badge rank-${lead.rank || 5}">${escapeHtml(RANK_META[lead.rank || 5]?.label || "Saved")} · ${escapeHtml(lead.score || 0)}/100</span>
+            <span class="source-name">Saved ${new Date(lead.savedAt).toLocaleDateString("en-IN")}</span>
+          </div>
+          <h3 class="card-title">${escapeHtml(lead.title)}</h3>
+          <p class="card-summary">${escapeHtml(lead.summary)}</p>
+          <div class="meta-chips">
+            <span class="meta-chip">${escapeHtml(lead.location || "Global")}</span>
+            <span class="meta-chip mono">${escapeHtml(lead.date || "")}</span>
+            <span class="meta-chip">${escapeHtml(lead.source || "")}</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn-primary-sm" href="${safeUrl(lead.sourceUrl)}" target="_blank" rel="noopener noreferrer">Open Official ↗</a>
+            <button class="btn-subtle-sm" type="button" data-delete-id="${escapeHtml(lead.id)}">Remove</button>
+          </div>
         </div>
       </article>
-    `
-    )
+    `)
     .join("");
 }
 
-function renderGrowth() {
-  growthGrid.innerHTML = growthIdeas
-    .map(
-      (idea) => `
-      <article class="growth-card">
-        <span class="pill">${idea.label}</span>
-        <h3>${idea.title}</h3>
-        <ul>${idea.points.map((point) => `<li>${point}</li>`).join("")}</ul>
-      </article>
-    `
-    )
-    .join("");
-}
+// ---- Navigation & Events --------------------------------------------------
 
-function renderContentTopicOptions() {
-  if (!contentSignal) return;
-  const currentValue = contentSignal.value;
-  const options = getRankedSignals()
-    .slice(0, 12)
-    .map((signal) => {
-      const priority = signal.priority || scoreSignal(signal);
-      return `<option value="${signal.id}">${priority.score}/100 - ${signal.title}</option>`;
-    })
-    .join("");
+function switchSection(sectionName) {
+  activeSection = sectionName;
+  document.querySelectorAll(".nav-pill").forEach((btn) => {
+    const isTarget = btn.dataset.section === sectionName;
+    btn.classList.toggle("active", isTarget);
+    btn.setAttribute("aria-selected", String(isTarget));
+  });
+  document.querySelectorAll(".section-view").forEach((view) => {
+    view.classList.toggle("active", view.id === `${sectionName}Section`);
+  });
 
-  contentSignal.innerHTML = `
-    <option value="custom">Select a news topic</option>
-    ${options}
-  `;
+  const copy = SECTION_COPY[sectionName] || SECTION_COPY.radar;
+  if (sectionTitle) sectionTitle.textContent = copy.title;
+  if (sectionSubtitle) sectionSubtitle.textContent = copy.sub;
 
-  if ([...contentSignal.options].some((option) => option.value === currentValue)) {
-    contentSignal.value = currentValue;
-  }
-}
-
-function selectedContentSignal() {
-  if (!contentSignal || contentSignal.value === "custom") {
-    return getRankedSignals()[0] || null;
-  }
-  return signals.find((signal) => signal.id === contentSignal.value) || null;
-}
-
-function renderPosts() {
-  const selectedSignal = selectedContentSignal();
-  const topic = selectedSignal?.title || "HandiAds growth signal";
-  const tone = document.querySelector("#contentTone").value;
-  const context = {
-    location: selectedSignal?.location || "Global",
-    why:
-      selectedSignal?.why ||
-      "This topic can become a useful founder insight for HandiAds and its clients.",
-    source: selectedSignal?.source || "Founder Radar",
-    summary:
-      selectedSignal?.summary ||
-      "A market signal that can be converted into content, partnerships, and business action.",
-    nextMoves: selectedSignal?.nextMoves || ["Use this signal to explain what brands should do next."]
-  };
-  const shortTitle = topic.replace(/\s+-\s+[^-]+$/, "");
-  const videoScript = [
-    "Most people scroll past news like this.",
-    `But as the founder of HandiAds, I see a business signal in: ${shortTitle}.`,
-    `This matters because ${context.why}`,
-    `The location or market angle is ${context.location}.`,
-    "For brands, the lesson is simple: attention moves before budgets move.",
-    "When a new market, AI trend, or startup program appears, early movers get cheaper learning.",
-    "HandiAds can use this signal to study demand, meet better networks, and build sharper campaigns.",
-    "If this becomes a real opportunity, the first step is not excitement.",
-    "The first step is verification: source, dates, eligibility, cost, and who is attending.",
-    "Then we convert it into action: meetings, content, client insights, and revenue experiments.",
-    "That is how founders should read news.",
-    "Not as information.",
-    "As distribution, positioning, and growth."
-  ];
-  const ideas = [
-    {
-      title: "Hook options",
-      body: "Use one of these as the first 3 seconds of the video.",
-      extras: [
-        `I found a news signal most marketers will ignore: ${shortTitle}.`,
-        "This is how a performance marketing founder reads global news.",
-        "If you run ads, do not just watch trends. Turn them into distribution."
-      ]
-    },
-    {
-      title: "Short video script",
-      body: `${tone} video script for ${shortTitle}`,
-      extras: videoScript
-    },
-    {
-      title: "Shot plan",
-      body: "Keep it simple and founder-led. Use fast cuts with clear proof.",
-      extras: [
-        "Shot 1: founder looking at the news on laptop or phone.",
-        "Shot 2: screen recording of the source headline.",
-        "Shot 3: founder speaking one key insight.",
-        "Shot 4: quick text overlay: Signal, Market, Action.",
-        "Shot 5: end with HandiAds logo and CTA."
-      ]
-    },
-    {
-      title: "Caption",
-      body: `News is not just information. For HandiAds, ${shortTitle} is a signal to study the market, understand where attention is moving, and convert that into better performance marketing strategy.`,
-      extras: ["CTA: Comment 'RADAR' if you want more founder signals.", "#HandiAds #PerformanceMarketing #FounderJourney #AIMarketing #GrowthMarketing"]
-    },
-    {
-      title: "Use this angle",
-      body: context.summary,
-      extras: context.nextMoves.slice(0, 3)
-    }
-  ];
-
-  if (!selectedSignal) {
-    postOutput.innerHTML = `
-      <article class="post-card">
-        <p class="panel-title">Select news</p>
-        <h3>Choose a news topic from the dropdown to generate content.</h3>
-      </article>
-    `;
-    return;
-  }
-
-  postOutput.innerHTML = `
-    <article class="content-brief">
-      <p class="panel-title">Selected topic</p>
-      <h3>${shortTitle}</h3>
-      <p>${context.why}</p>
-      <span>${context.source} · ${context.location}</span>
-    </article>
-    ${ideas
-      .map(
-        (idea) => `
-        <article class="post-card">
-          <p class="panel-title">${idea.title}</p>
-          <h3>${idea.body}</h3>
-          <ul>${idea.extras.map((extra) => `<li>${extra}</li>`).join("")}</ul>
-        </article>
-      `
-      )
-      .join("")}
-  `;
+  if (sectionName === "growth") renderGrowthOps();
+  if (sectionName === "content") renderContentStudio();
+  if (sectionName === "saved") renderSavedLeads();
+  window.scrollTo({ top: 0, behavior: "auto" });
 }
 
 document.addEventListener("click", (event) => {
-  if (event.target.closest("a")) return;
-
-  const saveButton = event.target.closest("[data-save-id]");
-  if (saveButton) {
-    saveLead(saveButton.dataset.saveId);
-    saveButton.textContent = "Saved";
-    saveButton.classList.add("saved");
+  const navBtn = event.target.closest(".nav-pill[data-section]");
+  if (navBtn) {
+    switchSection(navBtn.dataset.section);
     return;
   }
 
-  const deleteButton = event.target.closest("[data-delete-id]");
-  if (deleteButton) {
-    deleteLead(deleteButton.dataset.deleteId);
+  if (event.target.closest("[data-nav-brand]")) {
+    event.preventDefault();
+    switchSection("radar");
     return;
   }
 
-  const tab = event.target.closest(".tab-button");
-  if (tab) {
-    document.querySelectorAll(".tab-button").forEach((button) => button.classList.remove("active"));
-    tab.classList.add("active");
-    document.querySelectorAll(".section-view").forEach((section) => section.classList.remove("active"));
-    document.querySelector(`#${tab.dataset.section}Section`).classList.add("active");
-    sectionTitle.textContent = sectionTitles[tab.dataset.section];
-    if (tab.dataset.section === "saved") renderSavedLeads();
+  const kpiBtn = event.target.closest(".kpi-tile[data-quick-view]");
+  if (kpiBtn) {
+    activeQuickView = kpiBtn.dataset.quickView;
+    activeLane = "all";
+    document.querySelectorAll(".kpi-tile").forEach((b) => b.classList.toggle("active", b === kpiBtn));
+    document.querySelectorAll(".lane-chip").forEach((c) => c.classList.toggle("active", c.dataset.lane === "all"));
+    if (activeSection !== "radar") switchSection("radar");
+    renderRadar();
+    return;
   }
 
-  const card = event.target.closest(".news-card");
-  if (card) {
-    document.querySelectorAll(".news-card").forEach((item) => {
-      if (item !== card) item.classList.remove("active", "expanded");
-    });
-    card.classList.add("active");
-    const main = event.target.closest(".news-main");
-    if (main) {
-      const isExpanded = card.classList.toggle("expanded");
-      main.setAttribute("aria-expanded", String(isExpanded));
-      newsStack.classList.toggle("reading", isExpanded);
+  const laneChip = event.target.closest(".lane-chip[data-lane]");
+  if (laneChip) {
+    activeLane = laneChip.dataset.lane;
+    activeQuickView = "all";
+    document.querySelectorAll(".lane-chip").forEach((c) => c.classList.toggle("active", c === laneChip));
+    document.querySelectorAll(".kpi-tile").forEach((b) => b.classList.toggle("active", b.dataset.quickView === "all"));
+    renderRadar();
+    return;
+  }
+
+  const saveBtn = event.target.closest("[data-save-id]");
+  if (saveBtn) {
+    toggleSaveLead(saveBtn.dataset.saveId);
+    return;
+  }
+
+  const delBtn = event.target.closest("[data-delete-id]");
+  if (delBtn) {
+    toggleSaveLead(delBtn.dataset.deleteId);
+    return;
+  }
+
+  const toggleBtn = event.target.closest("[data-toggle-details]");
+  if (toggleBtn) {
+    const card = toggleBtn.closest(".radar-card");
+    if (card) {
+      const expanded = card.classList.toggle("expanded");
+      toggleBtn.textContent = expanded ? "Hide Details" : getRank(signals.find((s) => s.id === card.dataset.id)) === 4 ? "Dossier & Pitch" : "Details";
     }
+    return;
+  }
+
+  const createBtn = event.target.closest("[data-create-content]");
+  if (createBtn) {
+    const targetId = createBtn.dataset.createContent;
+    if (contentSignal) contentSignal.value = targetId;
+    switchSection("content");
+    renderContentStudio();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    return;
+  }
+
+  const copyBtn = event.target.closest("[data-copy-text]");
+  if (copyBtn) {
+    copyText(copyBtn.dataset.copyText, "Copied to clipboard");
+    return;
+  }
+
+  const segBtn = event.target.closest(".seg-btn[data-format]");
+  if (segBtn) {
+    activeFormat = segBtn.dataset.format;
+    document.querySelectorAll(".seg-btn").forEach((b) => b.classList.toggle("active", b === segBtn));
+    renderContentStudio();
+    return;
+  }
+
+  if (event.target.closest("[data-reset-filters]")) {
+    activeLane = "all";
+    activeQuickView = "all";
+    searchQuery = "";
+    if (radarSearch) radarSearch.value = "";
+    document.querySelectorAll(".lane-chip").forEach((c) => c.classList.toggle("active", c.dataset.lane === "all"));
+    document.querySelectorAll(".kpi-tile").forEach((b) => b.classList.toggle("active", b.dataset.quickView === "all"));
+    renderRadar();
   }
 });
 
-document.querySelectorAll("[data-filter]").forEach((input) => {
-  input.addEventListener("change", () => {
-    renderSignals();
-    renderContentTopicOptions();
-  });
+document.querySelector("#themeToggleBtn")?.addEventListener("click", toggleTheme);
+
+document.querySelector("#refreshBtn")?.addEventListener("click", () => {
+  window.open(REFRESH_WORKFLOW_URL, "_blank", "noopener,noreferrer");
+  showToast("Opened GitHub Actions scanner");
 });
 
-document.querySelector("#refreshBtn").addEventListener("click", () => {
-  window.open("https://github.com/openclaw-by-hiten/handiads-founder-radar/actions/workflows/refresh-news.yml", "_blank", "noopener,noreferrer");
-  
-  const btn = document.querySelector("#refreshBtn");
-  btn.textContent = "Open Actions";
-  setTimeout(() => {
-    btn.textContent = "Refresh";
-  }, 1600);
+radarSearch?.addEventListener("input", (event) => {
+  searchQuery = event.target.value || "";
+  renderRadar();
 });
-
-document.querySelector("#generatePostBtn").addEventListener("click", renderPosts);
 
 savedSearch?.addEventListener("input", renderSavedLeads);
 
 contentSignal?.addEventListener("change", () => {
-  renderPosts();
+  variationSeed = 0;
+  renderContentStudio();
 });
+
+contentTone?.addEventListener("change", () => {
+  variationSeed = 0;
+  renderContentStudio();
+});
+
+document.querySelector("#generatePostBtn")?.addEventListener("click", () => {
+  variationSeed += 1;
+  renderContentStudio();
+  showToast("Updated hooks and script angle");
+});
+
+document.querySelector("#exportSavedBtn")?.addEventListener("click", () => {
+  const leads = getSavedLeads();
+  if (leads.length === 0) {
+    showToast("No saved leads to export");
+    return;
+  }
+  const blob = new Blob([JSON.stringify(leads, null, 2)], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `handiads-saved-leads-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+  showToast("Exported saved leads JSON");
+});
+
+// ---- Live Feed Loader -----------------------------------------------------
 
 async function loadDailyFeed() {
   try {
     const response = await fetch(`data/daily-feed.json?v=${Date.now()}`, { cache: "no-store" });
-    if (!response.ok) return;
-    const feed = await response.json();
-    if (!Array.isArray(feed.items)) return;
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const payload = await response.json();
+    if (!Array.isArray(payload.items)) throw new Error("Invalid feed schema");
 
-    feedMode = "live";
-    signals = feed.items.map((item) => ({
-      fit: "Watch",
-      tags: [],
-      sponsorship: "Unknown",
-      distanceFromIndia: "remote",
-      airTravel: "unknown",
-      influencerValue: "low",
-      sourceType: "Source",
-      nextMoves: ["Open the source and verify the official page."],
-      ...item
-    }));
+    feedPayload = payload;
+    signals = payload.items;
+
+    const generatedAt = new Date(payload.generatedAt);
+    const ageHours = (Date.now() - generatedAt.getTime()) / (1000 * 60 * 60);
+    const isStale = ageHours > 36;
 
     if (feedStatus) {
-      const generatedAt = new Date(feed.generatedAt);
-      const ageHours = (Date.now() - generatedAt.getTime()) / (1000 * 60 * 60);
-      latestFeedAgeHours = ageHours;
-      const isStale = ageHours > 36;
-      const sourcePlan = feed.sourcePlan || {};
-      const emptyNote =
-        feed.items.length === 0
-          ? ` No active leads passed the strict filters. Scanned ${feed.searchedFeeds || 0} sources, ${sourcePlan.fetchedSignals || 0} raw signals, ${sourcePlan.candidatePagesQueued || 0} candidates, and ${sourcePlan.candidatePagesVerified || 0} verified pages.`
-          : "";
+      feedStatus.classList.toggle("stale", isStale);
+      const timeStr = generatedAt.toLocaleString("en-IN", {
+        timeZone: "Asia/Kolkata",
+        day: "numeric",
+        month: "short",
+        hour: "2-digit",
+        minute: "2-digit"
+      });
       feedStatus.innerHTML = `
-        <strong>${isStale ? "Backend stale" : "Backend active"}</strong>
-        <span>Updated ${generatedAt.toLocaleString("en-IN", {
-          timeZone: "Asia/Kolkata"
-        })}. ${isStale ? "Use Refresh to open the GitHub manual scanner." : "Verify source links before applying."}${emptyNote}</span>
+        <span class="pulse-dot"></span>
+        <span>${isStale ? "Feed stale" : "Live engine"} · ${escapeHtml(timeStr)} IST · ${escapeHtml(payload.searchedFeeds || 0)} sources</span>
       `;
     }
   } catch (error) {
     if (feedStatus) {
+      feedStatus.classList.add("stale");
       feedStatus.innerHTML = `
-        <strong>Demo feed</strong>
-        <span>Local file preview is using sample cards. Hosted app will read the daily backend feed.</span>
+        <span class="pulse-dot"></span>
+        <span>Unable to load daily-feed.json — run local server or open hosted site</span>
       `;
     }
   } finally {
-    renderSignals();
-    renderContentTopicOptions();
-    renderPosts();
+    updateSavedBadge();
+    populateContentSelector();
+    renderRadar();
+    renderGrowthOps();
+    renderContentStudio();
+    renderSavedLeads();
   }
 }
 
+initTheme();
 loadDailyFeed();
-renderGrowth();
-renderContentTopicOptions();
-renderPosts();
-renderSavedLeads();

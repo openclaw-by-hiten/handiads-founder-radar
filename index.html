@@ -1,140 +1,240 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HandiAds Founder Radar</title>
+    <title>HandiAds Founder Radar — Executive Opportunity Intelligence</title>
+    <meta
+      name="description"
+      content="Daily founder intelligence for HandiAds: sponsored trips, near-India summits, MNC executive rooms, and newly funded startup outreach."
+    />
     <link rel="icon" type="image/png" href="assets/favicon.png" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=20261218-v2" />
   </head>
   <body>
-    <main class="app-shell">
-      <aside class="sidebar" aria-label="App navigation">
-        <div class="brand-block">
-          <img class="brand-mark" src="assets/favicon.png" alt="HandiAds" />
-          <div>
-            <p class="eyebrow">HandiAds</p>
-            <h1>Founder Radar</h1>
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Floating Glass Top Navigation -->
+    <header class="top-nav-wrap">
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a class="brand-lockup" href="#radar" data-nav-brand>
+          <span class="brand-badge">
+            <img src="assets/favicon.png" alt="HandiAds mark" width="28" height="28" />
+          </span>
+          <span class="brand-copy">
+            <strong>HandiAds</strong>
+            <span>Founder Radar</span>
+          </span>
+        </a>
+
+        <div class="nav-pills" role="tablist" aria-label="Workspace views">
+          <button class="nav-pill active" type="button" role="tab" aria-selected="true" data-section="radar">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6.2-6.2"/></svg>
+            <span>Radar</span>
+          </button>
+          <button class="nav-pill" type="button" role="tab" aria-selected="false" data-section="growth">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+            <span>Growth Ops</span>
+          </button>
+          <button class="nav-pill" type="button" role="tab" aria-selected="false" data-section="content">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9l5 3-5 3V9z"/></svg>
+            <span>Content Studio</span>
+          </button>
+          <button class="nav-pill" type="button" role="tab" aria-selected="false" data-section="saved">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4V4z"/></svg>
+            <span>Saved</span>
+            <span class="nav-badge" id="savedCountBadge">0</span>
+          </button>
+        </div>
+
+        <div class="nav-actions">
+          <button class="ghost-icon-btn" type="button" id="themeToggleBtn" title="Switch light or dark theme" aria-label="Switch theme">
+            <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+            <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+
+          <button class="island-cta" type="button" id="refreshBtn" title="Trigger live GitHub scan">
+            <span>Run Scan</span>
+            <span class="cta-orb" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg>
+            </span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-container" id="mainContent">
+      <!-- Compact Executive Header -->
+      <section class="command-header">
+        <div class="command-title-block">
+          <h1 id="sectionTitle">Opportunity Radar</h1>
+          <p class="command-sub" id="sectionSubtitle">
+            Ranked strictly by founder leverage: sponsored travel first, then near-India reach, executive rooms, and newly funded pitch targets.
+          </p>
+        </div>
+
+        <div class="status-pill-wrap">
+          <div class="status-pill" id="feedStatus">
+            <span class="pulse-dot"></span>
+            <span>Connecting to daily multi-protocol feed…</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Telemetry Metric Strip -->
+      <section class="kpi-strip" aria-label="Daily intelligence summary">
+        <button type="button" class="kpi-tile active" data-quick-view="all">
+          <span class="kpi-label">Active priority leads</span>
+          <strong class="kpi-value" id="metricSignals">0</strong>
+          <span class="kpi-meta" id="metricSignalsMeta">Across 4 priority lanes</span>
+        </button>
+
+        <button type="button" class="kpi-tile" data-quick-view="top10">
+          <span class="kpi-label">Top 10 focus mode</span>
+          <strong class="kpi-value" id="metricTop10">0</strong>
+          <span class="kpi-meta">Highest-leverage daily cut</span>
+        </button>
+
+        <button type="button" class="kpi-tile" data-quick-view="travel">
+          <span class="kpi-label">Sponsored &amp; near India</span>
+          <strong class="kpi-value" id="metricTravel">0</strong>
+          <span class="kpi-meta">Rank 1 + Rank 2 travel pool</span>
+        </button>
+
+        <button type="button" class="kpi-tile" data-quick-view="outreach">
+          <span class="kpi-label">Ready-to-pitch companies</span>
+          <strong class="kpi-value" id="metricOutreach">0</strong>
+          <span class="kpi-meta">Funded leads + ad-audit links</span>
+        </button>
+      </section>
+
+      <!-- TAB 1: RADAR -->
+      <section class="section-view active" id="radarSection">
+        <div class="filter-bar">
+          <div class="lane-tabs" role="group" aria-label="Filter by priority lane">
+            <button type="button" class="lane-chip active" data-lane="all">
+              All Lanes <span class="chip-count" id="countAll">0</span>
+            </button>
+            <button type="button" class="lane-chip rank-1" data-lane="1">
+              <span class="lane-dot"></span>1 · Sponsored <span class="chip-count" id="countR1">0</span>
+            </button>
+            <button type="button" class="lane-chip rank-2" data-lane="2">
+              <span class="lane-dot"></span>2 · Near India <span class="chip-count" id="countR2">0</span>
+            </button>
+            <button type="button" class="lane-chip rank-3" data-lane="3">
+              <span class="lane-dot"></span>3 · VIPs &amp; Leaders <span class="chip-count" id="countR3">0</span>
+            </button>
+            <button type="button" class="lane-chip rank-4" data-lane="4">
+              <span class="lane-dot"></span>4 · Funded Leads <span class="chip-count" id="countR4">0</span>
+            </button>
+            <button type="button" class="lane-chip rank-5" data-lane="5">
+              <span class="lane-dot"></span>Watchlist <span class="chip-count" id="countR5">0</span>
+            </button>
+          </div>
+
+          <div class="search-field">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input
+              id="radarSearch"
+              type="search"
+              placeholder="Search NVIDIA, Dubai, hotel, funded…"
+              autocomplete="off"
+              aria-label="Filter opportunities"
+            />
           </div>
         </div>
 
-        <nav class="nav-tabs" aria-label="Sections">
-          <button class="tab-button active" type="button" data-section="radar">
-            <span>Radar</span>
-          </button>
-          <button class="tab-button" type="button" data-section="growth">
-            <span>Growth</span>
-          </button>
-          <button class="tab-button" type="button" data-section="content">
-            <span>Content</span>
-          </button>
-          <button class="tab-button" type="button" data-section="saved">
-            <span>Saved Leads</span>
-          </button>
-        </nav>
-
-        <section class="mini-panel">
-          <p class="panel-title">Agent Focus</p>
-          <label class="check-row">
-            <input type="checkbox" checked data-filter="funded" />
-            Funded trips
-          </label>
-          <label class="check-row">
-            <input type="checkbox" checked data-filter="ai" />
-            AI events
-          </label>
-          <label class="check-row">
-            <input type="checkbox" checked data-filter="market" />
-            New markets
-          </label>
-          <label class="check-row">
-            <input type="checkbox" checked data-filter="ads" />
-            Ad tech
-          </label>
-        </section>
-      </aside>
-
-      <section class="workspace">
-        <header class="topbar">
-          <div>
-            <p class="eyebrow">Daily intelligence for the founder</p>
-            <h2 id="sectionTitle">Opportunity Radar</h2>
+        <div class="radar-board" id="newsStack" aria-live="polite">
+          <!-- Skeleton loaders while live feed loads -->
+          <div class="skeleton-grid">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
           </div>
-          <div class="actions">
-            <button class="icon-button" type="button" id="refreshBtn" title="Refresh feed">
-              Refresh
-            </button>
-          </div>
-        </header>
+        </div>
+      </section>
 
-        <section class="summary-strip" aria-label="Daily summary">
-          <article>
-            <span class="metric" id="metricSignals">0</span>
-            <p>active opportunities</p>
-          </article>
-          <article>
-            <span class="metric" id="metricPriority">0</span>
-            <p>priority leads</p>
-          </article>
-          <article>
-            <span class="metric" id="metricContent">0</span>
-            <p>content angles ready</p>
-          </article>
-        </section>
+      <!-- TAB 2: GROWTH OPS (100% Live Data-Driven) -->
+      <section class="section-view" id="growthSection">
+        <div class="growth-workspace" id="growthGrid"></div>
+      </section>
 
-        <section class="section-view active" id="radarSection">
-          <div class="feed-status" id="feedStatus">
-            <strong>Demo feed</strong>
-            <span>These cards are sample content for UI testing. Live AI fetching is not connected yet.</span>
-          </div>
-          <div class="phone-feed" id="newsStack" aria-live="polite"></div>
-        </section>
+      <!-- TAB 3: CONTENT STUDIO -->
+      <section class="section-view" id="contentSection">
+        <div class="studio-layout">
+          <div class="bezel-shell studio-controls-shell">
+            <div class="bezel-core studio-controls">
+              <div class="panel-heading">
+                <h2>Brief builder</h2>
+                <p>Select any live opportunity from today's scan to generate platform-native scripts using real dates, funding numbers, and highlights.</p>
+              </div>
 
-        <section class="section-view" id="growthSection">
-          <div class="growth-grid" id="growthGrid"></div>
-        </section>
+              <div class="field-group">
+                <label for="contentSignal">Live opportunity</label>
+                <select id="contentSignal"></select>
+              </div>
 
-        <section class="section-view" id="contentSection">
-          <div class="content-tools">
-            <section class="composer">
-              <p class="panel-title">Instagram Creator</p>
-              <label for="contentSignal">News topic</label>
-              <select id="contentSignal">
-                <option value="custom">Custom topic</option>
-              </select>
-              <label for="contentTone">Tone</label>
-              <select id="contentTone">
-                <option>Founder story</option>
-                <option>Performance marketing insight</option>
-                <option>Behind the scenes</option>
-                <option>Client education</option>
-              </select>
-              <button class="primary-button" type="button" id="generatePostBtn">
-                Generate Ideas
+              <div class="field-group">
+                <label for="contentFormat">Format</label>
+                <div class="segmented-control" id="formatSelector" role="group" aria-label="Content format">
+                  <button type="button" class="seg-btn active" data-format="reel">IG Reel (35s)</button>
+                  <button type="button" class="seg-btn" data-format="linkedin">LinkedIn Post</button>
+                  <button type="button" class="seg-btn" data-format="carousel">5-Slide Carousel</button>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="contentTone">Editorial angle</label>
+                <select id="contentTone">
+                  <option value="founder">Founder POV &amp; Strategy</option>
+                  <option value="teardown">Performance Marketing Teardown</option>
+                  <option value="travel">Event Prep &amp; Networking Vlog</option>
+                  <option value="advisory">Client Growth Advisory</option>
+                </select>
+              </div>
+
+              <button class="island-cta full-width" type="button" id="generatePostBtn">
+                <span>Regenerate Angles</span>
+                <span class="cta-orb" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+                </span>
               </button>
-            </section>
-            <section class="post-output" id="postOutput"></section>
+            </div>
           </div>
-        </section>
 
-        <section class="section-view" id="savedSection">
-          <div class="saved-shell">
-            <section class="composer">
-              <p class="panel-title">Saved Leads</p>
-              <label for="savedSearch">Search saved leads</label>
-              <input
-                id="savedSearch"
-                type="search"
-                placeholder="Search by title, source, location, or notes"
-                autocomplete="off"
-              />
-            </section>
-            <section class="saved-list" id="savedList"></section>
+          <div class="studio-output" id="postOutput"></div>
+        </div>
+      </section>
+
+      <!-- TAB 4: SAVED LEADS -->
+      <section class="section-view" id="savedSection">
+        <div class="saved-header-bar">
+          <div class="search-field saved-search-field">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input
+              id="savedSearch"
+              type="search"
+              placeholder="Search saved opportunities by title, city, or source…"
+              autocomplete="off"
+              aria-label="Search saved leads"
+            />
           </div>
-        </section>
+          <button class="ghost-btn" type="button" id="exportSavedBtn">Export JSON</button>
+        </div>
+        <div class="saved-grid" id="savedList"></div>
       </section>
     </main>
 
-    <script src="app.js?v=20260512-live-metrics"></script>
+    <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+
+    <script src="app.js?v=20261218-v2"></script>
   </body>
 </html>

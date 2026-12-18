@@ -9,9 +9,14 @@ permissions:
   contents: write
   pages: write
 
+concurrency:
+  group: refresh-news
+  cancel-in-progress: false
+
 jobs:
   refresh-news:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -20,6 +25,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
+
+      - name: Verify syntax and ranking self-tests
+        run: npm run check
 
       - name: Refresh news feed
         env:
