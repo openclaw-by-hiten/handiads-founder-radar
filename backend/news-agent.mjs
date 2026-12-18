@@ -54,23 +54,22 @@ const founderTerms = [
   "tech leader", "marketing", "adtech", "ai"
 ];
 
-// Strictly block academic/student/journalism/non-business fellowships & scholarships.
+// STRICT BAN: Zero fellowships, internships, courses, trainings, bootcamps, youth camps,
+// residencies, exchange programs, or student scholarships. HandiAds only wants real B2B
+// business conferences, marketing/adtech expos, trade missions, VIP rooms, and funded client leads.
 const academicBlockTerms = [
-  "master's degree", "masters degree", "master's scholarship", "masters scholarship",
-  "university admission", "college admission", "undergraduate", "undergraduates",
-  "phd programme", "phd program", "phd scholarship", "phd studentships", "doctoral",
-  "postdoctoral", "postdoc", "research fellowship", "academic fellowship",
-  "student exchange", "study abroad", "tuition fee", "tuition fees", "semester",
-  "b.tech", "m.tech", "syllabus", "bachelor degree", "bachelor's degree",
-  "diploma course", "curriculum", "student scholarship", "scholarship for students",
-  "excellence scholarship", "amgen scholars", "summer school", "high school",
-  "for students", "young graduates", "traineeship", "internship", "internships",
-  "student activists", "free online coding", "medical breakthroughs", "conservation science",
-  "press institute", "journalism fellowship", "democracy fellowship", "activist fellowship",
-  "creative writing", "literary", "visual arts", "music residency", "tvet",
-  // Region-locked programs ineligible for Indian founders
-  "african ceos", "african stars", "for african", "african entrepreneurs", "african youth",
-  "us citizens only", "u.s. citizens only", "uk residents only", "eu citizens only"
+  "fellowship", "fellowships", "internship", "internships", "traineeship", "traineeships",
+  "course", "courses", "training program", "training programme", "bootcamp", "bootcamps",
+  "residency", "exchange program", "exchange programme", "study abroad", "summer school",
+  "summer program", "youth summit", "youth conference", "youth leadership", "youth camp",
+  "scholarship", "scholarships", "studentship", "studentships", "student", "students",
+  "undergraduate", "undergraduates", "graduate program", "young graduates",
+  "master's degree", "masters degree", "bachelor degree", "bachelor's degree", "diploma",
+  "phd", "doctoral", "postdoctoral", "postdoc", "university admission", "college admission",
+  "tuition", "semester", "b.tech", "m.tech", "syllabus", "curriculum", "academy",
+  "amgen scholars", "high school", "medical breakthroughs", "conservation science",
+  "press institute", "journalism", "activist", "creative writing", "literary", "tvet",
+  "african ceos", "african stars", "for african", "us citizens only", "uk residents only", "eu citizens only"
 ];
 
 const consumerBlockTerms = [
@@ -1155,22 +1154,22 @@ function runSelfTest() {
     eventEnd: "2027-06-10T00:00:00Z"
   }));
 
-  // 2. Exact 4-lane priority order
+  // 2. Exact 4-lane priority order (Pure B2B — zero fellowships/internships/courses)
   const r1 = assignRank({
-    title: "TechLeaders Exchange Program 2027 in USA (Fully Funded)",
-    summary: "Round-trip airfare and hotel accommodation provided for tech founders and leaders.",
-    location: "USA",
-    discovery: "sponsored-feed"
-  });
-  assert("Rank 1: Sponsored hotel + flight", r1.rank === 1);
-
-  const r2 = assignRank({
-    title: "Global Fintech Fest 2027",
-    summary: "Join fintech leaders and founders in Mumbai, India.",
-    location: "Mumbai, India",
+    title: "Seamless Middle East 2027 Hosted Buyer Program (Dubai)",
+    summary: "Complimentary round-trip airfare and hotel stay covered for qualified agency & e-commerce buyers.",
+    location: "Dubai, UAE",
     discovery: "flagship-event"
   });
-  assert("Rank 2: Near India (Mumbai)", r2.rank === 2);
+  assert("Rank 1: Sponsored B2B hosted buyer / hotel + flight", r1.rank === 1);
+
+  const r2 = assignRank({
+    title: "Affiliate World Dubai 2027",
+    summary: "World's #1 performance marketing and e-commerce conference in Dubai, UAE.",
+    location: "Dubai, UAE",
+    discovery: "flagship-event"
+  });
+  assert("Rank 2: Near India (Dubai performance marketing summit)", r2.rank === 2);
 
   const r3President = assignRank({
     title: "European Digital Innovation Summit 2027",
@@ -1205,18 +1204,24 @@ function runSelfTest() {
   });
   assert("VC fund close excluded from startup outreach", !vcClose.isLead);
 
-  // 4. Student/PhD scholarships blocked from sponsored directories
-  assert("PhD scholarship blocked", !isBusinessRelevant({
-    title: "Bayes Business School PhD Scholarships 2027 (Fully Funded)",
-    summary: "Fully funded PhD studentships for doctoral researchers.",
-    discovery: "sponsored-feed",
-    sourceUrl: "https://example.com/phd"
+  // 4. Fellowships, internships, courses & training programs MUST BE BLOCKED
+  assert("M3 Fellowship blocked", !isBusinessRelevant({
+    title: "M3 Fellowship 2027 in London, UK (Fully Funded)",
+    summary: "1-3 month fully funded AI security fellowship in London.",
+    discovery: "rss",
+    sourceUrl: "https://example.com/m3-fellowship"
   }));
-  assert("Founder fully funded program passes", isBusinessRelevant({
-    title: "TechLeaders Exchange Program 2027 in USA (Fully Funded)",
-    summary: "Fully funded leadership and tech innovation exchange program with airfare and hotel stay.",
-    discovery: "sponsored-feed",
-    sourceUrl: "https://example.com/techleaders"
+  assert("Internship & course blocked", !isBusinessRelevant({
+    title: "Marketing Internship and AI Training Course 2027",
+    summary: "Free online course and internship for young graduates.",
+    discovery: "rss",
+    sourceUrl: "https://example.com/course"
+  }));
+  assert("B2B Trade Mission passes", isBusinessRelevant({
+    title: "India-UAE Business Delegation & Trade Mission to GITEX Dubai 2027",
+    summary: "Applications open for Indian founders and agencies to exhibit at Dubai summit with airfare subsidy.",
+    discovery: "rss",
+    sourceUrl: "https://example.com/trade-mission"
   }));
 
   // 5. Techmeme parser

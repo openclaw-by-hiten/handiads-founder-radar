@@ -51,13 +51,16 @@ export const fullSponsorshipTerms = [
   "flight ticket", "air ticket covered", "travel and accommodation", "accommodation covered",
   "accommodation provided", "hotel provided", "hotel stay", "hotel accommodation",
   "lodging covered", "stay covered", "boarding and lodging", "sponsored delegate",
-  "delegate pass included", "fully covered", "no cost to attend", "stipend provided"
+  "hosted buyer", "hosted buyers", "hosted founder", "hosted executive", "sponsored booth",
+  "exhibitor subsidy", "airfare subsidy", "trade mission", "business delegation", "startup delegation",
+  "delegate pass included", "fully covered", "no cost to attend"
 ];
 
 const unambiguousSponsorshipTerms = [
   "fully funded", "fully-funded", "all expenses paid", "all-expenses-paid", "fully sponsored",
   "fully hosted", "100% sponsored", "travel grant", "travel stipend", "airfare covered",
   "round-trip airfare", "return airfare", "flight included", "flights covered",
+  "hosted buyer", "hosted buyers", "hosted founder", "sponsored booth", "exhibitor subsidy",
   "travel and accommodation covered", "travel and accommodation provided",
   "sponsored delegate", "no cost to attend"
 ];
@@ -121,8 +124,8 @@ export const aiTopicTerms = [
 export const founderProgramTerms = [
   "accelerator", "incubator", "demo day", "pitch competition", "founder program",
   "startup program", "startup programme", "cohort", "open call", "call for startups",
-  "delegation", "trade mission", "innovation mission", "startup grant", "equity-free",
-  "leadership program", "fellowship", "exchange program", "intensive", "residency"
+  "delegation", "trade mission", "business delegation", "hosted buyer", "exhibitor",
+  "startup showcase", "innovation mission", "startup grant", "equity-free"
 ];
 
 export const strongActionTerms = [
@@ -435,8 +438,8 @@ export function assignRank(item) {
   }
 
   if (includesAny(text, adTechTerms)) {
-    score += 12;
-    reasons.push("Performance marketing / ad-tech relevance");
+    score += 16;
+    reasons.push("Core HandiAds performance marketing & ad-tech fit");
   }
   if (includesAny(text, aiTopicTerms)) {
     score += 8;

@@ -7,16 +7,16 @@ export const config = {
   verifyConcurrency: 8,
   researchConcurrency: 4,
 
-  // Upcoming events stay visible until they finish; news/articles suppress repeats after 10 days.
+  // Upcoming business events stay visible until they finish; news articles suppress repeats after 10 days.
   repeatSuppressionDays: 10,
 
-  // Exact Founder 4-Lane Priority Quotas:
-  //   1 = Sponsored Trips (Hotel & Flight)
-  //   2 = Near India (Low Travel Cost)
-  //   3 = MNC VIPs & Heads of State
+  // Exact Founder 4-Lane Priority Quotas (Pure B2B / Agency Networking / Client Acquisition — Zero Fellowships/Courses):
+  //   1 = Sponsored Business Trips (Hosted Buyer / Trade Missions / Airfare & Hotel Covered)
+  //   2 = Near India (Gujarat / India / Dubai / UAE / Qatar / Singapore)
+  //   3 = MNC VIPs, CMOs & Heads of State (Global Flagship Rooms)
   //   4 = Newly Funded Startups (Agency Pitch Leads)
   //   5 = Watchlist (Optional)
-  rankQuotas: { 1: 5, 2: 6, 3: 6, 4: 6, 5: 2 },
+  rankQuotas: { 1: 4, 2: 6, 3: 6, 4: 6, 5: 2 },
   minScoreByRank: { 1: 35, 2: 34, 3: 34, 4: 38, 5: 48 },
 
   maxPerSource: 3,
@@ -24,34 +24,68 @@ export const config = {
   maxPerSourceTotal: 8,
 
   companyContext:
-    "HandiAds is a performance marketing agency in Gujarat, India. Priority 1: sponsored hotel/flight trips & founder grants. Priority 2: Gujarat, India, UAE, Qatar, Singapore events. Priority 3: MNC executive leaders & country presidents/ministers (role-based). Priority 4: newly funded startups to pitch performance marketing.",
+    "HandiAds is a performance marketing agency in Gujarat, India. The founder only wants high-leverage B2B business opportunities to connect, exhibit, show HandiAds in the market, and win clients: (1) sponsored business trips / hosted buyer programs / government trade missions with hotel & flight support, (2) near-India marketing, tech & founder summits (Gujarat, India, Dubai, Qatar, Singapore), (3) global rooms with MNC executives, CMOs & country presidents/ministers, and (4) newly funded companies to pitch performance marketing. Strictly zero fellowships, internships, courses, trainings, bootcamps, or student programs.",
 
-  // 1. Public Structured JSON APIs (Zero HTML fragility)
+  // 1. Public Structured JSON APIs
   jsonApiSources: [
     {
       name: "Microsoft Events API",
       url: "https://www.microsoft.com/msonecloudapi/events/cards?locale=en-us&top=80",
       parser: "microsoft-events",
       sourceType: "Official"
-    },
-    {
-      name: "Devpost Hackathons API",
-      url: "https://devpost.com/api/hackathons?status[]=upcoming&status[]=open",
-      parser: "devpost",
-      sourceType: "Opportunity"
     }
   ],
 
-  // 2. Flagship MNC & Global Summits (Schema.org JSON-LD @type: "Event" + Structured Page Parser)
-  // Solves NVIDIA, Adobe, Web Summit, GITEX, Global Fintech Fest, Singapore FinTech Festival, Cloud Next, Dreamforce!
+  // 2. Flagship B2B Performance Marketing, AdTech, MNC & Founder Summits (Schema.org JSON-LD + Structured Page Parser)
   flagshipEventPages: [
+    // --- HandiAds Core Market: Performance Marketing, E-Commerce & AdTech Flagships ---
     {
-      name: "NVIDIA GTC",
-      url: "https://www.nvidia.com/gtc/",
-      defaultLocation: "San Jose, CA",
+      name: "Affiliate World Dubai",
+      url: "https://affiliateworldconferences.com/dubai",
+      defaultLocation: "Dubai, UAE",
       sourceType: "Official",
-      hintSpeakers: ["Jensen Huang (NVIDIA CEO)", "AI & Enterprise Leaders"],
-      contextNote: "NVIDIA GTC AI Conference keynote speaker Jensen Huang CEO NVIDIA artificial intelligence business leaders enterprise summit registration open."
+      hintSpeakers: ["Top Performance Marketers", "E-Commerce & AdTech Founders"],
+      contextNote: "Affiliate World Dubai performance marketing affiliate ecommerce adtech media buying conference Dubai UAE near India registration open."
+    },
+    {
+      name: "Seamless Middle East",
+      url: "https://www.terrapinn.com/exhibition/seamless-middle-east/",
+      defaultLocation: "Dubai, UAE",
+      sourceType: "Official",
+      hintSpeakers: ["MENA Retail & E-Commerce CMOs", "Digital Marketing Leaders"],
+      contextNote: "Seamless Digital Commerce Middle East Dubai digital marketing retail ecommerce payments hosted buyer program enterprise CMOs near India."
+    },
+    {
+      name: "STEP Conference Dubai",
+      url: "https://stepconference.com/",
+      defaultLocation: "Dubai, UAE",
+      sourceType: "Official",
+      hintSpeakers: ["MENA Startup Founders", "Regional VCs & Tech Executives"],
+      contextNote: "STEP Conference Dubai technology startup founders investors exhibition near India."
+    },
+    {
+      name: "Affiliate World Asia",
+      url: "https://affiliateworldconferences.com/asia",
+      defaultLocation: "Bangkok, Thailand",
+      sourceType: "Official",
+      hintSpeakers: ["Global Media Buyers", "D2C & Performance Marketing Leaders"],
+      contextNote: "Affiliate World Asia Bangkok performance marketing ecommerce adtech conference registration open."
+    },
+    {
+      name: "DMEXCO",
+      url: "https://dmexco.com/",
+      defaultLocation: "Cologne, Germany",
+      sourceType: "Official",
+      hintSpeakers: ["Global Agency CEOs", "CMOs & AdTech Decision-Makers"],
+      contextNote: "DMEXCO Digital Marketing Exposition Conference chief marketing officer agencies commerce adtech industry leaders keynote."
+    },
+    {
+      name: "Cannes Lions",
+      url: "https://www.canneslions.com/",
+      defaultLocation: "Cannes, France",
+      sourceType: "Official",
+      hintSpeakers: ["Global Brand CMOs", "Holding-Company & Agency CEOs"],
+      contextNote: "Cannes Lions International Festival of Creativity marketing advertising chief marketing officer CEO global brand leaders."
     },
     {
       name: "Adobe Summit",
@@ -59,32 +93,10 @@ export const config = {
       defaultLocation: "Las Vegas, NV & Online",
       sourceType: "Official",
       hintSpeakers: ["Shantanu Narayen (Adobe CEO)", "Global CMOs & Marketing Leaders"],
-      contextNote: "Adobe Summit customer experience performance marketing digital experience conference chief marketing officer Adobe CEO keynote."
+      contextNote: "Adobe Summit customer experience performance marketing digital experience conference chief marketing officer Adobe CEO keynote registration open."
     },
-    {
-      name: "Google Cloud Next",
-      url: "https://cloud.withgoogle.com/next/",
-      defaultLocation: "Las Vegas, NV",
-      sourceType: "Official",
-      hintSpeakers: ["Google Cloud Executives", "Enterprise AI Leaders"],
-      contextNote: "Google Cloud Next conference AI cloud startups enterprise keynote speaker Google CEO executives."
-    },
-    {
-      name: "AWS Global Summits",
-      url: "https://aws.amazon.com/events/summits/",
-      defaultLocation: "Global & India",
-      sourceType: "Official",
-      hintSpeakers: ["AWS Executives", "Cloud & Startup Leaders"],
-      contextNote: "AWS Global Summits Amazon Web Services cloud AI startups conference Mumbai Bengaluru Singapore Dubai complimentary pass."
-    },
-    {
-      name: "Salesforce Dreamforce",
-      url: "https://www.salesforce.com/dreamforce/",
-      defaultLocation: "San Francisco, CA",
-      sourceType: "Official",
-      hintSpeakers: ["Marc Benioff (Salesforce CEO)", "Enterprise AI Executives"],
-      contextNote: "Salesforce Dreamforce conference Marc Benioff CEO enterprise AI marketing cloud keynote speaker."
-    },
+
+    // --- Near India Flagship Tech, Startup & Investor Summits ---
     {
       name: "Web Summit Qatar",
       url: "https://qatar.websummit.com/",
@@ -107,15 +119,7 @@ export const config = {
       defaultLocation: "Dubai, UAE",
       sourceType: "Official",
       hintSpeakers: ["Global Tech CEOs", "UAE Ministers & AI Leaders"],
-      contextNote: "GITEX Global Dubai UAE largest tech AI startup exhibition government ministers CEOs."
-    },
-    {
-      name: "Expand North Star",
-      url: "https://www.expandnorthstar.com/",
-      defaultLocation: "Dubai, UAE",
-      sourceType: "Official",
-      hintSpeakers: ["1,200+ Global VCs", "Startup Founders"],
-      contextNote: "Expand North Star Dubai Harbour startup investor pitch competition accelerator near India."
+      contextNote: "GITEX Global Dubai UAE largest tech AI startup exhibition government ministers CEOs hosted buyer."
     },
     {
       name: "Global Fintech Fest India",
@@ -134,6 +138,56 @@ export const config = {
       contextNote: "Singapore FinTech Festival Singapore EXPO policy leaders government ministers AI finance summit."
     },
     {
+      name: "Money20/20 Asia",
+      url: "https://asia.money2020.com/",
+      defaultLocation: "Bangkok, Thailand",
+      sourceType: "Official",
+      hintSpeakers: ["APAC Fintech CEOs", "Retail & Payments Executives"],
+      contextNote: "Money20/20 Asia Bangkok fintech payments retailers executives business partnerships CEOs."
+    },
+
+    // --- Big MNC & Global Executive Flagship Summits ---
+    {
+      name: "NVIDIA GTC",
+      url: "https://www.nvidia.com/gtc/",
+      defaultLocation: "San Jose, CA",
+      sourceType: "Official",
+      hintSpeakers: ["Jensen Huang (NVIDIA CEO)", "AI & Enterprise Leaders"],
+      contextNote: "NVIDIA GTC AI Conference keynote speaker Jensen Huang CEO NVIDIA artificial intelligence business leaders enterprise summit registration open."
+    },
+    {
+      name: "Google Cloud Next",
+      url: "https://cloud.withgoogle.com/next/",
+      defaultLocation: "Las Vegas, NV",
+      sourceType: "Official",
+      hintSpeakers: ["Google Cloud Executives", "Enterprise AI Leaders"],
+      contextNote: "Google Cloud Next conference AI cloud startups enterprise keynote speaker Google CEO executives registration open."
+    },
+    {
+      name: "AWS Global Summits",
+      url: "https://aws.amazon.com/events/summits/",
+      defaultLocation: "India & Global",
+      sourceType: "Official",
+      hintSpeakers: ["AWS Executives", "Cloud & Startup Leaders"],
+      contextNote: "AWS Global Summits Amazon Web Services cloud AI startups conference Mumbai Bengaluru Singapore Dubai complimentary pass."
+    },
+    {
+      name: "Salesforce Dreamforce",
+      url: "https://www.salesforce.com/dreamforce/",
+      defaultLocation: "San Francisco, CA",
+      sourceType: "Official",
+      hintSpeakers: ["Marc Benioff (Salesforce CEO)", "Enterprise AI Executives"],
+      contextNote: "Salesforce Dreamforce conference Marc Benioff CEO enterprise AI marketing cloud keynote speaker."
+    },
+    {
+      name: "MWC Barcelona",
+      url: "https://www.mwcbarcelona.com/",
+      defaultLocation: "Barcelona, Spain",
+      sourceType: "Official",
+      hintSpeakers: ["Telecom & Big Tech CEOs", "Ministers & Heads of State"],
+      contextNote: "MWC Barcelona GSMA mobile tech connectivity CEOs government ministers enterprise exhibition."
+    },
+    {
       name: "Web Summit Lisbon",
       url: "https://websummit.com/",
       defaultLocation: "Lisbon, Portugal",
@@ -142,12 +196,12 @@ export const config = {
       contextNote: "Web Summit Lisbon tech conference founders investors CEOs AI startups."
     },
     {
-      name: "Web Summit Vancouver",
-      url: "https://vancouver.websummit.com/",
-      defaultLocation: "Vancouver, Canada",
+      name: "TechCrunch Disrupt",
+      url: "https://techcrunch.com/events/tc-disrupt-2026/",
+      defaultLocation: "San Francisco, CA",
       sourceType: "Official",
-      hintSpeakers: ["North America Tech CEOs & VCs"],
-      contextNote: "Web Summit Vancouver tech conference startups AI investors founders."
+      hintSpeakers: ["Tier-1 Silicon Valley VCs", "Startup Founders"],
+      contextNote: "TechCrunch Disrupt startup conference venture capital investors founders executive leaders."
     },
     {
       name: "Slush",
@@ -156,30 +210,6 @@ export const config = {
       sourceType: "Official",
       hintSpeakers: ["Tier-1 Global VCs", "Unicorn Founders"],
       contextNote: "Slush Helsinki startup founder investor conference VC matchmaking."
-    },
-    {
-      name: "TiE Global Summit",
-      url: "https://www.tieglobalsummit.org/",
-      defaultLocation: "India",
-      sourceType: "Official",
-      hintSpeakers: ["Indian Unicorn Founders", "Global Investors & Ministers"],
-      contextNote: "TiE Global Summit India entrepreneurs startups investors government ministers."
-    },
-    {
-      name: "Japan Youth Summit",
-      url: "https://japanyouthsummit.com/",
-      defaultLocation: "Osaka, Japan",
-      sourceType: "Official",
-      hintSpeakers: ["International Youth & Innovation Leaders"],
-      contextNote: "Japan Youth Summit Osaka fully funded partially funded international leadership innovation conference."
-    },
-    {
-      name: "ITU AI for Good Global Summit",
-      url: "https://aiforgood.itu.int/",
-      defaultLocation: "Geneva, Switzerland",
-      sourceType: "Official",
-      hintSpeakers: ["UN Leaders & Heads of State", "Global AI Scientists"],
-      contextNote: "ITU AI for Good Global Summit United Nations Geneva government leaders heads of state AI keynote."
     }
   ],
 
@@ -226,7 +256,7 @@ export const config = {
     }
   ],
 
-  // 4. Clean Official Startup Program Pages (Only verified 200 OK non-blocked URLs)
+  // 4. Clean Official Startup Ecosystem & Trade Hub Pages
   officialPages: [
     {
       name: "Google for Startups Programs",
@@ -236,16 +266,6 @@ export const config = {
     {
       name: "Google Cloud Events",
       url: "https://cloud.google.com/events",
-      sourceType: "Official"
-    },
-    {
-      name: "Google Developers Events",
-      url: "https://developers.google.com/events",
-      sourceType: "Official"
-    },
-    {
-      name: "Microsoft for Startups",
-      url: "https://www.microsoft.com/en-us/startups",
       sourceType: "Official"
     },
     {
@@ -279,49 +299,11 @@ export const config = {
       url: "https://t-hub.co/",
       defaultLocation: "Hyderabad, India",
       sourceType: "Official"
-    },
-    {
-      name: "Global AI Summit",
-      url: "https://globalaisummit.org/en/",
-      sourceType: "Official"
     }
   ],
 
-  // 5. Verified Live RSS Feeds: Sponsored Trips + Big MNC Newsrooms + India/Global Funding + Ad Tech
+  // 5. Verified Live RSS Feeds: Big MNC Newsrooms + India/Global Funding + Ad Tech (ZERO fellowship blogs!)
   trustedRssFeeds: [
-    // Rank 1 Dedicated Sponsored / Fully-Funded Conferences, Fellowships & Grants
-    {
-      name: "OpportunityDesk Conferences",
-      url: "https://opportunitydesk.org/category/conferences/feed/",
-      sourceType: "Sponsored Directory",
-      discovery: "sponsored-feed"
-    },
-    {
-      name: "OpportunityDesk Fellowships",
-      url: "https://opportunitydesk.org/category/fellowships/feed/",
-      sourceType: "Sponsored Directory",
-      discovery: "sponsored-feed"
-    },
-    {
-      name: "OpportunitiesCorners",
-      url: "https://opportunitiescorners.com/feed/",
-      sourceType: "Sponsored Directory",
-      discovery: "sponsored-feed"
-    },
-    {
-      name: "OYAOP Funded Programs",
-      url: "https://oyaop.com/feed/",
-      sourceType: "Sponsored Directory",
-      discovery: "sponsored-feed"
-    },
-    {
-      name: "OpportunitiesForYouth",
-      url: "https://opportunitiesforyouth.org/feed/",
-      sourceType: "Sponsored Directory",
-      discovery: "sponsored-feed"
-    },
-
-    // Official Big MNC Blogs & Newsrooms (NVIDIA, Adobe, Google, AWS, Microsoft, Meta, Salesforce, OpenAI)
     {
       name: "Google India Blog",
       url: "https://blog.google/intl/en-in/rss/",
@@ -336,16 +318,6 @@ export const config = {
     {
       name: "NVIDIA Newsroom",
       url: "https://nvidianews.nvidia.com/releases.xml",
-      sourceType: "Official"
-    },
-    {
-      name: "NVIDIA Blog",
-      url: "https://blogs.nvidia.com/feed/",
-      sourceType: "Official"
-    },
-    {
-      name: "Adobe Newsroom",
-      url: "https://news.adobe.com/rss/news-releases.xml",
       sourceType: "Official"
     },
     {
@@ -374,7 +346,7 @@ export const config = {
       sourceType: "Official"
     },
 
-    // Rank 4 India-First & Global Startup Funding Feeds (for HandiAds Performance Marketing Outreach)
+    // Rank 4 India-First & Global Startup Funding Feeds (HandiAds Client Pitch Targets)
     {
       name: "Inc42 India",
       url: "https://inc42.com/feed/",
@@ -403,62 +375,46 @@ export const config = {
       discovery: "funding-news"
     },
     {
-      name: "TechCrunch AI",
-      url: "https://techcrunch.com/category/artificial-intelligence/feed/",
-      sourceType: "Trusted Tech"
-    },
-    {
-      name: "VentureBeat AI",
-      url: "https://venturebeat.com/category/ai/feed/",
-      sourceType: "Trusted Tech"
-    },
-    {
       name: "AdExchanger",
       url: "https://www.adexchanger.com/feed/",
       sourceType: "Trusted Marketing"
     }
   ],
 
-  // 6. Focused Google News Backup Queries (high-intent only, excluding student scholarships)
+  // 6. Focused B2B Google News Queries (Hosted Buyer, Business Delegations, AdTech Summits — Zero Fellowships/Courses!)
   googleBackupFeeds: [
     {
-      name: "Google News · Gujarat Founders & Summits",
-      url: "https://news.google.com/rss/search?q=%28Gujarat%20OR%20Ahmedabad%20OR%20Gandhinagar%20OR%20Surat%20OR%20%22GIFT%20City%22%29%20%28startup%20OR%20founder%20OR%20accelerator%20OR%20AI%20summit%29%20%28apply%20OR%20registration%20OR%20summit%20OR%20conference%20OR%20grant%29%20-scholarship%20-student%20-university&hl=en-IN&gl=IN&ceid=IN:en",
-      sourceType: "Aggregator Backup",
-      defaultLocation: "Gujarat"
-    },
-    {
-      name: "Google News · India Startup Programs",
-      url: "https://news.google.com/rss/search?q=%28India%20OR%20%22Startup%20India%22%29%20%28founder%20OR%20startup%20OR%20SaaS%29%20%28%22applications%20open%22%20OR%20%22apply%20now%22%20OR%20accelerator%20OR%20grant%20OR%20summit%29%20-scholarship%20-student%20-university%20-master&hl=en-IN&gl=IN&ceid=IN:en",
+      name: "Google News · Hosted Buyer & Business Delegations",
+      url: "https://news.google.com/rss/search?q=%28%22hosted%20buyer%22%20OR%20%22trade%20mission%22%20OR%20%22business%20delegation%22%20OR%20%22startup%20delegation%22%20OR%20%22sponsored%20booth%22%29%20%28India%20OR%20Gujarat%20OR%20Dubai%20OR%20Singapore%20OR%20tech%20OR%20startup%29%20-fellowship%20-internship%20-course%20-scholarship%20-student&hl=en-IN&gl=IN&ceid=IN:en",
       sourceType: "Aggregator Backup",
       defaultLocation: "India"
     },
     {
-      name: "Google News · Fully Funded Founder Trips",
-      url: "https://news.google.com/rss/search?q=%28%22fully%20funded%22%20OR%20%22all%20expenses%20paid%22%20OR%20%22travel%20grant%22%29%20%28founder%20OR%20entrepreneur%20OR%20startup%20OR%20delegation%20OR%20summit%29%20%28apply%20OR%20open%29%20-undergraduate%20-phd%20-masters%20-student&hl=en-US&gl=US&ceid=US:en",
-      sourceType: "Aggregator Backup"
+      name: "Google News · AdTech & Performance Marketing Summits",
+      url: "https://news.google.com/rss/search?q=%28%22ad%20tech%22%20OR%20%22performance%20marketing%22%20OR%20%22martech%22%20OR%20%22digital%20marketing%22%29%20%28summit%20OR%20conference%20OR%20expo%29%20%28India%20OR%20Mumbai%20OR%20Bengaluru%20OR%20Dubai%20OR%20Singapore%20OR%202027%29%20-course%20-internship%20-fellowship%20-scholarship&hl=en-IN&gl=IN&ceid=IN:en",
+      sourceType: "Aggregator Backup",
+      defaultLocation: "India"
     },
     {
-      name: "Google News · Dubai & Singapore Startup Summits",
-      url: "https://news.google.com/rss/search?q=%28Dubai%20OR%20UAE%20OR%20Singapore%20OR%20Doha%29%20%28startup%20OR%20AI%20summit%20OR%20accelerator%29%20%28register%20OR%20apply%20OR%20delegate%20OR%20grant%29%20-scholarship%20-student&hl=en-IN&gl=IN&ceid=IN:en",
-      sourceType: "Aggregator Backup"
+      name: "Google News · Gujarat Business & Startup Expos",
+      url: "https://news.google.com/rss/search?q=%28Gujarat%20OR%20Ahmedabad%20OR%20Gandhinagar%20OR%20Surat%20OR%20%22GIFT%20City%22%29%20%28startup%20summit%20OR%20business%20expo%20OR%20founder%20conference%20OR%20investor%20summit%29%20%28register%20OR%20apply%20OR%202027%20OR%20exhibit%29%20-fellowship%20-internship%20-course%20-student&hl=en-IN&gl=IN&ceid=IN:en",
+      sourceType: "Aggregator Backup",
+      defaultLocation: "Gujarat, India"
     },
     {
       name: "Google News · MNC VIPs & Heads of State Summits",
-      url: "https://news.google.com/rss/search?q=%28%22AI%20summit%22%20OR%20%22tech%20summit%22%20OR%20%22startup%20summit%22%29%20%28%22Prime%20Minister%22%20OR%20%22President%22%20OR%20%22CEO%22%20OR%20%22NVIDIA%22%20OR%20%22Google%22%20OR%20%22Microsoft%22%20OR%20%22Adobe%22%29%20%282027%20OR%20register%20OR%20keynote%29&hl=en-IN&gl=IN&ceid=IN:en",
+      url: "https://news.google.com/rss/search?q=%28%22AI%20summit%22%20OR%20%22tech%20summit%22%20OR%20%22marketing%20summit%22%29%20%28%22Prime%20Minister%22%20OR%20%22President%22%20OR%20%22CEO%22%20OR%20%22CMO%22%20OR%20%22NVIDIA%22%20OR%20%22Adobe%22%20OR%20%22Google%22%29%20%282027%20OR%20register%20OR%20keynote%29%20-fellowship%20-course%20-internship&hl=en-IN&gl=IN&ceid=IN:en",
       sourceType: "Aggregator Backup"
     }
   ],
 
   newsApiQueries: [
-    '"fully funded" (summit OR delegation OR startup OR founder) apply',
-    '"all expenses paid" (founder OR business OR entrepreneur) summit',
-    '(NVIDIA OR Adobe OR Google OR Microsoft OR AWS OR Meta) (summit OR conference OR accelerator) 2027'
+    '("hosted buyer" OR "trade mission" OR "business delegation") (startup OR marketing OR tech) (India OR Dubai OR Singapore)',
+    '(NVIDIA OR Adobe OR Google OR Microsoft OR AWS OR "Affiliate World" OR Seamless OR DMEXCO) (summit OR conference OR expo) 2027'
   ],
 
   gdeltQueries: [
-    '"fully funded" founder OR startup OR delegation summit apply',
-    '"travel grant" startup OR entrepreneur conference apply',
-    'NVIDIA OR Adobe OR Google startup summit conference 2027'
+    '"hosted buyer" OR "trade mission" OR "business delegation" startup OR tech summit',
+    '"Affiliate World" OR "Seamless Middle East" OR "DMEXCO" OR "AdTech" conference 2027'
   ]
 };

@@ -233,10 +233,14 @@ export function parseFlagshipEventPage(html, page, now = new Date()) {
 
   const cleanHeading = ogTitle
     .replace(/^Home\s*\|\s*/i, "")
+    .replace(/^#1\s+Affiliate Marketing Conference\s*\|\s*/i, "")
     .replace(/\s*\|\s*The World's Largest.*$/i, "")
     .replace(/\s*\|\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+\d.*$/i, "")
+    .replace(/\s*\|\s*\d{1,2}\s*[-–—]\s*\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec).*$/i, "")
     .replace(/\s*[-–—]\s*The best tech conference.*$/i, "")
     .replace(/\s*\|\s*San Jose, CA$/i, "")
+    .replace(/\s*\|\s*Dubai$/i, "")
+    .replace(/\s*\|\s*TechCrunch$/i, "")
     .trim();
 
   const summary = ogDesc && ogDesc.length > 25

@@ -20,8 +20,8 @@ const RANK_META = {
   1: {
     label: "Rank 1",
     short: "Sponsored",
-    name: "Sponsored Trips (Hotel & Flight)",
-    note: "Organiser covers travel, hotel stay, grant, or delegate pass"
+    name: "Sponsored Business Trips & Delegations",
+    note: "Hosted buyer, trade missions & sponsored founder travel — zero fellowships or courses"
   },
   2: {
     label: "Rank 2",
@@ -52,7 +52,7 @@ const RANK_META = {
 const SECTION_COPY = {
   radar: {
     title: "Opportunity Radar",
-    sub: "Ranked strictly by founder leverage: sponsored travel first, then near-India reach, executive rooms, and newly funded pitch targets."
+    sub: "Pure B2B networking, marketing expos, executive rooms & funded pitch targets — zero fellowships, internships, or courses."
   },
   growth: {
     title: "Growth Operations",

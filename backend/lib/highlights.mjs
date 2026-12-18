@@ -42,6 +42,12 @@ export function extractPerkBadges(item, priority) {
     : headlineAndSummary;
 
   const perks = [];
+  if (isSponsored && includesAny(probe, ["hosted buyer", "hosted buyers", "hosted founder", "hosted executive"])) {
+    perks.push("Hosted Buyer");
+  }
+  if (isSponsored && includesAny(probe, ["trade mission", "business delegation", "startup delegation", "sponsored booth", "exhibitor subsidy"])) {
+    perks.push("Delegation / Booth");
+  }
   if (isSponsored && includesAny(probe, ["airfare", "flight included", "flights covered", "return airfare", "round-trip airfare", "air ticket", "travel grant", "travel stipend"])) {
     perks.push("Flights / Travel Grant");
   }

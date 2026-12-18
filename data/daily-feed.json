@@ -1,29 +1,27 @@
 {
-  "generatedAt": "2026-12-18T07:33:09.423Z",
+  "generatedAt": "2026-12-18T07:47:03.266Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
-  "searchedFeeds": 65,
+  "searchedFeeds": 55,
   "sourcePlan": {
-    "jsonApiSources": 2,
-    "flagshipEventPages": 17,
+    "jsonApiSources": 1,
+    "flagshipEventPages": 21,
     "curatedPages": 5,
-    "officialPages": 11,
-    "trustedRssFeeds": 22,
-    "googleBackupFeeds": 5,
-    "fetchedSignals": 678,
-    "uniqueSignals": 638,
-    "recentSignals": 472,
-    "candidatePagesQueued": 260,
-    "candidatePagesVerified": 248,
-    "rankedSignals": 125,
-    "finalItems": 23,
+    "officialPages": 8,
+    "trustedRssFeeds": 13,
+    "googleBackupFeeds": 4,
+    "fetchedSignals": 542,
+    "uniqueSignals": 528,
+    "recentSignals": 388,
+    "candidatePagesQueued": 210,
+    "candidatePagesVerified": 198,
+    "rankedSignals": 104,
+    "finalItems": 21,
     "protocolsUsed": {
-      "Official Page Schema": 5,
-      "Sponsored Feed": 3,
       "Curated Calendar": 4,
       "JSON-LD Event": 4,
-      "Web Scan": 1,
+      "Official Page Schema": 7,
       "Funding Feed": 6
     },
     "newsApiEnabled": false,
@@ -32,38 +30,34 @@
   "rankBreakdown": {
     "rank1": {
       "name": "Sponsored Trips (Hotel & Flight)",
-      "available": 11,
-      "published": 5,
+      "available": 1,
+      "published": 1,
       "topScores": [
-        80,
-        78,
-        78,
-        70,
         64
       ]
     },
     "rank2": {
       "name": "Near India (Low Travel Cost)",
-      "available": 38,
+      "available": 31,
       "published": 6,
       "topScores": [
         100,
+        100,
+        84,
         82,
-        82,
-        80,
-        78
+        82
       ]
     },
     "rank3": {
       "name": "MNC VIPs & Heads of State",
-      "available": 19,
+      "available": 20,
       "published": 6,
       "topScores": [
-        86,
+        98,
+        84,
+        84,
         82,
-        82,
-        82,
-        78
+        82
       ]
     },
     "rank4": {
@@ -71,23 +65,23 @@
       "available": 13,
       "published": 6,
       "topScores": [
-        93,
+        97,
+        89,
         87,
-        85,
-        75,
+        79,
         75
       ]
     },
     "rank5": {
       "name": "Ad Tech & Global Watchlist",
-      "available": 44,
-      "published": 0,
+      "available": 39,
+      "published": 2,
       "topScores": [
-        46,
+        50,
+        50,
         42,
         40,
-        34,
-        34
+        38
       ]
     }
   },
@@ -102,16 +96,7 @@
       "error": ""
     },
     {
-      "name": "Devpost Hackathons API",
-      "type": "json-api",
-      "fetched": 8,
-      "candidates": 4,
-      "verified": 4,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "NVIDIA GTC",
+      "name": "Affiliate World Dubai",
       "type": "flagship-schema",
       "fetched": 1,
       "candidates": 1,
@@ -120,7 +105,115 @@
       "error": ""
     },
     {
+      "name": "Seamless Middle East",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 1,
+      "error": ""
+    },
+    {
+      "name": "STEP Conference Dubai",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 0,
+      "verified": 0,
+      "final": 0,
+      "error": ""
+    },
+    {
+      "name": "Affiliate World Asia",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 1,
+      "error": ""
+    },
+    {
+      "name": "DMEXCO",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 1,
+      "error": ""
+    },
+    {
+      "name": "Cannes Lions",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 0,
+      "error": ""
+    },
+    {
       "name": "Adobe Summit",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 1,
+      "error": ""
+    },
+    {
+      "name": "Web Summit Qatar",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 1,
+      "error": ""
+    },
+    {
+      "name": "GITEX AI Asia",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 1,
+      "error": ""
+    },
+    {
+      "name": "GITEX Global",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 0,
+      "verified": 0,
+      "final": 0,
+      "error": ""
+    },
+    {
+      "name": "Global Fintech Fest India",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 1,
+      "error": ""
+    },
+    {
+      "name": "Singapore FinTech Festival",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 0,
+      "error": ""
+    },
+    {
+      "name": "Money20/20 Asia",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 0,
+      "error": ""
+    },
+    {
+      "name": "NVIDIA GTC",
       "type": "flagship-schema",
       "fetched": 1,
       "candidates": 1,
@@ -156,52 +249,7 @@
       "error": ""
     },
     {
-      "name": "Web Summit Qatar",
-      "type": "flagship-schema",
-      "fetched": 1,
-      "candidates": 1,
-      "verified": 1,
-      "final": 1,
-      "error": ""
-    },
-    {
-      "name": "GITEX AI Asia",
-      "type": "flagship-schema",
-      "fetched": 1,
-      "candidates": 1,
-      "verified": 1,
-      "final": 1,
-      "error": ""
-    },
-    {
-      "name": "GITEX Global",
-      "type": "flagship-schema",
-      "fetched": 1,
-      "candidates": 0,
-      "verified": 0,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "Expand North Star",
-      "type": "flagship-schema",
-      "fetched": 0,
-      "candidates": 0,
-      "verified": 0,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "Global Fintech Fest India",
-      "type": "flagship-schema",
-      "fetched": 1,
-      "candidates": 1,
-      "verified": 1,
-      "final": 1,
-      "error": ""
-    },
-    {
-      "name": "Singapore FinTech Festival",
+      "name": "MWC Barcelona",
       "type": "flagship-schema",
       "fetched": 1,
       "candidates": 1,
@@ -219,43 +267,16 @@
       "error": ""
     },
     {
-      "name": "Web Summit Vancouver",
+      "name": "TechCrunch Disrupt",
       "type": "flagship-schema",
       "fetched": 1,
       "candidates": 1,
       "verified": 1,
-      "final": 1,
+      "final": 0,
       "error": ""
     },
     {
       "name": "Slush",
-      "type": "flagship-schema",
-      "fetched": 1,
-      "candidates": 1,
-      "verified": 1,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "TiE Global Summit",
-      "type": "flagship-schema",
-      "fetched": 0,
-      "candidates": 0,
-      "verified": 0,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "Japan Youth Summit",
-      "type": "flagship-schema",
-      "fetched": 1,
-      "candidates": 1,
-      "verified": 1,
-      "final": 1,
-      "error": ""
-    },
-    {
-      "name": "ITU AI for Good Global Summit",
       "type": "flagship-schema",
       "fetched": 1,
       "candidates": 1,
@@ -327,24 +348,6 @@
       "error": ""
     },
     {
-      "name": "Google Developers Events",
-      "type": "html",
-      "fetched": 12,
-      "candidates": 1,
-      "verified": 1,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "Microsoft for Startups",
-      "type": "html",
-      "fetched": 20,
-      "candidates": 19,
-      "verified": 19,
-      "final": 0,
-      "error": ""
-    },
-    {
       "name": "AWS Startup Events",
       "type": "html",
       "fetched": 12,
@@ -375,8 +378,8 @@
       "name": "JETRO Startups Japan",
       "type": "html",
       "fetched": 20,
-      "candidates": 18,
-      "verified": 18,
+      "candidates": 19,
+      "verified": 19,
       "final": 0,
       "error": ""
     },
@@ -395,60 +398,6 @@
       "fetched": 13,
       "candidates": 9,
       "verified": 8,
-      "final": 1,
-      "error": ""
-    },
-    {
-      "name": "Global AI Summit",
-      "type": "html",
-      "fetched": 1,
-      "candidates": 1,
-      "verified": 1,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "OpportunityDesk Conferences",
-      "type": "rss",
-      "fetched": 0,
-      "candidates": 0,
-      "verified": 0,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "OpportunityDesk Fellowships",
-      "type": "rss",
-      "fetched": 10,
-      "candidates": 6,
-      "verified": 6,
-      "final": 1,
-      "error": ""
-    },
-    {
-      "name": "OpportunitiesCorners",
-      "type": "rss",
-      "fetched": 6,
-      "candidates": 3,
-      "verified": 3,
-      "final": 2,
-      "error": ""
-    },
-    {
-      "name": "OYAOP Funded Programs",
-      "type": "rss",
-      "fetched": 10,
-      "candidates": 2,
-      "verified": 2,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "OpportunitiesForYouth",
-      "type": "rss",
-      "fetched": 10,
-      "candidates": 3,
-      "verified": 3,
       "final": 0,
       "error": ""
     },
@@ -476,24 +425,6 @@
       "fetched": 20,
       "candidates": 1,
       "verified": 1,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "NVIDIA Blog",
-      "type": "rss",
-      "fetched": 18,
-      "candidates": 1,
-      "verified": 1,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "Adobe Newsroom",
-      "type": "rss",
-      "fetched": 0,
-      "candidates": 0,
-      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -579,24 +510,6 @@
       "error": ""
     },
     {
-      "name": "TechCrunch AI",
-      "type": "rss",
-      "fetched": 20,
-      "candidates": 0,
-      "verified": 0,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "VentureBeat AI",
-      "type": "rss",
-      "fetched": 7,
-      "candidates": 0,
-      "verified": 0,
-      "final": 0,
-      "error": ""
-    },
-    {
       "name": "AdExchanger",
       "type": "rss",
       "fetched": 10,
@@ -606,25 +519,7 @@
       "error": ""
     },
     {
-      "name": "Google News · Gujarat Founders & Summits",
-      "type": "google-rss",
-      "fetched": 20,
-      "candidates": 10,
-      "verified": 10,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "Google News · India Startup Programs",
-      "type": "google-rss",
-      "fetched": 20,
-      "candidates": 6,
-      "verified": 6,
-      "final": 0,
-      "error": ""
-    },
-    {
-      "name": "Google News · Fully Funded Founder Trips",
+      "name": "Google News · Hosted Buyer & Business Delegations",
       "type": "google-rss",
       "fetched": 20,
       "candidates": 0,
@@ -633,11 +528,20 @@
       "error": ""
     },
     {
-      "name": "Google News · Dubai & Singapore Startup Summits",
+      "name": "Google News · AdTech & Performance Marketing Summits",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
+      "candidates": 1,
+      "verified": 1,
+      "final": 0,
+      "error": ""
+    },
+    {
+      "name": "Google News · Gujarat Business & Startup Expos",
+      "type": "google-rss",
+      "fetched": 20,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -680,330 +584,6 @@
   ],
   "failedFeeds": [],
   "items": [
-    {
-      "title": "Japan Youth Summit",
-      "summary": "Official website for Japan Youth Summit",
-      "source": "Japan Youth Summit",
-      "sourceUrl": "https://japanyouthsummit.com/",
-      "date": "Upcoming",
-      "eventStart": "",
-      "eventEnd": "",
-      "location": "Osaka, Japan",
-      "sourceType": "Official",
-      "discovery": "flagship-event",
-      "extractionMethod": "Official Page Schema",
-      "id": "japan-youth-summit-japan-youth-summit",
-      "tags": [
-        "sponsored",
-        "founder"
-      ],
-      "sponsorship": "Fully covered (Fully Funded)",
-      "distanceFromIndia": "medium",
-      "highlights": {
-        "perks": [
-          "Fully Funded"
-        ],
-        "travelNote": "Asia-Pacific medium-haul (~6–8h flight)",
-        "leaders": [
-          "International Youth & Innovation Leaders"
-        ],
-        "scale": "",
-        "bullets": [
-          "Covered perks: Fully Funded.",
-          "Osaka, Japan",
-          "In the room: International Youth & Innovation Leaders."
-        ],
-        "whyHandiAds": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay."
-      },
-      "why": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay.",
-      "cost": "Asia-Pacific medium-haul (~6–8h flight)",
-      "nextMoves": [
-        "Verify exact covered costs (flight, hotel stay, meals, visa letter) on the official page.",
-        "Note the application deadline and prepare the HandiAds founder bio + 1-page deck.",
-        "Apply early — funded cohorts review rolling submissions."
-      ],
-      "outreach": null,
-      "priority": {
-        "rank": 1,
-        "rankKey": "sponsored",
-        "rankLabel": "Rank 1",
-        "rankName": "Sponsored Trips (Hotel & Flight)",
-        "score": 80,
-        "reasons": [
-          "Fully covered trip/program (fully funded)",
-          "Asia-Pacific · Medium-haul",
-          "Major MNC / flagship ecosystem",
-          "Registration or applications open",
-          "Verified flagship summit"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "full",
-            "evidence": [
-              "fully funded"
-            ]
-          },
-          "reach": {
-            "tier": "medium",
-            "label": "Asia-Pacific · Medium-haul"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 1"
-      }
-    },
-    {
-      "title": "AIM Safety Fellowship 2027",
-      "summary": "Deadline: December 18, 2026",
-      "source": "OpportunityDesk Fellowships",
-      "sourceUrl": "https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027/",
-      "date": "Thu, 17 Dec 2026 09:58:43 +0000",
-      "location": "Global",
-      "defaultLocation": "",
-      "sourceType": "Sponsored Directory",
-      "discovery": "sponsored-feed",
-      "extractionMethod": "Sponsored Feed",
-      "linkIsWrapper": false,
-      "eventStart": "2026-12-18T03:30:00.000Z",
-      "eventEnd": "2026-12-18T18:29:59.000Z",
-      "id": "aim-safety-fellowship-2027-opportunitydesk-fellowships",
-      "tags": [
-        "sponsored",
-        "founder"
-      ],
-      "sponsorship": "Fully covered (Fully Funded)",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [
-          "Fully Funded"
-        ],
-        "travelNote": "International · Organiser-funded support",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Covered perks: Fully Funded.",
-          "18 Dec 2026"
-        ],
-        "whyHandiAds": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay."
-      },
-      "why": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay.",
-      "cost": "International · Organiser-funded support",
-      "nextMoves": [
-        "Verify exact covered costs (flight, hotel stay, meals, visa letter) on the official page.",
-        "Note the application deadline and prepare the HandiAds founder bio + 1-page deck.",
-        "Apply early — funded cohorts review rolling submissions."
-      ],
-      "outreach": null,
-      "priority": {
-        "rank": 1,
-        "rankKey": "sponsored",
-        "rankLabel": "Rank 1",
-        "rankName": "Sponsored Trips (Hotel & Flight)",
-        "score": 78,
-        "reasons": [
-          "Fully covered trip/program (travel grant)",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem",
-          "Registration or applications open",
-          "Happening in 0 days — actionable window"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "full",
-            "evidence": [
-              "travel grant"
-            ]
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 1"
-      }
-    },
-    {
-      "title": "M3 Fellowship 2027 in London, UK (Fully Funded)",
-      "summary": "Apply now for the 7-day M3 Fellowship 2027 in London, United Kingdom. The M3 Fellowship is a fully funded, paid fellowship.",
-      "source": "OpportunitiesCorners",
-      "sourceUrl": "https://opportunitiescorners.com/m3-fellowship-2027/",
-      "date": "Tue, 15 Dec 2026 12:11:06 +0000",
-      "location": "London, UK",
-      "defaultLocation": "",
-      "sourceType": "Sponsored Directory",
-      "discovery": "sponsored-feed",
-      "extractionMethod": "Sponsored Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "m3-fellowship-2027-in-london-uk-fully-funded-opportunitiescorners",
-      "tags": [
-        "sponsored",
-        "ai"
-      ],
-      "sponsorship": "Fully covered (Fully Funded)",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [
-          "Fully Funded"
-        ],
-        "travelNote": "International · Organiser-funded support",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Covered perks: Fully Funded.",
-          "London, UK",
-          "Apply now for the 7-day M3 Fellowship 2027 in London, United Kingdom."
-        ],
-        "whyHandiAds": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay."
-      },
-      "why": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay.",
-      "cost": "International · Organiser-funded support",
-      "nextMoves": [
-        "Verify exact covered costs (flight, hotel stay, meals, visa letter) on the official page.",
-        "Note the application deadline and prepare the HandiAds founder bio + 1-page deck.",
-        "Apply early — funded cohorts review rolling submissions."
-      ],
-      "outreach": null,
-      "priority": {
-        "rank": 1,
-        "rankKey": "sponsored",
-        "rankLabel": "Rank 1",
-        "rankName": "Sponsored Trips (Hotel & Flight)",
-        "score": 78,
-        "reasons": [
-          "Fully covered trip/program (fully funded)",
-          "AI positioning for HandiAds",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem",
-          "Registration or applications open"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "full",
-            "evidence": [
-              "fully funded"
-            ]
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 1"
-      }
-    },
-    {
-      "title": "TechLeaders Exchange Program 2027 in the USA (Fully Funded)",
-      "summary": "Apply for the TechLeaders: Critical Emerging Technologies Exchange Program 2027 in the United States. This is a fully funded exchange program",
-      "source": "OpportunitiesCorners",
-      "sourceUrl": "https://opportunitiescorners.com/techleaders-exchange-program-2027/",
-      "date": "Thu, 17 Dec 2026 09:57:39 +0000",
-      "location": "Global",
-      "defaultLocation": "",
-      "sourceType": "Sponsored Directory",
-      "discovery": "sponsored-feed",
-      "extractionMethod": "Sponsored Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "techleaders-exchange-program-2027-in-the-usa-fully-funded-opportunitiescorners",
-      "tags": [
-        "sponsored"
-      ],
-      "sponsorship": "Fully covered (Fully Funded)",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [
-          "Fully Funded"
-        ],
-        "travelNote": "International · Organiser-funded support",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Covered perks: Fully Funded.",
-          "This is a fully funded exchange program TechLeaders Exchange Program 2027 in the USA (Fully Funded) ."
-        ],
-        "whyHandiAds": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay."
-      },
-      "why": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay.",
-      "cost": "International · Organiser-funded support",
-      "nextMoves": [
-        "Verify exact covered costs (flight, hotel stay, meals, visa letter) on the official page.",
-        "Note the application deadline and prepare the HandiAds founder bio + 1-page deck.",
-        "Apply early — funded cohorts review rolling submissions."
-      ],
-      "outreach": null,
-      "priority": {
-        "rank": 1,
-        "rankKey": "sponsored",
-        "rankLabel": "Rank 1",
-        "rankName": "Sponsored Trips (Hotel & Flight)",
-        "score": 70,
-        "reasons": [
-          "Fully covered trip/program (fully funded)",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem",
-          "Registration or applications open"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "full",
-            "evidence": [
-              "fully funded"
-            ]
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 1"
-      }
-    },
     {
       "title": "Techarena",
       "summary": "3-4 February 2027 , Stockholm. Join thousands of business leaders, founders, investors, and decision-makers who dare to dream big, lead boldly, and know no limit.",
@@ -1083,6 +663,146 @@
           "isEvent": true
         },
         "label": "Rank 1"
+      }
+    },
+    {
+      "title": "Seamless Digital Commerce ME 2027",
+      "summary": "Seamless Digital Commerce unites digital marketing, retail, e-commerce, and the payments industries. Meet merchants, enterprises, and SMEs, network with attendees, learn at our conference, and explore cutting-edge solutions from top providers shaping",
+      "source": "Seamless Middle East",
+      "sourceUrl": "https://www.terrapinn.com/exhibition/seamless-middle-east/",
+      "date": "2027-05-25T06:00:00.000Z",
+      "eventStart": "2027-05-25T06:00:00.000Z",
+      "eventEnd": "2027-05-26T14:00:00.000Z",
+      "location": "Dubai",
+      "sourceType": "Official",
+      "discovery": "flagship-event",
+      "extractionMethod": "JSON-LD Event",
+      "id": "seamless-digital-commerce-me-2027-seamless-middle-east",
+      "tags": [
+        "ai",
+        "ads",
+        "founder"
+      ],
+      "sponsorship": "Self-funded ticket & travel",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
+        "leaders": [
+          "MENA Retail & E-Commerce CMOs",
+          "Digital Marketing Leaders",
+          "Terrapinn Middle East Fz Llc",
+          "President"
+        ],
+        "scale": "750 exhibitors",
+        "bullets": [
+          "25 May – 26 May, 2027 · Dubai · 750 exhibitors",
+          "In the room: MENA Retail & E-Commerce CMOs, Digital Marketing Leaders, Terrapinn Middle East Fz Llc.",
+          "Seamless Digital Commerce unites digital marketing, retail, e-commerce, and the payments industries."
+        ],
+        "whyHandiAds": "Short reach from Gujarat to Dubai — practical for booking 10+ live founder & investor meetings."
+      },
+      "why": "Short reach from Gujarat to Dubai — practical for booking 10+ live founder & investor meetings.",
+      "cost": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
+      "nextMoves": [
+        "Check direct flights from Ahmedabad/Mumbai to Dubai.",
+        "Request a startup/founder delegate pass before standard pricing closes.",
+        "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
+      ],
+      "outreach": {
+        "people": [
+          {
+            "name": "Aldo Group Darine",
+            "role": "Vice President",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Aldo%20Group%20Darine"
+          },
+          {
+            "name": "Wego Muneeb Farrukh",
+            "role": "CEO",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Wego%20Muneeb%20Farrukh"
+          },
+          {
+            "name": "Styli Harshdeep Jolly",
+            "role": "CEO",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Styli%20Harshdeep%20Jolly"
+          },
+          {
+            "name": "Desertcart Massimiliano Spalazzi",
+            "role": "Vice President",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Desertcart%20Massimiliano%20Spalazzi"
+          },
+          {
+            "name": "Terrapinn Middle East Fz Llc",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Terrapinn%20Middle%20East%20Fz%20Llc"
+          }
+        ],
+        "channels": [
+          {
+            "label": "Speakers on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Seamless%20Digital%20Commerce%20ME%202027%20speaker",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Agenda & Speakers",
+            "url": "https://www.google.com/search?q=%22Seamless%20Digital%20Commerce%20ME%202027%22%20speakers%20agenda",
+            "kind": "search"
+          },
+          {
+            "label": "Official Event Page",
+            "url": "https://www.terrapinn.com/exhibition/seamless-middle-east/",
+            "kind": "official"
+          }
+        ]
+      },
+      "priority": {
+        "rank": 2,
+        "rankKey": "reachable",
+        "rankLabel": "Rank 2",
+        "rankName": "Near India (Low Travel Cost)",
+        "score": 100,
+        "reasons": [
+          "Near India · 3-4h direct flight",
+          "Government leaders (president of)",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "AI positioning for HandiAds",
+          "Founder program / accelerator track",
+          "Major MNC / flagship ecosystem",
+          "Registration or applications open",
+          "Verified flagship summit",
+          "Happening in ~5 months"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "near",
+            "label": "Near India · 3-4h direct flight"
+          },
+          "vip": {
+            "level": "head-of-state",
+            "names": [],
+            "roles": [
+              "president of",
+              "vice president of",
+              "prime minister"
+            ],
+            "brands": [
+              "amazon"
+            ],
+            "evidence": [
+              "president of",
+              "vice president of"
+            ]
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Rank 2"
       }
     },
     {
@@ -1183,7 +903,7 @@
         "reasons": [
           "Near India · 3-4h direct flight",
           "VIP presence (sam altman)",
-          "Performance marketing / ad-tech relevance",
+          "Core HandiAds performance marketing & ad-tech fit",
           "AI positioning for HandiAds",
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
@@ -1216,6 +936,116 @@
               "sam altman",
               "ceo"
             ]
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Rank 2"
+      }
+    },
+    {
+      "title": "Affiliate World Global in Dubai",
+      "summary": "Join the world's top affiliate marketers and ecommerce entrepreneurs at Affiliate World: Dubai for a two-day conference on February 24-25, 2027.",
+      "source": "Affiliate World Dubai",
+      "sourceUrl": "https://affiliateworldconferences.com/dubai",
+      "date": "2027-02-24T03:30:00.000Z",
+      "eventStart": "2027-02-24T03:30:00.000Z",
+      "eventEnd": "2027-02-25T18:29:59.000Z",
+      "location": "Dubai, UAE",
+      "sourceType": "Official",
+      "discovery": "flagship-event",
+      "extractionMethod": "Official Page Schema",
+      "id": "affiliate-world-global-in-dubai-affiliate-world-dubai",
+      "tags": [
+        "ads",
+        "founder"
+      ],
+      "sponsorship": "Self-funded ticket & travel",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
+        "leaders": [
+          "Top Performance Marketers",
+          "E-Commerce & AdTech Founders"
+        ],
+        "scale": "",
+        "bullets": [
+          "24 Feb – 25 Feb, 2027 · Dubai, UAE",
+          "In the room: Top Performance Marketers, E-Commerce & AdTech Founders.",
+          "Experts will take the stage and present new insights, data-driven strategies, and innovative ideas on affiliate and ecommerce marketing."
+        ],
+        "whyHandiAds": "Short reach from Gujarat to Dubai, UAE — practical for booking 10+ live founder & investor meetings."
+      },
+      "why": "Short reach from Gujarat to Dubai, UAE — practical for booking 10+ live founder & investor meetings.",
+      "cost": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
+      "nextMoves": [
+        "Check direct flights from Ahmedabad/Mumbai to Dubai, UAE.",
+        "Request a startup/founder delegate pass before standard pricing closes.",
+        "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
+      ],
+      "outreach": {
+        "people": [
+          {
+            "name": "Top Performance Marketers",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Top%20Performance%20Marketers"
+          },
+          {
+            "name": "E-Commerce & AdTech Founders",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=E-Commerce%20%26%20AdTech%20Founders"
+          }
+        ],
+        "channels": [
+          {
+            "label": "Speakers on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Affiliate%20World%20Global%20in%20Dubai%20speaker",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Agenda & Speakers",
+            "url": "https://www.google.com/search?q=%22Affiliate%20World%20Global%20in%20Dubai%22%20speakers%20agenda",
+            "kind": "search"
+          },
+          {
+            "label": "Official Event Page",
+            "url": "https://affiliateworldconferences.com/dubai",
+            "kind": "official"
+          }
+        ]
+      },
+      "priority": {
+        "rank": 2,
+        "rankKey": "reachable",
+        "rankLabel": "Rank 2",
+        "rankName": "Near India (Low Travel Cost)",
+        "score": 84,
+        "reasons": [
+          "Near India · 3-4h direct flight",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Major MNC / flagship ecosystem",
+          "Registration or applications open",
+          "Verified flagship summit",
+          "Happening in 68 days — actionable window"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "near",
+            "label": "Near India · 3-4h direct flight"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
           },
           "funding": {
             "isLead": false
@@ -1498,118 +1328,6 @@
       }
     },
     {
-      "title": "Investors Startup–Investor Ecosystem",
-      "summary": "Join T-Hub's investor ecosystem to discover innovative startups, co-investor opportunities, and scalable ventures.",
-      "source": "T-Hub Hyderabad",
-      "sourceUrl": "https://www.t-hub.co/investor",
-      "date": "Recent",
-      "location": "Hyderabad, India",
-      "defaultLocation": "Hyderabad, India",
-      "sourceType": "Official",
-      "discovery": "official-page",
-      "extractionMethod": "Web Scan",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "investors-startup-investor-ecosystem-t-hub-hyderabad",
-      "tags": [
-        "founder"
-      ],
-      "sponsorship": "Self-funded ticket & travel",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Domestic from Ahmedabad (~1.5–2.5h flight)",
-        "leaders": [
-          "Visionaries"
-        ],
-        "scale": "",
-        "bullets": [
-          "Hyderabad, India",
-          "In the room: Visionaries.",
-          "Join T-Hub's investor ecosystem to discover innovative startups, co-investor opportunities, and scalable ventures."
-        ],
-        "whyHandiAds": "Short reach from Gujarat to Hyderabad, India — practical for booking 10+ live founder & investor meetings."
-      },
-      "why": "Short reach from Gujarat to Hyderabad, India — practical for booking 10+ live founder & investor meetings.",
-      "cost": "Domestic from Ahmedabad (~1.5–2.5h flight)",
-      "nextMoves": [
-        "Check direct flights from Ahmedabad/Mumbai to Hyderabad, India.",
-        "Request a startup/founder delegate pass before standard pricing closes.",
-        "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
-      ],
-      "outreach": {
-        "people": [
-          {
-            "name": "Execution Platform.",
-            "role": "Founder",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Execution%20Platform."
-          }
-        ],
-        "channels": [
-          {
-            "label": "Speakers on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Investors%20Startup%E2%80%93Investor%20Ecosystem%20speaker",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Agenda & Speakers",
-            "url": "https://www.google.com/search?q=%22Investors%20Startup%E2%80%93Investor%20Ecosystem%22%20speakers%20agenda",
-            "kind": "search"
-          },
-          {
-            "label": "Official Event Page",
-            "url": "https://www.t-hub.co/investor",
-            "kind": "official"
-          }
-        ]
-      },
-      "priority": {
-        "rank": 2,
-        "rankKey": "reachable",
-        "rankLabel": "Rank 2",
-        "rankName": "Near India (Low Travel Cost)",
-        "score": 80,
-        "reasons": [
-          "India · Low-cost domestic",
-          "Executive leaders (visionaries)",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem",
-          "Registration or applications open",
-          "Official organizer source"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "executive-role",
-            "names": [],
-            "roles": [
-              "visionaries"
-            ],
-            "brands": [
-              "google"
-            ],
-            "evidence": [
-              "visionaries",
-              "google"
-            ]
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 2"
-      }
-    },
-    {
       "title": "AWS Summits Overview",
       "summary": "Foster continuous innovation, gain new skills, and network with peers at AWS Summits.",
       "source": "AWS Global Summits",
@@ -1617,7 +1335,7 @@
       "date": "Upcoming",
       "eventStart": "",
       "eventEnd": "",
-      "location": "Global & India",
+      "location": "India & Global",
       "sourceType": "Official",
       "discovery": "flagship-event",
       "extractionMethod": "Official Page Schema",
@@ -1638,16 +1356,16 @@
         ],
         "scale": "",
         "bullets": [
-          "Global & India",
+          "India & Global",
           "In the room: AWS Executives, Cloud & Startup Leaders.",
           "Foster continuous innovation, gain new skills, and network with peers at AWS Summits."
         ],
-        "whyHandiAds": "Short reach from Gujarat to Global & India — practical for booking 10+ live founder & investor meetings."
+        "whyHandiAds": "Short reach from Gujarat to India & Global — practical for booking 10+ live founder & investor meetings."
       },
-      "why": "Short reach from Gujarat to Global & India — practical for booking 10+ live founder & investor meetings.",
+      "why": "Short reach from Gujarat to India & Global — practical for booking 10+ live founder & investor meetings.",
       "cost": "Domestic from Ahmedabad (~1.5–2.5h flight)",
       "nextMoves": [
-        "Check direct flights from Ahmedabad/Mumbai to Global & India.",
+        "Check direct flights from Ahmedabad/Mumbai to India & Global.",
         "Request a startup/founder delegate pass before standard pricing closes.",
         "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
       ],
@@ -1687,10 +1405,10 @@
         "rankKey": "reachable",
         "rankLabel": "Rank 2",
         "rankName": "Near India (Low Travel Cost)",
-        "score": 78,
+        "score": 82,
         "reasons": [
           "India · Low-cost domestic",
-          "Performance marketing / ad-tech relevance",
+          "Core HandiAds performance marketing & ad-tech fit",
           "AI positioning for HandiAds",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit"
@@ -1710,118 +1428,6 @@
             "roles": [],
             "brands": [],
             "evidence": []
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 2"
-      }
-    },
-    {
-      "title": "GIDS",
-      "summary": "An update from GIDS and the Saltmarch team. The April 2027 Bengaluru edition will not go ahead. Explore past sessions and follow GIDS for further updates.",
-      "source": "Techmeme Events",
-      "sourceUrl": "https://developersummit.com/",
-      "fallbackUrl": "https://www.techmeme.com/r2/developersummit.com_-h1dOBQGK.htm",
-      "date": "2027-04-27T18:29:59.999Z",
-      "eventStart": "2027-04-27T18:29:59.999Z",
-      "eventEnd": "2027-04-30T18:29:59.999Z",
-      "location": "Bengaluru",
-      "sourceType": "Curated Events",
-      "discovery": "curated-event",
-      "extractionMethod": "Curated Calendar",
-      "flags": [],
-      "linkIsWrapper": false,
-      "id": "gids-techmeme-events",
-      "tags": [
-        "founder"
-      ],
-      "sponsorship": "Self-funded ticket & travel",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Domestic from Ahmedabad (~1.5–2.5h flight)",
-        "leaders": [
-          "CEO"
-        ],
-        "scale": "",
-        "bullets": [
-          "27 Apr – 30 Apr, 2027 · Bengaluru",
-          "In the room: CEO.",
-          "Explore past sessions and follow GIDS for further updates."
-        ],
-        "whyHandiAds": "Short reach from Gujarat to Bengaluru — practical for booking 10+ live founder & investor meetings."
-      },
-      "why": "Short reach from Gujarat to Bengaluru — practical for booking 10+ live founder & investor meetings.",
-      "cost": "Domestic from Ahmedabad (~1.5–2.5h flight)",
-      "nextMoves": [
-        "Check direct flights from Ahmedabad/Mumbai to Bengaluru.",
-        "Request a startup/founder delegate pass before standard pricing closes.",
-        "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
-      ],
-      "outreach": {
-        "people": [
-          {
-            "name": "Saltmarch Media.",
-            "role": "CEO",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Saltmarch%20Media."
-          }
-        ],
-        "channels": [
-          {
-            "label": "Speakers on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=GIDS%20speaker",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Agenda & Speakers",
-            "url": "https://www.google.com/search?q=%22GIDS%22%20speakers%20agenda",
-            "kind": "search"
-          },
-          {
-            "label": "Official Event Page",
-            "url": "https://developersummit.com/",
-            "kind": "official"
-          }
-        ]
-      },
-      "priority": {
-        "rank": 2,
-        "rankKey": "reachable",
-        "rankLabel": "Rank 2",
-        "rankName": "Near India (Low Travel Cost)",
-        "score": 70,
-        "reasons": [
-          "India · Low-cost domestic",
-          "Executive leaders (ceo)",
-          "Major MNC / flagship ecosystem",
-          "Curated Calendar",
-          "Happening in ~4 months"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "executive-role",
-            "names": [],
-            "roles": [
-              "ceo"
-            ],
-            "brands": [
-              "linkedin"
-            ],
-            "evidence": [
-              "ceo",
-              "linkedin"
-            ]
           },
           "funding": {
             "isLead": false
@@ -1921,12 +1527,13 @@
         "rankKey": "vip-leaders",
         "rankLabel": "Rank 3",
         "rankName": "MNC VIPs & Heads of State",
-        "score": 86,
+        "score": 98,
         "reasons": [
           "Top tech leaders (shantanu narayen)",
-          "Performance marketing / ad-tech relevance",
+          "Core HandiAds performance marketing & ad-tech fit",
           "AI positioning for HandiAds",
           "Major MNC / flagship ecosystem",
+          "Registration or applications open",
           "Verified flagship summit",
           "Happening in 94 days — actionable window"
         ],
@@ -1953,6 +1560,255 @@
             ],
             "evidence": [
               "shantanu narayen",
+              "ceo"
+            ]
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Rank 3"
+      }
+    },
+    {
+      "title": "DMEXCO - Digital Marketing Exposition & Conference",
+      "summary": "DMEXCO is where the digital economy meets the future. Join top decision-makers in Marketing, Innovation, Agencies, Commerce, Tech & Media on 22–23 Sept 2027. Don’t miss it.",
+      "source": "DMEXCO",
+      "sourceUrl": "https://dmexco.com/",
+      "date": "2027-09-22T03:30:00.000Z",
+      "eventStart": "2027-09-22T03:30:00.000Z",
+      "eventEnd": "2027-09-22T18:29:59.000Z",
+      "location": "Cologne, Germany",
+      "sourceType": "Official",
+      "discovery": "flagship-event",
+      "extractionMethod": "Official Page Schema",
+      "id": "dmexco-digital-marketing-exposition-conference-dmexco",
+      "tags": [
+        "ai",
+        "ads",
+        "founder",
+        "vip"
+      ],
+      "sponsorship": "Self-funded ticket & travel",
+      "distanceFromIndia": "far",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Long-haul international · VIP networking room",
+        "leaders": [
+          "Global Agency CEOs",
+          "CMOs & AdTech Decision-Makers",
+          "Chief Marketing Officer",
+          "Industry Leaders"
+        ],
+        "scale": "",
+        "bullets": [
+          "22 Sept 2027 · Cologne, Germany",
+          "In the room: Global Agency CEOs, CMOs & AdTech Decision-Makers, Chief Marketing Officer.",
+          "Join top decision-makers in Marketing, Innovation, Agencies, Commerce, Tech & Media on 22–23 Sept 2027."
+        ],
+        "whyHandiAds": "Senior decision-maker room (Global Agency CEOs) — ideal for enterprise positioning & authority Reels."
+      },
+      "why": "Senior decision-maker room (Global Agency CEOs) — ideal for enterprise positioning & authority Reels.",
+      "cost": "Long-haul international · VIP networking room",
+      "nextMoves": [
+        "Review confirmed keynote & speaker roster; shortlist 3 high-value contacts.",
+        "Send a short pre-event LinkedIn note referencing their upcoming talk.",
+        "Capture authority clips & takeaways at the venue for HandiAds Reels."
+      ],
+      "outreach": {
+        "people": [
+          {
+            "name": "Global Agency CEOs",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Global%20Agency%20CEOs"
+          },
+          {
+            "name": "CMOs & AdTech Decision-Makers",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=CMOs%20%26%20AdTech%20Decision-Makers"
+          }
+        ],
+        "channels": [
+          {
+            "label": "Speakers on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=DMEXCO%20-%20Digital%20Marketing%20Exposition%20%26%20Conference%20speaker",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Agenda & Speakers",
+            "url": "https://www.google.com/search?q=%22DMEXCO%20-%20Digital%20Marketing%20Exposition%20%26%20Conference%22%20speakers%20agenda",
+            "kind": "search"
+          },
+          {
+            "label": "Official Event Page",
+            "url": "https://dmexco.com/",
+            "kind": "official"
+          }
+        ]
+      },
+      "priority": {
+        "rank": 3,
+        "rankKey": "vip-leaders",
+        "rankLabel": "Rank 3",
+        "rankName": "MNC VIPs & Heads of State",
+        "score": 84,
+        "reasons": [
+          "MNC executive room (chief marketing officer, industry leaders)",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "AI positioning for HandiAds",
+          "Founder program / accelerator track",
+          "Major MNC / flagship ecosystem",
+          "Verified flagship summit"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "far",
+            "label": "Global · Long-haul flight"
+          },
+          "vip": {
+            "level": "executive-role",
+            "names": [],
+            "roles": [
+              "chief marketing officer",
+              "industry leaders"
+            ],
+            "brands": [
+              "openai"
+            ],
+            "evidence": [
+              "chief marketing officer",
+              "industry leaders",
+              "openai"
+            ]
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Rank 3"
+      }
+    },
+    {
+      "title": "Web Summit Vancouver",
+      "summary": "Web Summit Vancouver gathers the people and companies writing the next chapter of global innovation. Connect with the founders, investors, and innovators defining the future of tech.",
+      "source": "Techmeme Events",
+      "sourceUrl": "https://vancouver.websummit.com/",
+      "fallbackUrl": "https://www.techmeme.com/r2/vancouver.websummit.com_-tLXtSSzm.htm",
+      "date": "2027-05-25T18:29:59.999Z",
+      "eventStart": "2027-05-25T18:29:59.999Z",
+      "eventEnd": "2027-05-28T18:29:59.999Z",
+      "location": "Vancouver",
+      "sourceType": "Curated Events",
+      "discovery": "curated-event",
+      "extractionMethod": "Curated Calendar",
+      "flags": [],
+      "linkIsWrapper": false,
+      "id": "web-summit-vancouver-techmeme-events",
+      "tags": [
+        "ads",
+        "founder",
+        "vip"
+      ],
+      "sponsorship": "Self-funded ticket & travel",
+      "distanceFromIndia": "far",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Long-haul international · VIP networking room",
+        "leaders": [
+          "Sam Altman",
+          "CEO",
+          "CMO"
+        ],
+        "scale": "",
+        "bullets": [
+          "25 May – 28 May, 2027 · Vancouver",
+          "In the room: Sam Altman, CEO, CMO.",
+          "Web Summit Vancouver gathers the people and companies writing the next chapter of global innovation."
+        ],
+        "whyHandiAds": "Senior decision-maker room (Sam Altman) — ideal for enterprise positioning & authority Reels."
+      },
+      "why": "Senior decision-maker room (Sam Altman) — ideal for enterprise positioning & authority Reels.",
+      "cost": "Long-haul international · VIP networking room",
+      "nextMoves": [
+        "Review confirmed keynote & speaker roster; shortlist 3 high-value contacts.",
+        "Send a short pre-event LinkedIn note referencing their upcoming talk.",
+        "Capture authority clips & takeaways at the venue for HandiAds Reels."
+      ],
+      "outreach": {
+        "people": [
+          {
+            "name": "European Commission",
+            "role": "President",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=European%20Commission"
+          },
+          {
+            "name": "Sequoia Capital",
+            "role": "Managing Partner",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Sequoia%20Capital"
+          }
+        ],
+        "channels": [
+          {
+            "label": "Speakers on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Web%20Summit%20Vancouver%20speaker",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Agenda & Speakers",
+            "url": "https://www.google.com/search?q=%22Web%20Summit%20Vancouver%22%20speakers%20agenda",
+            "kind": "search"
+          },
+          {
+            "label": "Official Event Page",
+            "url": "https://vancouver.websummit.com/",
+            "kind": "official"
+          }
+        ]
+      },
+      "priority": {
+        "rank": 3,
+        "rankKey": "vip-leaders",
+        "rankLabel": "Rank 3",
+        "rankName": "MNC VIPs & Heads of State",
+        "score": 84,
+        "reasons": [
+          "Top tech leaders (sam altman)",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Founder program / accelerator track",
+          "Major MNC / flagship ecosystem",
+          "Curated Calendar",
+          "Happening in ~5 months"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "far",
+            "label": "Global · Long-haul flight"
+          },
+          "vip": {
+            "level": "named",
+            "names": [
+              "sam altman"
+            ],
+            "roles": [
+              "ceo",
+              "cmo"
+            ],
+            "brands": [
+              "microsoft",
+              "openai"
+            ],
+            "evidence": [
+              "sam altman",
               "ceo"
             ]
           },
@@ -2098,258 +1954,6 @@
       }
     },
     {
-      "title": "Web Summit Vancouver",
-      "summary": "In May 2027, thousands of international entrepreneurs, investors, media and leaders will gather in Vancouver to connect the tech world at Web Summit Vancouver.",
-      "source": "Web Summit Vancouver",
-      "sourceUrl": "https://vancouver.websummit.com/",
-      "date": "2027-05-25T00:00:00.000Z",
-      "eventStart": "2027-05-25T00:00:00.000Z",
-      "eventEnd": "2027-05-28T00:00:00.000Z",
-      "location": "1055 Canada Pl, Vancouver, BC V6C 0C3, Canada",
-      "sourceType": "Official",
-      "discovery": "flagship-event",
-      "extractionMethod": "JSON-LD Event",
-      "id": "web-summit-vancouver-web-summit-vancouver",
-      "tags": [
-        "ads",
-        "founder",
-        "vip"
-      ],
-      "sponsorship": "Self-funded ticket & travel",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Long-haul international · VIP networking room",
-        "leaders": [
-          "North America Tech CEOs & VCs",
-          "Sam Altman",
-          "Web Summit",
-          "CMO"
-        ],
-        "scale": "",
-        "bullets": [
-          "25 May – 28 May, 2027 · 1055 Canada Pl, Vancouver, BC V6C 0C3, Canada",
-          "In the room: North America Tech CEOs & VCs, Sam Altman, Web Summit.",
-          "In May 2027, thousands of international entrepreneurs, investors, media and leaders will gather in Vancouver to connect the tech world at Web Summit Vancouver."
-        ],
-        "whyHandiAds": "Senior decision-maker room (North America Tech CEOs & VCs) — ideal for enterprise positioning & authority Reels."
-      },
-      "why": "Senior decision-maker room (North America Tech CEOs & VCs) — ideal for enterprise positioning & authority Reels.",
-      "cost": "Long-haul international · VIP networking room",
-      "nextMoves": [
-        "Review confirmed keynote & speaker roster; shortlist 3 high-value contacts.",
-        "Send a short pre-event LinkedIn note referencing their upcoming talk.",
-        "Capture authority clips & takeaways at the venue for HandiAds Reels."
-      ],
-      "outreach": {
-        "people": [
-          {
-            "name": "Reddit Anton Osika",
-            "role": "Co-Founder",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Reddit%20Anton%20Osika"
-          },
-          {
-            "name": "Lovable Pharrell Williams",
-            "role": "CEO",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Lovable%20Pharrell%20Williams"
-          },
-          {
-            "name": "European Commission Ryan",
-            "role": "President",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=European%20Commission%20Ryan"
-          },
-          {
-            "name": "Sequoia Capital See",
-            "role": "Managing Partner",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Sequoia%20Capital%20See"
-          },
-          {
-            "name": "Web Summit",
-            "role": "Speaker / Host",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Web%20Summit"
-          }
-        ],
-        "channels": [
-          {
-            "label": "Speakers on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Web%20Summit%20Vancouver%20speaker",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Agenda & Speakers",
-            "url": "https://www.google.com/search?q=%22Web%20Summit%20Vancouver%22%20speakers%20agenda",
-            "kind": "search"
-          },
-          {
-            "label": "Official Event Page",
-            "url": "https://vancouver.websummit.com/",
-            "kind": "official"
-          }
-        ]
-      },
-      "priority": {
-        "rank": 3,
-        "rankKey": "vip-leaders",
-        "rankLabel": "Rank 3",
-        "rankName": "MNC VIPs & Heads of State",
-        "score": 82,
-        "reasons": [
-          "Top tech leaders (sam altman)",
-          "Performance marketing / ad-tech relevance",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem",
-          "Verified flagship summit",
-          "Happening in ~5 months"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
-          },
-          "vip": {
-            "level": "named",
-            "names": [
-              "sam altman"
-            ],
-            "roles": [
-              "ceo",
-              "cmo"
-            ],
-            "brands": [
-              "microsoft",
-              "openai"
-            ],
-            "evidence": [
-              "sam altman",
-              "ceo"
-            ]
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 3"
-      }
-    },
-    {
-      "title": "HumanX",
-      "summary": "HumanX is the premier AI conference for decision-makers and industry leaders. Discover cutting-edge insights, network with top executives, and explore actionable AI strategies. Be part of the most important AI event of the year. Register now to secure your spot and connect with the future of artificial intelligence.",
-      "source": "Techmeme Events",
-      "sourceUrl": "https://www.humanx.co/us",
-      "fallbackUrl": "https://www.techmeme.com/r2/www.humanx.co_us-eQJery55.htm",
-      "date": "2027-03-08T18:29:59.999Z",
-      "eventStart": "2027-03-08T18:29:59.999Z",
-      "eventEnd": "2027-03-10T18:29:59.999Z",
-      "location": "Las Vegas",
-      "sourceType": "Curated Events",
-      "discovery": "curated-event",
-      "extractionMethod": "Curated Calendar",
-      "flags": [],
-      "linkIsWrapper": false,
-      "id": "humanx-techmeme-events",
-      "tags": [
-        "ai",
-        "founder",
-        "vip"
-      ],
-      "sponsorship": "Self-funded ticket & travel",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Long-haul international · VIP networking room",
-        "leaders": [
-          "CEO",
-          "Industry Leaders"
-        ],
-        "scale": "",
-        "bullets": [
-          "8 Mar – 10 Mar, 2027 · Las Vegas",
-          "In the room: CEO, Industry Leaders.",
-          "HumanX is the premier AI conference for decision-makers and industry leaders."
-        ],
-        "whyHandiAds": "Senior decision-maker room (CEO) — ideal for enterprise positioning & authority Reels."
-      },
-      "why": "Senior decision-maker room (CEO) — ideal for enterprise positioning & authority Reels.",
-      "cost": "Long-haul international · VIP networking room",
-      "nextMoves": [
-        "Review confirmed keynote & speaker roster; shortlist 3 high-value contacts.",
-        "Send a short pre-event LinkedIn note referencing their upcoming talk.",
-        "Capture authority clips & takeaways at the venue for HandiAds Reels."
-      ],
-      "outreach": {
-        "people": [],
-        "channels": [
-          {
-            "label": "Speakers on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=HumanX%20speaker",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Agenda & Speakers",
-            "url": "https://www.google.com/search?q=%22HumanX%22%20speakers%20agenda",
-            "kind": "search"
-          },
-          {
-            "label": "Official Event Page",
-            "url": "https://www.humanx.co/us",
-            "kind": "official"
-          }
-        ]
-      },
-      "priority": {
-        "rank": 3,
-        "rankKey": "vip-leaders",
-        "rankLabel": "Rank 3",
-        "rankName": "MNC VIPs & Heads of State",
-        "score": 82,
-        "reasons": [
-          "MNC executive room (ceo, industry leaders)",
-          "AI positioning for HandiAds",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem",
-          "Registration or applications open",
-          "Curated Calendar",
-          "Happening in 80 days — actionable window"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
-          },
-          "vip": {
-            "level": "executive-role",
-            "names": [],
-            "roles": [
-              "ceo",
-              "industry leaders"
-            ],
-            "brands": [
-              "nvidia"
-            ],
-            "evidence": [
-              "ceo",
-              "industry leaders",
-              "nvidia"
-            ]
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 3"
-      }
-    },
-    {
       "title": "Web Summit",
       "summary": "Your ticket to Web Summit grants you access to all our content tracks, talks, masterclasses, and exclusive perks. Join our tech industry network.",
       "source": "Web Summit Lisbon",
@@ -2444,10 +2048,10 @@
         "rankKey": "vip-leaders",
         "rankLabel": "Rank 3",
         "rankName": "MNC VIPs & Heads of State",
-        "score": 78,
+        "score": 82,
         "reasons": [
           "Top tech leaders (sam altman)",
-          "Performance marketing / ad-tech relevance",
+          "Core HandiAds performance marketing & ad-tech fit",
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit"
@@ -2488,21 +2092,21 @@
       }
     },
     {
-      "title": "Stripe Sessions",
-      "summary": "Stripe Sessions is a 3-day, in-person conference covering internet economy trends, the future of commerce, AI, agentic commerce, and Stripe product updates. Register now to secure your spot.",
+      "title": "Embedded Vision Summit",
+      "summary": "The best conference for those working to solve real-world problems by developing products enabled with computer vision, visual AI, sensor data, machine learning and other physical AI technology.",
       "source": "Techmeme Events",
-      "sourceUrl": "https://stripesessions.com/",
-      "fallbackUrl": "https://www.techmeme.com/r2/stripesessions.com_-sm4En9ms.htm",
-      "date": "2027-05-04T18:29:59.999Z",
-      "eventStart": "2027-05-04T18:29:59.999Z",
-      "eventEnd": "2027-05-06T18:29:59.999Z",
+      "sourceUrl": "https://embeddedvisionsummit.com/",
+      "fallbackUrl": "https://www.techmeme.com/r2/embeddedvisionsummit.com_-YyFUfX4r.htm",
+      "date": "2027-02-02T18:29:59.999Z",
+      "eventStart": "2027-02-02T18:29:59.999Z",
+      "eventEnd": "2027-02-04T18:29:59.999Z",
       "location": "San Francisco",
       "sourceType": "Curated Events",
       "discovery": "curated-event",
       "extractionMethod": "Curated Calendar",
       "flags": [],
       "linkIsWrapper": false,
-      "id": "stripe-sessions-techmeme-events",
+      "id": "embedded-vision-summit-techmeme-events",
       "tags": [
         "ai",
         "founder",
@@ -2514,19 +2118,17 @@
         "perks": [],
         "travelNote": "Long-haul international · VIP networking room",
         "leaders": [
-          "Patrick Collison",
-          "CEO",
-          "Business Leaders"
+          "Chief Scientist"
         ],
         "scale": "",
         "bullets": [
-          "4 May – 6 May, 2027 · San Francisco",
-          "In the room: Patrick Collison, CEO, Business Leaders.",
-          "Stripe Sessions is a 3-day, in-person conference covering internet economy trends, the future of commerce, AI, agentic commerce, and Stripe product updates."
+          "2 Feb – 4 Feb, 2027 · San Francisco",
+          "In the room: Chief Scientist.",
+          "The best conference for those working to solve real-world problems by developing products enabled with computer vision, visual AI, sensor data, machine learning and other physical AI technology."
         ],
-        "whyHandiAds": "Senior decision-maker room (Patrick Collison) — ideal for enterprise positioning & authority Reels."
+        "whyHandiAds": "Senior decision-maker room (Chief Scientist) — ideal for enterprise positioning & authority Reels."
       },
-      "why": "Senior decision-maker room (Patrick Collison) — ideal for enterprise positioning & authority Reels.",
+      "why": "Senior decision-maker room (Chief Scientist) — ideal for enterprise positioning & authority Reels.",
       "cost": "Long-haul international · VIP networking room",
       "nextMoves": [
         "Review confirmed keynote & speaker roster; shortlist 3 high-value contacts.",
@@ -2538,17 +2140,17 @@
         "channels": [
           {
             "label": "Speakers on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Stripe%20Sessions%20speaker",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Embedded%20Vision%20Summit%20speaker",
             "kind": "linkedin"
           },
           {
             "label": "Agenda & Speakers",
-            "url": "https://www.google.com/search?q=%22Stripe%20Sessions%22%20speakers%20agenda",
+            "url": "https://www.google.com/search?q=%22Embedded%20Vision%20Summit%22%20speakers%20agenda",
             "kind": "search"
           },
           {
             "label": "Official Event Page",
-            "url": "https://stripesessions.com/",
+            "url": "https://embeddedvisionsummit.com/",
             "kind": "official"
           }
         ]
@@ -2558,14 +2160,15 @@
         "rankKey": "vip-leaders",
         "rankLabel": "Rank 3",
         "rankName": "MNC VIPs & Heads of State",
-        "score": 76,
+        "score": 82,
         "reasons": [
-          "Top tech leaders (patrick collison)",
+          "MNC executive room (chief scientist, google)",
           "AI positioning for HandiAds",
+          "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Curated Calendar",
-          "Happening in ~5 months"
+          "Happening in 46 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2577,21 +2180,19 @@
             "label": "Global · Long-haul flight"
           },
           "vip": {
-            "level": "named",
-            "names": [
-              "patrick collison"
-            ],
+            "level": "executive-role",
+            "names": [],
             "roles": [
-              "ceo",
-              "business leaders"
+              "chief scientist"
             ],
             "brands": [
-              "linkedin",
-              "stripe"
+              "google",
+              "amazon"
             ],
             "evidence": [
-              "patrick collison",
-              "ceo"
+              "chief scientist",
+              "google",
+              "amazon"
             ]
           },
           "funding": {
@@ -2685,13 +2286,13 @@
         "rankKey": "funding-outreach",
         "rankLabel": "Rank 4",
         "rankName": "Funded Startups (Pitch Leads)",
-        "score": 93,
+        "score": 97,
         "reasons": [
           "Raised ~$38M — strong paid-growth budget",
           "India-based — same timezone & easy pitch",
           "Paid-acquisition category fit",
           "Target company: Prozo",
-          "Performance marketing / ad-tech relevance",
+          "Core HandiAds performance marketing & ad-tech fit",
           "Major MNC / flagship ecosystem",
           "Trusted publication"
         ],
@@ -2746,6 +2347,159 @@
         ],
         "corroboration": 8,
         "conversationOpener": "Hi Prozo — congrats on the $37.9M round (Gurugram). Saw how you position it: \"Store, pack and ship with one partner. Pan-India warehousing plus 30+ courier partners for D2C brands. Trusted by 150+…\". I ran a quick check on Prozo paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+      "summary": "Sugar.fit combines doctor-led programmes, continuous glucose monitoring, personalised nutrition, fitness interventions, and health coaching",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
+      "date": "Fri, 18 Dec 2026 04:59:43 +0000",
+      "location": "Bengaluru, India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care-inc42-in",
+      "tags": [
+        "ads",
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed $17 Mn — Sugar.fit.",
+          "It closes with an in-person convocation and investor pitching."
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open Sugar.fit's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "Sugar.fit",
+        "people": [],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://sugarfit.com",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=IN&domain=sugarfit.com",
+            "kind": "audit"
+          },
+          {
+            "label": "Company LinkedIn",
+            "url": "https://www.linkedin.com/company/sugarfit",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Sugar.fit%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Sugar.fit%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Sugar.fit",
+            "kind": "audit"
+          }
+        ],
+        "pitchAngle": "Sugar.fit just closed a $17M round (Bengaluru, India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 89,
+        "reasons": [
+          "Raised ~$17M — strong paid-growth budget",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: Sugar.fit",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "Sugar.fit",
+            "amountUsd": 17000000,
+            "amountDisplay": "$17 Mn",
+            "series": "",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "Sugar.fit",
+        "website": "https://sugarfit.com",
+        "websiteConfidence": 75,
+        "description": "Doctor-led, clinically designed program that helps you lower blood sugar and manage obesity with CGM, expert doctors, prescription medication and personalised nutrition.",
+        "city": "Bengaluru",
+        "people": [],
+        "emails": [
+          "hello@sugarfit.com"
+        ],
+        "linkedInCompanyUrl": "https://www.linkedin.com/company/sugarfit",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Sugar.fit",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=sugarfit.com",
+        "sources": [
+          "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
+          "https://sugarfit.com",
+          "https://sugarfit.com/about",
+          "https://sugarfit.com/about-us",
+          "https://sugarfit.com/team",
+          "https://sugarfit.com/our-team",
+          "https://sugarfit.com/leadership",
+          "https://sugarfit.com/contact",
+          "https://sugarfit.com/contact-us",
+          "https://sugarfit.com/company"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links."
+        ],
+        "corroboration": 12,
+        "conversationOpener": "Hi Sugar.fit — congrats on the $17M round (Bengaluru). Saw how you position it: \"Doctor-led, clinically designed program that helps you lower blood sugar and manage obesity with CGM, expert doctors…\". I ran a quick check on Sugar.fit paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -2906,159 +2660,6 @@
       }
     },
     {
-      "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
-      "summary": "Sugar.fit combines doctor-led programmes, continuous glucose monitoring, personalised nutrition, fitness interventions, and health coaching",
-      "source": "Inc42 India",
-      "sourceUrl": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
-      "date": "Fri, 18 Dec 2026 04:59:43 +0000",
-      "location": "Bengaluru, India",
-      "defaultLocation": "India",
-      "sourceType": "Trusted India",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care-inc42-in",
-      "tags": [
-        "ads",
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · India timezone",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed $17 Mn — Sugar.fit.",
-          "It closes with an in-person convocation and investor pitching."
-        ],
-        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · India timezone",
-      "nextMoves": [
-        "Open Sugar.fit's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "Sugar.fit",
-        "people": [],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://sugarfit.com",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=sugarfit.com",
-            "kind": "audit"
-          },
-          {
-            "label": "Company LinkedIn",
-            "url": "https://www.linkedin.com/company/sugarfit",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Sugar.fit%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Sugar.fit%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Sugar.fit",
-            "kind": "audit"
-          }
-        ],
-        "pitchAngle": "Sugar.fit just closed a $17M round (Bengaluru, India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": true
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 85,
-        "reasons": [
-          "Raised ~$17M — strong paid-growth budget",
-          "India-based — same timezone & easy pitch",
-          "Paid-acquisition category fit",
-          "Target company: Sugar.fit",
-          "Performance marketing / ad-tech relevance",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "Sugar.fit",
-            "amountUsd": 17000000,
-            "amountDisplay": "$17 Mn",
-            "series": "",
-            "investors": [],
-            "indiaBased": true
-          },
-          "isEvent": true
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "Sugar.fit",
-        "website": "https://sugarfit.com",
-        "websiteConfidence": 75,
-        "description": "Doctor-led, clinically designed program that helps you lower blood sugar and manage obesity with CGM, expert doctors, prescription medication and personalised nutrition.",
-        "city": "Bengaluru",
-        "people": [],
-        "emails": [
-          "hello@sugarfit.com"
-        ],
-        "linkedInCompanyUrl": "https://www.linkedin.com/company/sugarfit",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Sugar.fit",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=sugarfit.com",
-        "sources": [
-          "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
-          "https://sugarfit.com",
-          "https://sugarfit.com/about",
-          "https://sugarfit.com/about-us",
-          "https://sugarfit.com/team",
-          "https://sugarfit.com/our-team",
-          "https://sugarfit.com/leadership",
-          "https://sugarfit.com/contact",
-          "https://sugarfit.com/contact-us",
-          "https://sugarfit.com/company"
-        ],
-        "notes": [
-          "No team names on site — use LinkedIn links."
-        ],
-        "corroboration": 12,
-        "conversationOpener": "Hi Sugar.fit — congrats on the $17M round (Bengaluru). Saw how you position it: \"Doctor-led, clinically designed program that helps you lower blood sugar and manage obesity with CGM, expert doctors…\". I ran a quick check on Sugar.fit paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
       "title": "GenWorks Health raises Rs 65 Cr from existing investors and Wipro GE Healthcare",
       "summary": "Bengaluru-based healthcare technology platform GenWorks Health has raised Rs 65 crore in a fresh equity funding round led by existing investors Somerset Indus Capital. Snippets",
       "source": "Entrackr India",
@@ -3141,12 +2742,12 @@
         "rankKey": "funding-outreach",
         "rankLabel": "Rank 4",
         "rankName": "Funded Startups (Pitch Leads)",
-        "score": 75,
+        "score": 79,
         "reasons": [
           "Raised ~$7.5M — ready to scale acquisition",
           "India-based — same timezone & easy pitch",
           "Target company: GenWorks Health",
-          "Performance marketing / ad-tech relevance",
+          "Core HandiAds performance marketing & ad-tech fit",
           "Major MNC / flagship ecosystem",
           "Trusted publication"
         ],
@@ -3552,6 +3153,162 @@
         ],
         "corroboration": null,
         "conversationOpener": "Hi Freebuff — congrats on the $15M round. Saw how you position it: \"One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on…\". I ran a quick check on Freebuff paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Affiliate World Asia",
+      "summary": "Join the world's top affiliate marketers and ecommerce entrepreneurs at Affiliate World Asia: Bangkok for a two-day conference on 8-9 December 2027.",
+      "source": "Affiliate World Asia",
+      "sourceUrl": "https://affiliateworldconferences.com/asia",
+      "date": "2027-12-08T03:30:00.000Z",
+      "eventStart": "2027-12-08T03:30:00.000Z",
+      "eventEnd": "2027-12-09T18:29:59.000Z",
+      "location": "Bangkok, Thailand",
+      "sourceType": "Official",
+      "discovery": "flagship-event",
+      "extractionMethod": "Official Page Schema",
+      "id": "affiliate-world-asia-affiliate-world-asia",
+      "tags": [
+        "ads",
+        "founder"
+      ],
+      "sponsorship": "Self-funded ticket & travel",
+      "distanceFromIndia": "medium",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Asia-Pacific medium-haul (~6–8h flight)",
+        "leaders": [
+          "Global Media Buyers",
+          "D2C & Performance Marketing Leaders"
+        ],
+        "scale": "",
+        "bullets": [
+          "8 Dec – 9 Dec, 2027 · Bangkok, Thailand",
+          "In the room: Global Media Buyers, D2C & Performance Marketing Leaders.",
+          "Experts will take the stage and present new insights, data-driven strategies, and innovative ideas on affiliate and ecommerce marketing."
+        ],
+        "whyHandiAds": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown."
+      },
+      "why": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown.",
+      "cost": "Asia-Pacific medium-haul (~6–8h flight)",
+      "nextMoves": [
+        "Verify official link and check if it warrants a client alert or Reel breakdown.",
+        "Save lead only if it unlocks direct meetings, travel, or client revenue."
+      ],
+      "outreach": null,
+      "priority": {
+        "rank": 5,
+        "rankKey": "watchlist",
+        "rankLabel": "Watchlist",
+        "rankName": "Ad Tech & Global Watchlist",
+        "score": 50,
+        "reasons": [
+          "Asia-Pacific · Medium-haul",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Major MNC / flagship ecosystem",
+          "Registration or applications open",
+          "Verified flagship summit"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "medium",
+            "label": "Asia-Pacific · Medium-haul"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Watchlist"
+      }
+    },
+    {
+      "title": "#TECHSUPERSHOW Fort",
+      "summary": "#TECHSUPERSHOW will offer everyone from the enterprise mid - market, resellers, service providers and beyond an in-depth look at the communications and technology solutions and trends that are shaping the future. This is your one-stop event for upgrading your skill set, meeting your colleagues and getting the first look at the industry",
+      "source": "Techmeme Events",
+      "sourceUrl": "https://www.itexpo.com/techsupershow/",
+      "fallbackUrl": "https://www.techmeme.com/r2/www.itexpo.com_techsupershow_-yvVieHjA.htm",
+      "date": "2027-02-09T18:29:59.999Z",
+      "eventStart": "2027-02-09T18:29:59.999Z",
+      "eventEnd": "2027-02-11T18:29:59.999Z",
+      "location": "Lauderdale, FL",
+      "sourceType": "Curated Events",
+      "discovery": "curated-event",
+      "extractionMethod": "Curated Calendar",
+      "flags": [],
+      "linkIsWrapper": false,
+      "id": "techsupershow-fort-techmeme-events",
+      "tags": [
+        "ai",
+        "ads",
+        "founder"
+      ],
+      "sponsorship": "Self-funded ticket & travel",
+      "distanceFromIndia": "far",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Long-haul international · VIP networking room",
+        "leaders": [],
+        "scale": "7,000 attendees",
+        "bullets": [
+          "9 Feb – 11 Feb, 2027 · Lauderdale, FL · 7,000 attendees",
+          "This is your one-stop event for upgrading your skill set, meeting your colleagues and getting the first look at the industry"
+        ],
+        "whyHandiAds": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown."
+      },
+      "why": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown.",
+      "cost": "Long-haul international · VIP networking room",
+      "nextMoves": [
+        "Verify official link and check if it warrants a client alert or Reel breakdown.",
+        "Save lead only if it unlocks direct meetings, travel, or client revenue."
+      ],
+      "outreach": null,
+      "priority": {
+        "rank": 5,
+        "rankKey": "watchlist",
+        "rankLabel": "Watchlist",
+        "rankName": "Ad Tech & Global Watchlist",
+        "score": 50,
+        "reasons": [
+          "Core HandiAds performance marketing & ad-tech fit",
+          "AI positioning for HandiAds",
+          "Registration or applications open",
+          "Curated Calendar",
+          "Happening in 53 days — actionable window"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "far",
+            "label": "Global · Long-haul flight"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Watchlist"
       }
     }
   ]

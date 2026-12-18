@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HandiAds Founder Radar — Executive Opportunity Intelligence</title>
+    <title>HandiAds Founder Radar — B2B Event &amp; Growth Intelligence</title>
     <meta
       name="description"
-      content="Daily founder intelligence for HandiAds: sponsored trips, near-India summits, MNC executive rooms, and newly funded startup outreach."
+      content="Daily B2B intelligence for HandiAds: sponsored business travel, near-India marketing & tech summits, executive rooms, and newly funded client leads."
     />
     <link rel="icon" type="image/png" href="assets/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -15,18 +15,18 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261218-v2" />
+    <link rel="stylesheet" href="styles.css?v=20261218-v3" />
   </head>
   <body>
     <a class="skip-link" href="#mainContent">Skip to content</a>
     <div class="grain-overlay" aria-hidden="true"></div>
 
-    <!-- Floating Glass Top Navigation -->
+    <!-- Compact Floating Glass Top Navigation -->
     <header class="top-nav-wrap">
       <nav class="top-nav" aria-label="Primary navigation">
         <a class="brand-lockup" href="#radar" data-nav-brand>
           <span class="brand-badge">
-            <img src="assets/favicon.png" alt="HandiAds mark" width="28" height="28" />
+            <img src="assets/favicon.png" alt="HandiAds mark" width="24" height="24" />
           </span>
           <span class="brand-copy">
             <strong>HandiAds</strong>
@@ -45,7 +45,7 @@
           </button>
           <button class="nav-pill" type="button" role="tab" aria-selected="false" data-section="content">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9l5 3-5 3V9z"/></svg>
-            <span>Content Studio</span>
+            <span>Content</span>
           </button>
           <button class="nav-pill" type="button" role="tab" aria-selected="false" data-section="saved">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4V4z"/></svg>
@@ -55,13 +55,13 @@
         </div>
 
         <div class="nav-actions">
-          <button class="ghost-icon-btn" type="button" id="themeToggleBtn" title="Switch light or dark theme" aria-label="Switch theme">
+          <button class="ghost-icon-btn" type="button" id="themeToggleBtn" title="Switch theme" aria-label="Switch light or dark theme">
             <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
             <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
           </button>
 
           <button class="island-cta" type="button" id="refreshBtn" title="Trigger live GitHub scan">
-            <span>Run Scan</span>
+            <span>Scan</span>
             <span class="cta-orb" aria-hidden="true">
               <svg class="icon" viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg>
             </span>
@@ -71,56 +71,61 @@
     </header>
 
     <main class="page-container" id="mainContent">
-      <!-- Compact Executive Header -->
+      <!-- Compact Single-Row Workspace Header -->
       <section class="command-header">
         <div class="command-title-block">
           <h1 id="sectionTitle">Opportunity Radar</h1>
           <p class="command-sub" id="sectionSubtitle">
-            Ranked strictly by founder leverage: sponsored travel first, then near-India reach, executive rooms, and newly funded pitch targets.
+            Pure B2B networking, marketing expos, executive rooms &amp; funded pitch targets — zero fellowships, internships, or courses.
           </p>
         </div>
 
-        <div class="status-pill-wrap">
-          <div class="status-pill" id="feedStatus">
-            <span class="pulse-dot"></span>
-            <span>Connecting to daily multi-protocol feed…</span>
-          </div>
+        <div class="status-pill" id="feedStatus">
+          <span class="pulse-dot"></span>
+          <span>Connecting to live feed…</span>
         </div>
       </section>
 
-      <!-- Live Telemetry Metric Strip -->
-      <section class="kpi-strip" aria-label="Daily intelligence summary">
-        <button type="button" class="kpi-tile active" data-quick-view="all">
-          <span class="kpi-label">Active priority leads</span>
-          <strong class="kpi-value" id="metricSignals">0</strong>
-          <span class="kpi-meta" id="metricSignalsMeta">Across 4 priority lanes</span>
-        </button>
-
-        <button type="button" class="kpi-tile" data-quick-view="top10">
-          <span class="kpi-label">Top 10 focus mode</span>
-          <strong class="kpi-value" id="metricTop10">0</strong>
-          <span class="kpi-meta">Highest-leverage daily cut</span>
-        </button>
-
-        <button type="button" class="kpi-tile" data-quick-view="travel">
-          <span class="kpi-label">Sponsored &amp; near India</span>
-          <strong class="kpi-value" id="metricTravel">0</strong>
-          <span class="kpi-meta">Rank 1 + Rank 2 travel pool</span>
-        </button>
-
-        <button type="button" class="kpi-tile" data-quick-view="outreach">
-          <span class="kpi-label">Ready-to-pitch companies</span>
-          <strong class="kpi-value" id="metricOutreach">0</strong>
-          <span class="kpi-meta">Funded leads + ad-audit links</span>
-        </button>
-      </section>
-
-      <!-- TAB 1: RADAR -->
+      <!-- TAB 1: RADAR (KPI Strip lives ONLY here so other tabs open right at top!) -->
       <section class="section-view active" id="radarSection">
+        <section class="kpi-strip" aria-label="Daily intelligence summary">
+          <button type="button" class="kpi-tile active" data-quick-view="all">
+            <span class="kpi-row">
+              <span class="kpi-label">Active leads</span>
+              <strong class="kpi-value" id="metricSignals">0</strong>
+            </span>
+            <span class="kpi-meta">4 priority lanes</span>
+          </button>
+
+          <button type="button" class="kpi-tile" data-quick-view="top10">
+            <span class="kpi-row">
+              <span class="kpi-label">Top 10 focus</span>
+              <strong class="kpi-value" id="metricTop10">0</strong>
+            </span>
+            <span class="kpi-meta">Daily executive cut</span>
+          </button>
+
+          <button type="button" class="kpi-tile" data-quick-view="travel">
+            <span class="kpi-row">
+              <span class="kpi-label">Sponsored &amp; near India</span>
+              <strong class="kpi-value" id="metricTravel">0</strong>
+            </span>
+            <span class="kpi-meta">Rank 1 + Rank 2 trips</span>
+          </button>
+
+          <button type="button" class="kpi-tile" data-quick-view="outreach">
+            <span class="kpi-row">
+              <span class="kpi-label">Funded pitch targets</span>
+              <strong class="kpi-value" id="metricOutreach">0</strong>
+            </span>
+            <span class="kpi-meta">Dossiers + ad audits</span>
+          </button>
+        </section>
+
         <div class="filter-bar">
           <div class="lane-tabs" role="group" aria-label="Filter by priority lane">
             <button type="button" class="lane-chip active" data-lane="all">
-              All Lanes <span class="chip-count" id="countAll">0</span>
+              All <span class="chip-count" id="countAll">0</span>
             </button>
             <button type="button" class="lane-chip rank-1" data-lane="1">
               <span class="lane-dot"></span>1 · Sponsored <span class="chip-count" id="countR1">0</span>
@@ -144,7 +149,7 @@
             <input
               id="radarSearch"
               type="search"
-              placeholder="Search NVIDIA, Dubai, hotel, funded…"
+              placeholder="Filter Dubai, NVIDIA, funded…"
               autocomplete="off"
               aria-label="Filter opportunities"
             />
@@ -152,7 +157,6 @@
         </div>
 
         <div class="radar-board" id="newsStack" aria-live="polite">
-          <!-- Skeleton loaders while live feed loads -->
           <div class="skeleton-grid">
             <div class="skeleton-card"></div>
             <div class="skeleton-card"></div>
@@ -162,19 +166,19 @@
         </div>
       </section>
 
-      <!-- TAB 2: GROWTH OPS (100% Live Data-Driven) -->
+      <!-- TAB 2: GROWTH OPS (100% Live Data — Immediately Above The Fold) -->
       <section class="section-view" id="growthSection">
         <div class="growth-workspace" id="growthGrid"></div>
       </section>
 
-      <!-- TAB 3: CONTENT STUDIO -->
+      <!-- TAB 3: CONTENT STUDIO (Compact Side-by-Side Workspace — Immediately Above The Fold) -->
       <section class="section-view" id="contentSection">
         <div class="studio-layout">
           <div class="bezel-shell studio-controls-shell">
             <div class="bezel-core studio-controls">
               <div class="panel-heading">
                 <h2>Brief builder</h2>
-                <p>Select any live opportunity from today's scan to generate platform-native scripts using real dates, funding numbers, and highlights.</p>
+                <p>Pick any live event or funded lead to generate ready-to-shoot copy grounded in real facts.</p>
               </div>
 
               <div class="field-group">
@@ -183,18 +187,18 @@
               </div>
 
               <div class="field-group">
-                <label for="contentFormat">Format</label>
+                <label>Format</label>
                 <div class="segmented-control" id="formatSelector" role="group" aria-label="Content format">
-                  <button type="button" class="seg-btn active" data-format="reel">IG Reel (35s)</button>
-                  <button type="button" class="seg-btn" data-format="linkedin">LinkedIn Post</button>
-                  <button type="button" class="seg-btn" data-format="carousel">5-Slide Carousel</button>
+                  <button type="button" class="seg-btn active" data-format="reel">IG Reel</button>
+                  <button type="button" class="seg-btn" data-format="linkedin">LinkedIn</button>
+                  <button type="button" class="seg-btn" data-format="carousel">Carousel</button>
                 </div>
               </div>
 
               <div class="field-group">
-                <label for="contentTone">Editorial angle</label>
+                <label for="contentTone">Angle</label>
                 <select id="contentTone">
-                  <option value="founder">Founder POV &amp; Strategy</option>
+                  <option value="founder">Founder POV &amp; Market Presence</option>
                   <option value="teardown">Performance Marketing Teardown</option>
                   <option value="travel">Event Prep &amp; Networking Vlog</option>
                   <option value="advisory">Client Growth Advisory</option>
@@ -202,7 +206,7 @@
               </div>
 
               <button class="island-cta full-width" type="button" id="generatePostBtn">
-                <span>Regenerate Angles</span>
+                <span>New Hook Angle</span>
                 <span class="cta-orb" aria-hidden="true">
                   <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
                 </span>
@@ -222,7 +226,7 @@
             <input
               id="savedSearch"
               type="search"
-              placeholder="Search saved opportunities by title, city, or source…"
+              placeholder="Search saved leads…"
               autocomplete="off"
               aria-label="Search saved leads"
             />
@@ -235,6 +239,6 @@
 
     <div class="toast-region" id="toastRegion" aria-live="polite"></div>
 
-    <script src="app.js?v=20261218-v2"></script>
+    <script src="app.js?v=20261218-v3"></script>
   </body>
 </html>
