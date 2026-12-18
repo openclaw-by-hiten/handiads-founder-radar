@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:06:22.122Z",
+  "generatedAt": "2026-12-18T01:16:37.696Z",
   "timezone": "Asia/Kolkata",
   "status": "multi-source-fetched-needs-human-verification",
   "searchedFeeds": 72,
@@ -8,11 +8,11 @@
     "trustedRssFeeds": 8,
     "gdeltQueries": 6,
     "googleBackupFeeds": 11,
-    "fetchedSignals": 863,
-    "uniqueSignals": 755,
-    "recentSignals": 555,
-    "candidatePagesQueued": 357,
-    "candidatePagesVerified": 26,
+    "fetchedSignals": 883,
+    "uniqueSignals": 775,
+    "recentSignals": 556,
+    "candidatePagesQueued": 362,
+    "candidatePagesVerified": 28,
     "finalItems": 0,
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
@@ -112,7 +112,7 @@
       "name": "AWS Startups",
       "type": "html",
       "fetched": 20,
-      "candidates": 17,
+      "candidates": 18,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -247,8 +247,8 @@
       "name": "NVIDIA GTC Hub",
       "type": "html",
       "fetched": 7,
-      "candidates": 4,
-      "verified": 0,
+      "candidates": 5,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -327,11 +327,11 @@
     {
       "name": "Microsoft Build",
       "type": "html",
-      "fetched": 1,
+      "fetched": 0,
       "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": ""
+      "error": "terminated"
     },
     {
       "name": "Microsoft Investor Events",
@@ -561,16 +561,16 @@
     {
       "name": "Google Backup - Gujarat founder opportunities",
       "type": "rss",
-      "fetched": 0,
-      "candidates": 0,
-      "verified": 0,
+      "fetched": 20,
+      "candidates": 4,
+      "verified": 1,
       "final": 0,
-      "error": "fetch failed"
+      "error": ""
     },
     {
       "name": "Google Backup - Gujarat events and investor networking",
       "type": "rss",
-      "fetched": 15,
+      "fetched": 16,
       "candidates": 0,
       "verified": 0,
       "final": 0,
@@ -580,8 +580,8 @@
       "name": "Google Backup - India founder programs with applications",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
-      "verified": 3,
+      "candidates": 5,
+      "verified": 4,
       "final": 0,
       "error": ""
     },
@@ -607,8 +607,8 @@
       "name": "Google Backup - Startup grants and accelerators near India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 5,
-      "verified": 1,
+      "candidates": 3,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -634,7 +634,7 @@
       "name": "Google Backup - Ad tech and performance marketing intelligence",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
+      "candidates": 5,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -652,7 +652,7 @@
       "name": "Google Backup - Top MNC Startup Events",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -705,6 +705,10 @@
       "error": "NVIDIA Investor Events failed with 403"
     },
     {
+      "name": "Microsoft Build",
+      "error": "terminated"
+    },
+    {
       "name": "Meta for Developers Events",
       "error": "Meta for Developers Events failed with 400"
     },
@@ -719,10 +723,6 @@
     {
       "name": "India AI Events",
       "error": "India AI Events failed with 403"
-    },
-    {
-      "name": "Google Backup - Gujarat founder opportunities",
-      "error": "fetch failed"
     }
   ],
   "items": []
