@@ -10,7 +10,7 @@
 const STORAGE_KEYS = {
   saved: "handiads-saved-leads-v2",
   legacySaved: "handiads-saved-leads",
-  theme: "handiads-radar-theme"
+  theme: "handiads-radar-theme-light-v1"
 };
 
 const REFRESH_WORKFLOW_URL =
@@ -173,13 +173,13 @@ function getScore(signal) {
 
 function initTheme() {
   const saved = window.localStorage.getItem(STORAGE_KEYS.theme);
-  const theme = saved === "light" ? "light" : "dark";
+  const theme = saved === "dark" ? "dark" : "light";
   document.documentElement.setAttribute("data-theme", theme);
 }
 
 function toggleTheme() {
-  const current = document.documentElement.getAttribute("data-theme") || "dark";
-  const next = current === "dark" ? "light" : "dark";
+  const current = document.documentElement.getAttribute("data-theme") || "light";
+  const next = current === "light" ? "dark" : "light";
   document.documentElement.setAttribute("data-theme", next);
   window.localStorage.setItem(STORAGE_KEYS.theme, next);
 }
