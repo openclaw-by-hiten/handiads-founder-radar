@@ -154,17 +154,35 @@ function clamp(score) {
   return Math.max(0, Math.min(100, Math.round(score)));
 }
 
-export function detectSponsorship(headline, pageText = "") {
-  const full = matchedTerms(headline, fullSponsorshipTerms);
+const SPONSORSHIP_FALSE_TRAPS = [
+  /fully[\s-]?funded\s+(?:ex-?)?(?:scaleups?|startups?|companies|firms|ventures)/gi,
+  /become\s+a\s+sponsor|sponsor\s*\/\s*exhibit|sponsorship\s+(?:inquiries|packages|opportunities)/gi,
+  /(?:book|reserve)\s+your\s+hotel|discounted\s+hotel|official\s+hotel\s+(?:partner|block|rates?)/gi
+];
+
+function stripFalseFundingTraps(text = "") {
+  let clean = String(text || "");
+  for (const rx of SPONSORSHIP_FALSE_TRAPS) clean = clean.replace(rx, " ");
+  return clean;
+}
+
+export function detectSponsorship(headline, pageText = "", item = {}) {
+  if (item.hostedBuyerVerified) {
+    return { level: "full", evidence: ["hosted buyer programme", "flights & hotel"] };
+  }
+  const cleanHeadline = stripFalseFundingTraps(headline);
+  const cleanPage = stripFalseFundingTraps(pageText);
+
+  const full = matchedTerms(cleanHeadline, fullSponsorshipTerms);
   if (full.length > 0) return { level: "full", evidence: full.slice(0, 3) };
 
-  const fullOnPage = matchedTerms(pageText, unambiguousSponsorshipTerms);
+  const fullOnPage = matchedTerms(cleanPage, unambiguousSponsorshipTerms);
   if (fullOnPage.length > 0) return { level: "full", evidence: fullOnPage.slice(0, 3) };
 
-  const partial = matchedTerms(headline, partialSponsorshipTerms);
+  const partial = matchedTerms(cleanHeadline, partialSponsorshipTerms);
   if (partial.length > 0) return { level: "partial", evidence: partial.slice(0, 3) };
 
-  const partialOnPage = matchedTerms(pageText, ["travel grant", "accommodation support", "equity-free grant", "partially funded"]);
+  const partialOnPage = matchedTerms(cleanPage, ["travel grant", "accommodation support", "equity-free grant", "partially funded"]);
   if (partialOnPage.length > 0) return { level: "partial", evidence: partialOnPage.slice(0, 3) };
 
   return { level: "none", evidence: [] };
@@ -235,9 +253,8 @@ export function detectFundingLead(item) {
   const text = `${item.title || ""} ${item.summary || ""}`.toLowerCase();
   if (!includesAny(text, fundingVerbTerms)) return { isLead: false };
 
-  // Avoid confusing VC fund-closes ("Blume Ventures closes fifth fund at $260 Mn") or IPO listings
-  // with startups raising marketing budgets — skip pure VC fund closes and IPO share listings.
-  if (/\b(?:closes?\s+(?:\w+\s+)?fund|new fund|ipo|shares list|lists? at|deliver(?:s|ed)?\s+[\d.]+x\s+return|exit)\b/i.test(item.title || "")) {
+  // Avoid confusing VC fund-closes, IPO listings, or weekly funding roundups with single startup pitch targets.
+  if (/\b(?:closes?\s+(?:\w+\s+)?fund|new fund|ipo|shares list|lists? at|deliver(?:s|ed)?\s+[\d.]+x\s+return|exit|this week|weekly funding|startups raised over|funding roundup)\b/i.test(item.title || "")) {
     return { isLead: false };
   }
 
@@ -278,7 +295,11 @@ export function detectFundingLead(item) {
   if (firstVerb) {
     const before = titleStr.slice(0, firstVerb.index).trim();
     if (!/\b(?:sold|acquired|exited)\b.*\bto\s+[A-Z]/i.test(before)) {
-      const nameMatch = before.match(/([A-Z][\w.&'-]*(?:\s+[A-Z][\w.&'-]*){0,3})$/);
+      const strippedDescriptor = before
+        .replace(/^(?:Exclusive:\s*)?(?:[\w&/.-]+\s+){0,4}?\b(?:startup|company|firm|maker|brand|venture|marketplace|platform)\s+/i, "")
+        .trim();
+      const targetBefore = /^[A-Z]/.test(strippedDescriptor) ? strippedDescriptor : before;
+      const nameMatch = targetBefore.match(/([A-Z][\w.&'-]*(?:\s+[A-Z][\w.&'-]*){0,3})$/);
       if (nameMatch) {
         const candidate = nameMatch[1].replace(/\s+(?:startup|inc|ltd|pvt)$/i, "").trim();
         if (!bigTechTerms.includes(candidate.toLowerCase()) && !genericCompanyWords.has(candidate.toLowerCase())) {
@@ -342,7 +363,7 @@ export function assignRank(item) {
   const routing = routingText(item);
   const headline = `${item.title || ""} ${item.summary || ""}`.toLowerCase();
 
-  const sponsorship = detectSponsorship(headline, item.searchText || "");
+  const sponsorship = detectSponsorship(headline, item.searchText || "", item);
   const reach = detectReach(item);
   const vip = detectVipAttendance(text, routing, item.hintSpeakers);
   const funding = detectFundingLead(item);
@@ -357,7 +378,13 @@ export function assignRank(item) {
   // 2. Near India (Gujarat / India / Dubai / UAE / Qatar / Singapore)
   // 3. MNC VIPs, Executive Leaders & Country Presidents / Heads of State
   // 4. Newly Funded Startups (Agency Performance Marketing Outreach)
-  if (!funding.isLead && isEvent && sponsorship.level === "full") {
+  // News articles about someone else joining a delegation ("Company joins business delegation")
+  // are NOT open applications for HandiAds — only allow genuine hosted/open-call trips into Rank 1.
+  const isPassiveDelegationNews =
+    item.sourceType === "Aggregator Backup" &&
+    /\b(?:joins|joined|represented|signed|participated|attended|concludes)\b/i.test(item.title || "");
+
+  if (!funding.isLead && !isPassiveDelegationNews && isEvent && sponsorship.level === "full") {
     rank = 1;
     score += 46;
     reasons.push(`Fully covered trip/program (${sponsorship.evidence.slice(0, 2).join(", ")})`);

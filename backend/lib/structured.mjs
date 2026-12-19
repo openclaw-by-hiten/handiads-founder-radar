@@ -14,15 +14,20 @@ const MONTHS = [
 ];
 
 function decodeEntities(value = "") {
-  return String(value)
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&amp;/g, "&")
-    .replace(/&quot;/g, "\"")
-    .replace(/&#39;|&#x27;/gi, "'")
-    .replace(/&nbsp;/g, " ")
-    .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)))
-    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCharCode(parseInt(hex, 16)));
+  let out = String(value);
+  // Decode twice to handle double-encoded HTML entities like "&amp;amp;" -> "&"
+  for (let i = 0; i < 2; i++) {
+    out = out
+      .replace(/&lt;/g, "<")
+      .replace(/&gt;/g, ">")
+      .replace(/&amp;/g, "&")
+      .replace(/&quot;/g, "\"")
+      .replace(/&#39;|&#x27;/gi, "'")
+      .replace(/&nbsp;/g, " ")
+      .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)))
+      .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCharCode(parseInt(hex, 16)));
+  }
+  return out;
 }
 
 function cleanText(value = "") {
@@ -69,7 +74,11 @@ function extractAddressString(locationNode) {
     if (parts.length === 0 && addr.name) parts.push(addr.name);
   }
   if (parts.length === 0 && locationNode.name) parts.push(locationNode.name);
-  return cleanText(parts.filter(Boolean).join(", "));
+  const deduped = [];
+  for (const token of cleanText(parts.filter(Boolean).join(", ")).split(/\s*,\s*/)) {
+    if (token && !deduped.some((t) => t.toLowerCase() === token.toLowerCase())) deduped.push(token);
+  }
+  return deduped.join(", ");
 }
 
 function extractPerformers(node) {
@@ -214,6 +223,8 @@ export function parseFlagshipEventPage(html, page, now = new Date()) {
       hintSpeakers: page.hintSpeakers || [],
       hintTags: page.hintTags || [],
       contextNote: page.contextNote || "",
+      hostedBuyerVerified: Boolean(page.hostedBuyerVerified),
+      fundingHints: page.fundingHints || "",
       searchText: `${title} ${summary} ${readableBody}`.slice(0, 5000)
     }];
   }
@@ -262,6 +273,8 @@ export function parseFlagshipEventPage(html, page, now = new Date()) {
     hintSpeakers: page.hintSpeakers || [],
     hintTags: page.hintTags || [],
     contextNote: page.contextNote || "",
+    hostedBuyerVerified: Boolean(page.hostedBuyerVerified),
+    fundingHints: page.fundingHints || "",
     searchText: `${cleanHeading} ${summary} ${readableBody}`.slice(0, 5000)
   }];
 }

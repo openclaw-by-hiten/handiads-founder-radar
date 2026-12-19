@@ -25,6 +25,8 @@ import {
   strongActionTerms
 } from "./lib/rank.mjs";
 import { buildEventHighlights } from "./lib/highlights.mjs";
+import { digEventFundingDetails } from "./lib/funding-dig.mjs";
+import { buildTravelBudget } from "./lib/travel-cost.mjs";
 import { buildOutreach, buildEventContacts, extractPeople } from "./lib/outreach.mjs";
 import {
   buildDossier,
@@ -792,6 +794,7 @@ function selectDailyItems(ranked) {
 
   const selected = [];
   const totalBySource = new Map();
+  const seenFundingCompanies = new Set();
 
   for (const rank of [1, 2, 3, 4, 5]) {
     const pool = ranked
@@ -807,10 +810,22 @@ function selectDailyItems(ranked) {
       for (const item of pool) {
         if (taken >= (quotas[rank] ?? 0)) break;
         if (selected.includes(item)) continue;
+        // Deduplicate Rank 4 funded companies (e.g. Prozo covered by both Entrackr and Inc42)
+        if (rank === 4) {
+          const companyKey = (item.priority?.signals?.funding?.company || "").toLowerCase().trim();
+          const isDupCompany = companyKey && [...seenFundingCompanies].some(
+            (seen) => seen === companyKey || (companyKey.length >= 4 && seen.endsWith(` ${companyKey}`)) || (seen.length >= 4 && companyKey.endsWith(` ${seen}`))
+          );
+          if (isDupCompany) continue;
+        }
         const inLane = laneBySource.get(item.source) || 0;
         const inFeed = totalBySource.get(item.source) || 0;
         if (inLane >= cap || inFeed >= totalCap) continue;
         selected.push(item);
+        if (rank === 4) {
+          const companyKey = (item.priority?.signals?.funding?.company || "").toLowerCase().trim();
+          if (companyKey) seenFundingCompanies.add(companyKey);
+        }
         laneBySource.set(item.source, inLane + 1);
         totalBySource.set(item.source, inFeed + 1);
         taken += 1;
@@ -864,6 +879,70 @@ async function researchSelectedLeads(items) {
     if (dossier.googleAdsUrl) extraChannels.push({ label: "Google Ads Transparency", url: dossier.googleAdsUrl, kind: "audit" });
     if (dossier.linkedInCompanyUrl) extraChannels.push({ label: "Company LinkedIn", url: dossier.linkedInCompanyUrl, kind: "linkedin" });
     item.outreach.channels = [...extraChannels, ...item.outreach.channels].slice(0, 6);
+  });
+
+  return items;
+}
+
+// Deep-digs selected event websites (Ranks 1, 2, 3, 5) to confirm exact funded parts
+// (flights vs. hotel vs. pass), locate direct Sponsored / Hosted Buyer / Free Pass URLs,
+// extract exact exhibition venues, and attach accurate AMD/BOM flight + venue hotel budgets.
+async function enrichEventsWithTravelAndFunding(items) {
+  const events = items.filter((item) => item.priority.rank !== 4);
+  if (events.length === 0) return items;
+
+  const fetchPage = async (url) => {
+    const response = await fetchWithTimeout(url, { headers: defaultFetchHeaders });
+    if (!response.ok) return "";
+    return response.text();
+  };
+
+  const details = await mapWithConcurrency(events, config.researchConcurrency || 4, async (item) => {
+    try {
+      return await digEventFundingDetails(item, fetchPage);
+    } catch {
+      return {};
+    }
+  });
+
+  events.forEach((item, index) => {
+    const fundingDetail = details[index] || {};
+    const travelPlan = buildTravelBudget(item, fundingDetail);
+    if (!travelPlan) return;
+
+    item.travelPlan = travelPlan;
+    item.sponsorship = travelPlan.fundingSummary;
+    item.cost = travelPlan.flightStatus;
+
+    // Refresh perks strictly from deep-verified coverage (never false positives!)
+    const verifiedPerks = [];
+    if (travelPlan.coverage.flight === "covered") verifiedPerks.push("Flights Covered");
+    if (travelPlan.coverage.hotel === "covered") verifiedPerks.push("Hotel Stay Covered");
+    if (travelPlan.coverage.pass === "covered") verifiedPerks.push("Free / Hosted Pass");
+    if (travelPlan.coverage.meals === "covered") verifiedPerks.push("Meals / Transfers");
+
+    if (!item.highlights) item.highlights = { perks: [], bullets: [], leaders: [] };
+    item.highlights.perks = verifiedPerks;
+    item.highlights.travelNote = travelPlan.estimatedOutOfPocketMinInr === 0 && travelPlan.estimatedOutOfPocketMaxInr === 0
+      ? "₹0 travel & stay"
+      : `Est. ${travelPlan.estimatedOutOfPocketRange} (AMD · ${travelPlan.nights}n)`;
+
+    // Make bullet 1 ultra-specific about exact venue & what part is funded
+    const venueLine = travelPlan.venue && travelPlan.venue !== "Exhibition Venue"
+      ? `Venue: ${travelPlan.venue} (${item.location}).`
+      : "";
+    const existingBullets = (item.highlights.bullets || []).filter(
+      (b) => !/^covered perks:/i.test(b)
+    );
+    item.highlights.bullets = [
+      travelPlan.fundingSummary,
+      venueLine,
+      ...existingBullets
+    ].filter(Boolean).slice(0, 3);
+
+    // Strip internal helper hints before writing JSON
+    delete item.hostedBuyerVerified;
+    delete item.fundingHints;
   });
 
   return items;
@@ -1037,7 +1116,12 @@ async function run() {
     .map(classify)
     .filter((item) => item.tags.length > 0 || item.priority.rank <= 4);
 
-  const items = await researchSelectedLeads(selectDailyItems(ranked));
+  const selected = selectDailyItems(ranked);
+  await Promise.all([
+    researchSelectedLeads(selected),
+    enrichEventsWithTravelAndFunding(selected)
+  ]);
+  const items = selected;
 
   const fetchedBySource = countBy(fetched, (i) => i.source);
   const candidatesBySource = countBy(candidates, (i) => i.source);
@@ -1248,6 +1332,39 @@ function runSelfTest() {
   assert("VIP head of state check", detectVipAttendance("Prime Minister inaugurates Global AI Summit").level === "head-of-state");
   assert("Structured date parser handles NVIDIA GTC format", extractStructuredDateRange("NVIDIA GTC AI Conference 2027 | March 15–18 | San Jose, CA") !== null);
 
+  // 8. False-funding trap & accurate AMD/BOM travel + hotel cost engine
+  const trapCheck = assignRank({
+    title: "Techarena 2027",
+    summary: "Paid tickets €229. Agencies buy a ticket. Fully funded ex-scaleups are excluded.",
+    location: "Stockholm",
+    discovery: "curated-event"
+  });
+  assert("False funding phrase 'fully funded ex-scaleups' does NOT trigger Rank 1", trapCheck.rank !== 1);
+
+  const dubaiSelf = buildTravelBudget(
+    { title: "Seamless Dubai", location: "Dubai, UAE", eventStart: "2027-05-25T00:00:00Z", eventEnd: "2027-05-26T00:00:00Z", priority: { rank: 2 } },
+    { flightCovered: false, hotelCovered: false, passCovered: true, venueName: "Dubai World Trade Centre" }
+  );
+  assert("Dubai self-funded computes AMD direct 3h 20m & DWTC hotel", dubaiSelf.amdFlight.duration.includes("3h 20m") && dubaiSelf.hotelNearVenue.minNightInr === 7500 && dubaiSelf.estimatedOutOfPocketMinInr === 18000 + 3 * 7500);
+
+  const dubaiHotelOnly = buildTravelBudget(
+    { title: "Dubai Summit", location: "Dubai, UAE", eventStart: "2027-05-25T00:00:00Z", eventEnd: "2027-05-26T00:00:00Z", priority: { rank: 1 } },
+    { flightCovered: false, hotelCovered: true, passCovered: true }
+  );
+  assert("Hotel-only sponsored zeroes hotel cost and budgets AMD flight only", dubaiHotelOnly.estimatedOutOfPocketMinInr === 18000 && /Hotel Stay Sponsored/i.test(dubaiHotelOnly.hotelStatus));
+
+  const fullyHosted = buildTravelBudget(
+    { title: "IMEX Frankfurt Hosted Buyer", location: "Frankfurt, Germany", priority: { rank: 1 } },
+    { flightCovered: true, hotelCovered: true, passCovered: true, mealsCovered: true }
+  );
+  assert("Fully hosted buyer zeroes both flights and hotel", fullyHosted.estimatedOutOfPocketMinInr === 0 && fullyHosted.estimatedOutOfPocketMaxInr === 0);
+
+  const prozoInc42 = detectFundingLead({
+    title: "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
+    summary: "Prozo raised Series C capital."
+  });
+  assert("Descriptor-prefixed funding headline extracts clean brand name", prozoInc42.isLead && prozoInc42.company === "Prozo");
+
   const failed = checks.filter((c) => !c.passed);
   if (failed.length > 0) {
     throw new Error(`Self-test failed (${failed.length}): ${failed.map((f) => f.name).join("; ")}`);
@@ -1258,8 +1375,10 @@ function runSelfTest() {
 if (process.argv.includes("--self-test")) {
   runSelfTest();
 } else {
-  run().catch((error) => {
-    console.error("News agent failed:", error);
-    process.exitCode = 1;
-  });
+  run()
+    .then(() => process.exit(0))
+    .catch((error) => {
+      console.error("News agent failed:", error);
+      process.exit(1);
+    });
 }

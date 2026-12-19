@@ -1,28 +1,27 @@
 {
-  "generatedAt": "2026-12-19T01:00:46.702Z",
+  "generatedAt": "2026-12-19T06:24:25.718Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
-  "searchedFeeds": 55,
+  "searchedFeeds": 57,
   "sourcePlan": {
     "jsonApiSources": 1,
-    "flagshipEventPages": 21,
+    "flagshipEventPages": 23,
     "curatedPages": 5,
     "officialPages": 8,
     "trustedRssFeeds": 13,
     "googleBackupFeeds": 4,
-    "fetchedSignals": 537,
-    "uniqueSignals": 524,
-    "recentSignals": 385,
-    "candidatePagesQueued": 205,
-    "candidatePagesVerified": 192,
-    "rankedSignals": 95,
-    "finalItems": 20,
+    "fetchedSignals": 542,
+    "uniqueSignals": 529,
+    "recentSignals": 393,
+    "candidatePagesQueued": 209,
+    "candidatePagesVerified": 199,
+    "rankedSignals": 104,
+    "finalItems": 22,
     "protocolsUsed": {
+      "Official Page Schema": 9,
+      "JSON-LD Event": 4,
       "Curated Calendar": 3,
-      "JSON-LD Event": 3,
-      "Official Page Schema": 7,
-      "Web Scan": 1,
       "Funding Feed": 6
     },
     "newsApiEnabled": false,
@@ -31,15 +30,16 @@
   "rankBreakdown": {
     "rank1": {
       "name": "Sponsored Trips (Hotel & Flight)",
-      "available": 1,
-      "published": 1,
+      "available": 2,
+      "published": 2,
       "topScores": [
-        64
+        94,
+        78
       ]
     },
     "rank2": {
       "name": "Near India (Low Travel Cost)",
-      "available": 26,
+      "available": 29,
       "published": 6,
       "topScores": [
         100,
@@ -75,13 +75,13 @@
     },
     "rank5": {
       "name": "Ad Tech & Global Watchlist",
-      "available": 36,
-      "published": 1,
+      "available": 41,
+      "published": 2,
       "topScores": [
+        50,
         50,
         42,
         40,
-        38,
         38
       ]
     }
@@ -94,6 +94,24 @@
       "candidates": 4,
       "verified": 4,
       "final": 0,
+      "error": ""
+    },
+    {
+      "name": "IMEX Frankfurt Hosted Buyer",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 1,
+      "error": ""
+    },
+    {
+      "name": "ITB Asia Hosted Buyer",
+      "type": "flagship-schema",
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 1,
       "error": ""
     },
     {
@@ -171,20 +189,20 @@
     {
       "name": "GITEX AI Asia",
       "type": "flagship-schema",
-      "fetched": 0,
-      "candidates": 0,
-      "verified": 0,
-      "final": 0,
-      "error": "GITEX AI Asia failed with 403"
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 1,
+      "error": ""
     },
     {
       "name": "GITEX Global",
       "type": "flagship-schema",
-      "fetched": 0,
+      "fetched": 1,
       "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": "GITEX Global failed with 403"
+      "error": ""
     },
     {
       "name": "Global Fintech Fest India",
@@ -324,9 +342,9 @@
     {
       "name": "Luma Singapore",
       "type": "luma",
-      "fetched": 5,
-      "candidates": 5,
-      "verified": 5,
+      "fetched": 6,
+      "candidates": 6,
+      "verified": 6,
       "final": 0,
       "error": ""
     },
@@ -370,8 +388,8 @@
       "name": "Salesforce Events",
       "type": "html",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
+      "candidates": 3,
+      "verified": 3,
       "final": 0,
       "error": ""
     },
@@ -399,7 +417,7 @@
       "fetched": 13,
       "candidates": 9,
       "verified": 8,
-      "final": 1,
+      "final": 0,
       "error": ""
     },
     {
@@ -480,7 +498,7 @@
       "fetched": 20,
       "candidates": 2,
       "verified": 2,
-      "final": 2,
+      "final": 1,
       "error": ""
     },
     {
@@ -496,7 +514,7 @@
       "name": "YourStory India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 3,
+      "candidates": 2,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -507,7 +525,7 @@
       "fetched": 20,
       "candidates": 5,
       "verified": 5,
-      "final": 1,
+      "final": 2,
       "error": ""
     },
     {
@@ -524,7 +542,7 @@
       "type": "google-rss",
       "fetched": 20,
       "candidates": 1,
-      "verified": 0,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -551,7 +569,7 @@
       "type": "google-rss",
       "fetched": 20,
       "candidates": 1,
-      "verified": 0,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -583,55 +601,50 @@
       "error": ""
     }
   ],
-  "failedFeeds": [
-    {
-      "name": "GITEX AI Asia",
-      "error": "GITEX AI Asia failed with 403"
-    },
-    {
-      "name": "GITEX Global",
-      "error": "GITEX Global failed with 403"
-    }
-  ],
+  "failedFeeds": [],
   "items": [
     {
-      "title": "Techarena",
-      "summary": "3-4 February 2027 , Stockholm. Join thousands of business leaders, founders, investors, and decision-makers who dare to dream big, lead boldly, and know no limit.",
-      "source": "Techmeme Events",
-      "sourceUrl": "https://techarena.se/",
-      "fallbackUrl": "https://www.techmeme.com/r2/techarena.se_-wQ58R0KA.htm",
-      "date": "2027-02-03T23:59:59.999Z",
-      "eventStart": "2027-02-03T23:59:59.999Z",
-      "eventEnd": "2027-02-04T23:59:59.999Z",
-      "location": "Stockholm",
-      "sourceType": "Curated Events",
-      "discovery": "curated-event",
-      "extractionMethod": "Curated Calendar",
-      "flags": [],
-      "linkIsWrapper": false,
-      "id": "techarena-techmeme-events",
+      "title": "Hosted Buyer Programme | ITB Asia Select Indonesia",
+      "summary": "Join the Hosted Buyer Programme at ITB Asia Select Indonesia: pre-scheduled meetings with international suppliers, conferences and networking.",
+      "source": "ITB Asia Hosted Buyer",
+      "sourceUrl": "https://www.itb-asia.com/buyers",
+      "date": "2027-06-23T03:30:00.000Z",
+      "eventStart": "2027-06-23T03:30:00.000Z",
+      "eventEnd": "2027-06-24T18:29:59.000Z",
+      "location": "Jakarta, Indonesia",
+      "sourceType": "Official",
+      "discovery": "flagship-event",
+      "extractionMethod": "Official Page Schema",
+      "id": "hosted-buyer-programme-itb-asia-select-indonesia-itb-asia-hosted-buyer",
       "tags": [
         "sponsored",
         "founder"
       ],
-      "sponsorship": "Fully covered (Fully Funded)",
-      "distanceFromIndia": "far",
+      "sponsorship": "Organiser covers flights, hotel stay, event pass, meals/transfers. Apply via the direct sponsored/hosted link below.",
+      "distanceFromIndia": "medium",
       "highlights": {
         "perks": [
-          "Fully Funded"
+          "Flights Covered",
+          "Hotel Stay Covered",
+          "Free / Hosted Pass",
+          "Meals / Transfers"
         ],
-        "travelNote": "International · Organiser-funded support",
-        "leaders": [],
+        "travelNote": "₹0 travel & stay",
+        "leaders": [
+          "APAC Brand & Travel Marketing Buyers",
+          "Agency Founders",
+          "Industry Leaders"
+        ],
         "scale": "",
         "bullets": [
-          "Covered perks: Fully Funded.",
-          "3 Feb – 4 Feb, 2027 · Stockholm",
-          "Join thousands of business leaders, founders, investors, and decision-makers who dare to dream big, lead boldly, and know no limit."
+          "Organiser covers flights, hotel stay, event pass, meals/transfers. Apply via the direct sponsored/hosted link below.",
+          "Venue: Swissôtel Jakarta PIK Avenue / JCC (Jakarta, Indonesia).",
+          "23 Jun – 24 Jun, 2027 · Jakarta, Indonesia"
         ],
         "whyHandiAds": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay."
       },
       "why": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay.",
-      "cost": "International · Organiser-funded support",
+      "cost": "Flight Sponsored by Organiser (₹0)",
       "nextMoves": [
         "Verify exact covered costs (flight, hotel stay, meals, visa letter) on the official page.",
         "Note the application deadline and prepare the HandiAds founder bio + 1-page deck.",
@@ -643,17 +656,158 @@
         "rankKey": "sponsored",
         "rankLabel": "Rank 1",
         "rankName": "Sponsored Trips (Hotel & Flight)",
-        "score": 64,
+        "score": 94,
         "reasons": [
-          "Fully covered trip/program (fully funded)",
-          "Curated Calendar",
-          "Happening in 47 days — actionable window"
+          "Fully covered trip/program (hosted buyer programme, flights & hotel)",
+          "Asia-Pacific · Medium-haul",
+          "Executive leaders (industry leaders)",
+          "Founder program / accelerator track",
+          "Major MNC / flagship ecosystem",
+          "Verified flagship summit",
+          "Happening in ~6 months"
         ],
         "signals": {
           "sponsorship": {
             "level": "full",
             "evidence": [
-              "fully funded"
+              "hosted buyer programme",
+              "flights & hotel"
+            ]
+          },
+          "reach": {
+            "tier": "medium",
+            "label": "Asia-Pacific · Medium-haul"
+          },
+          "vip": {
+            "level": "executive-role",
+            "names": [],
+            "roles": [
+              "industry leaders"
+            ],
+            "brands": [
+              "linkedin"
+            ],
+            "evidence": [
+              "industry leaders",
+              "linkedin"
+            ]
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Rank 1"
+      },
+      "travelPlan": {
+        "venue": "Swissôtel Jakarta PIK Avenue / JCC",
+        "nights": 4,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "covered",
+          "hotel": "covered",
+          "pass": "covered",
+          "meals": "covered"
+        },
+        "amdFlight": {
+          "duration": "8h 30m–10h (1-stop)",
+          "stops": "1-stop",
+          "costRange": "₹30k–₹46k",
+          "minInr": 30000,
+          "maxInr": 46000
+        },
+        "bomFlight": {
+          "duration": "7h–9h (1-stop)",
+          "stops": "1-stop",
+          "costRange": "₹27k–₹42k",
+          "minInr": 27000,
+          "maxInr": 42000
+        },
+        "hotelNearVenue": {
+          "area": "PIK / North Jakarta (3★–4★ near venue)",
+          "perNightRange": "₹5k–₹9k",
+          "nights": 4,
+          "totalRange": "₹20k–₹36k",
+          "minNightInr": 5000,
+          "maxNightInr": 9000
+        },
+        "ticketPriceNote": "",
+        "applyUrl": "https://www.itb-asia.com/itbasiaselect/buyers/",
+        "applyLabel": "Apply Hosted Buyer",
+        "flightStatus": "Flight Sponsored by Organiser (₹0)",
+        "hotelStatus": "Hotel Stay Sponsored by Organiser (₹0)",
+        "fundingSummary": "Organiser covers flights, hotel stay, event pass, meals/transfers. Apply via the direct sponsored/hosted link below.",
+        "estimatedOutOfPocketRange": "₹0",
+        "estimatedOutOfPocketMinInr": 0,
+        "estimatedOutOfPocketMaxInr": 0
+      }
+    },
+    {
+      "title": "IMEX Frankfurt 2027",
+      "summary": "Our virtual event management platform empowers B2B event organisers with tools for matchmaking, networking, & online meetings at exhibitions & conferences",
+      "source": "IMEX Frankfurt Hosted Buyer",
+      "sourceUrl": "https://imex-frankfurt.com/hosted-buyers",
+      "date": "2027-05-11T03:30:00.000Z",
+      "eventStart": "2027-05-11T03:30:00.000Z",
+      "eventEnd": "2027-05-11T18:29:59.000Z",
+      "location": "Frankfurt, Germany",
+      "sourceType": "Official",
+      "discovery": "flagship-event",
+      "extractionMethod": "Official Page Schema",
+      "id": "imex-frankfurt-2027-imex-frankfurt-hosted-buyer",
+      "tags": [
+        "sponsored"
+      ],
+      "sponsorship": "Organiser covers flights, hotel stay, event pass, meals/transfers. Apply via the direct sponsored/hosted link below.",
+      "distanceFromIndia": "far",
+      "highlights": {
+        "perks": [
+          "Flights Covered",
+          "Hotel Stay Covered",
+          "Free / Hosted Pass",
+          "Meals / Transfers"
+        ],
+        "travelNote": "₹0 travel & stay",
+        "leaders": [
+          "Global Agency & Event Buyers",
+          "Corporate Marketing Directors"
+        ],
+        "scale": "",
+        "bullets": [
+          "Organiser covers flights, hotel stay, event pass, meals/transfers. Apply via the direct sponsored/hosted link below.",
+          "Venue: Messe Frankfurt (Frankfurt, Germany).",
+          "11 May 2027 · Frankfurt, Germany"
+        ],
+        "whyHandiAds": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay."
+      },
+      "why": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay.",
+      "cost": "Flight Sponsored by Organiser (₹0)",
+      "nextMoves": [
+        "Verify exact covered costs (flight, hotel stay, meals, visa letter) on the official page.",
+        "Note the application deadline and prepare the HandiAds founder bio + 1-page deck.",
+        "Apply early — funded cohorts review rolling submissions."
+      ],
+      "outreach": null,
+      "priority": {
+        "rank": 1,
+        "rankKey": "sponsored",
+        "rankLabel": "Rank 1",
+        "rankName": "Sponsored Trips (Hotel & Flight)",
+        "score": 78,
+        "reasons": [
+          "Fully covered trip/program (hosted buyer programme, flights & hotel)",
+          "Founder program / accelerator track",
+          "Registration or applications open",
+          "Verified flagship summit",
+          "Happening in ~5 months"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "full",
+            "evidence": [
+              "hosted buyer programme",
+              "flights & hotel"
             ]
           },
           "reach": {
@@ -673,6 +827,49 @@
           "isEvent": true
         },
         "label": "Rank 1"
+      },
+      "travelPlan": {
+        "venue": "Messe Frankfurt",
+        "nights": 3,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "covered",
+          "hotel": "covered",
+          "pass": "covered",
+          "meals": "covered"
+        },
+        "amdFlight": {
+          "duration": "11h–13h (1-stop)",
+          "stops": "1-stop",
+          "costRange": "₹56k–₹84k",
+          "minInr": 56000,
+          "maxInr": 84000
+        },
+        "bomFlight": {
+          "duration": "8h 55m direct",
+          "stops": "Direct",
+          "costRange": "₹52k–₹78k",
+          "minInr": 52000,
+          "maxInr": 78000
+        },
+        "hotelNearVenue": {
+          "area": "Gallus / Messe / Hauptbahnhof (3★ near Messe)",
+          "perNightRange": "₹12k–₹20k",
+          "nights": 3,
+          "totalRange": "₹36k–₹60k",
+          "minNightInr": 12000,
+          "maxNightInr": 20000
+        },
+        "ticketPriceNote": "",
+        "applyUrl": "https://imex-frankfurt.com/hosted-buyer-program",
+        "applyLabel": "Apply Hosted Buyer",
+        "flightStatus": "Flight Sponsored by Organiser (₹0)",
+        "hotelStatus": "Hotel Stay Sponsored by Organiser (₹0)",
+        "fundingSummary": "Organiser covers flights, hotel stay, event pass, meals/transfers. Apply via the direct sponsored/hosted link below.",
+        "estimatedOutOfPocketRange": "₹0",
+        "estimatedOutOfPocketMinInr": 0,
+        "estimatedOutOfPocketMaxInr": 0
       }
     },
     {
@@ -693,11 +890,13 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Free/complimentary event pass available; flights & min hotel near Dubai World Trade Centre are self-funded.",
       "distanceFromIndia": "near",
       "highlights": {
-        "perks": [],
-        "travelNote": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
+        "perks": [
+          "Free / Hosted Pass"
+        ],
+        "travelNote": "Est. ₹40.5k–₹69k (AMD · 3n)",
         "leaders": [
           "MENA Retail & E-Commerce CMOs",
           "Digital Marketing Leaders",
@@ -706,14 +905,14 @@
         ],
         "scale": "750 exhibitors",
         "bullets": [
-          "25 May – 26 May, 2027 · Dubai · 750 exhibitors",
-          "In the room: MENA Retail & E-Commerce CMOs, Digital Marketing Leaders, Terrapinn Middle East Fz Llc.",
-          "Seamless Digital Commerce unites digital marketing, retail, e-commerce, and the payments industries."
+          "Free/complimentary event pass available; flights & min hotel near Dubai World Trade Centre are self-funded.",
+          "Venue: Dubai World Trade Centre (Dubai).",
+          "25 May – 26 May, 2027 · Dubai · 750 exhibitors"
         ],
         "whyHandiAds": "Short reach from Gujarat to Dubai — practical for booking 10+ live founder & investor meetings."
       },
       "why": "Short reach from Gujarat to Dubai — practical for booking 10+ live founder & investor meetings.",
-      "cost": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
+      "cost": "AMD: 3h 20m direct (₹18k–₹30k RT) · BOM: 3h 10m direct (₹17k–₹28k RT)",
       "nextMoves": [
         "Check direct flights from Ahmedabad/Mumbai to Dubai.",
         "Request a startup/founder delegate pass before standard pricing closes.",
@@ -776,7 +975,6 @@
           "Government leaders (president of)",
           "Core HandiAds performance marketing & ad-tech fit",
           "AI positioning for HandiAds",
-          "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
@@ -813,6 +1011,49 @@
           "isEvent": true
         },
         "label": "Rank 2"
+      },
+      "travelPlan": {
+        "venue": "Dubai World Trade Centre",
+        "nights": 3,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "covered",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "3h 20m direct",
+          "stops": "Direct",
+          "costRange": "₹18k–₹30k",
+          "minInr": 18000,
+          "maxInr": 30000
+        },
+        "bomFlight": {
+          "duration": "3h 10m direct",
+          "stops": "Direct",
+          "costRange": "₹17k–₹28k",
+          "minInr": 17000,
+          "maxInr": 28000
+        },
+        "hotelNearVenue": {
+          "area": "Trade Centre / Al Satwa / Bur Dubai (3★ near DWTC)",
+          "perNightRange": "₹7.5k–₹13k",
+          "nights": 3,
+          "totalRange": "₹22.5k–₹39k",
+          "minNightInr": 7500,
+          "maxNightInr": 13000
+        },
+        "ticketPriceNote": "~$3,300 pass",
+        "applyUrl": "https://www.terrapinn.com/exhibition/seamless-middle-east/Register.stm",
+        "applyLabel": "Get Free Pass",
+        "flightStatus": "AMD: 3h 20m direct (₹18k–₹30k RT) · BOM: 3h 10m direct (₹17k–₹28k RT)",
+        "hotelStatus": "Min 3★ near Dubai World Trade Centre: ₹7.5k–₹13k/night (~₹22.5k–₹39k for 3n)",
+        "fundingSummary": "Free/complimentary event pass available; flights & min hotel near Dubai World Trade Centre are self-funded.",
+        "estimatedOutOfPocketRange": "₹40.5k–₹69k",
+        "estimatedOutOfPocketMinInr": 40500,
+        "estimatedOutOfPocketMaxInr": 69000
       }
     },
     {
@@ -823,7 +1064,7 @@
       "date": "2027-01-31T00:00:00.000Z",
       "eventStart": "2027-01-31T00:00:00.000Z",
       "eventEnd": "2027-02-03T00:00:00.000Z",
-      "location": "West Bay, Doha, Doha, Qatar",
+      "location": "West Bay, Doha, Qatar",
       "sourceType": "Official",
       "discovery": "flagship-event",
       "extractionMethod": "JSON-LD Event",
@@ -832,11 +1073,11 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
       "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
-        "travelNote": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
+        "travelNote": "Est. ₹59k–₹1L (AMD · 5n)",
         "leaders": [
           "Global Founders & VCs",
           "Government & Tech Ministers",
@@ -845,16 +1086,16 @@
         ],
         "scale": "",
         "bullets": [
-          "31 Jan – 3 Feb, 2027 · West Bay, Doha, Doha, Qatar",
-          "In the room: Global Founders & VCs, Government & Tech Ministers, Sam Altman.",
-          "Over 30,000 international entrepreneurs and investors, and the next generation of leaders, will gather at the Doha Exhibition and Convention Center (DECC) to connect the tech world."
+          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+          "Venue: Doha Exhibition & Convention Center (West Bay, Doha, Qatar).",
+          "31 Jan – 3 Feb, 2027 · West Bay, Doha, Qatar"
         ],
-        "whyHandiAds": "Short reach from Gujarat to West Bay, Doha, Doha, Qatar — practical for booking 10+ live founder & investor meetings."
+        "whyHandiAds": "Short reach from Gujarat to West Bay, Doha, Qatar — practical for booking 10+ live founder & investor meetings."
       },
-      "why": "Short reach from Gujarat to West Bay, Doha, Doha, Qatar — practical for booking 10+ live founder & investor meetings.",
-      "cost": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
+      "why": "Short reach from Gujarat to West Bay, Doha, Qatar — practical for booking 10+ live founder & investor meetings.",
+      "cost": "AMD: 3h 40m direct (₹24k–₹38k RT) · BOM: 3h 30m direct (₹22k–₹35k RT)",
       "nextMoves": [
-        "Check direct flights from Ahmedabad/Mumbai to West Bay, Doha, Doha, Qatar.",
+        "Check direct flights from Ahmedabad/Mumbai to West Bay, Doha, Qatar.",
         "Request a startup/founder delegate pass before standard pricing closes.",
         "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
       ],
@@ -953,6 +1194,49 @@
           "isEvent": true
         },
         "label": "Rank 2"
+      },
+      "travelPlan": {
+        "venue": "Doha Exhibition & Convention Center",
+        "nights": 5,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "3h 40m direct",
+          "stops": "Direct",
+          "costRange": "₹24k–₹38k",
+          "minInr": 24000,
+          "maxInr": 38000
+        },
+        "bomFlight": {
+          "duration": "3h 30m direct",
+          "stops": "Direct",
+          "costRange": "₹22k–₹35k",
+          "minInr": 22000,
+          "maxInr": 35000
+        },
+        "hotelNearVenue": {
+          "area": "West Bay / Al Sadd (3★–4★ near DECC)",
+          "perNightRange": "₹7k–₹12.5k",
+          "nights": 5,
+          "totalRange": "₹35k–₹62.5k",
+          "minNightInr": 7000,
+          "maxNightInr": 12500
+        },
+        "ticketPriceNote": "",
+        "applyUrl": "https://qatar.websummit.com/startups/",
+        "applyLabel": "Startup Program / Apply",
+        "flightStatus": "AMD: 3h 40m direct (₹24k–₹38k RT) · BOM: 3h 30m direct (₹22k–₹35k RT)",
+        "hotelStatus": "Min 3★ near Doha Exhibition & Convention Center: ₹7k–₹12.5k/night (~₹35k–₹62.5k for 5n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹59k–₹1L",
+        "estimatedOutOfPocketMinInr": 59000,
+        "estimatedOutOfPocketMaxInr": 100500
       }
     },
     {
@@ -960,9 +1244,9 @@
       "summary": "Join the world's top affiliate marketers and ecommerce entrepreneurs at Affiliate World: Dubai for a two-day conference on February 24-25, 2027.",
       "source": "Affiliate World Dubai",
       "sourceUrl": "https://affiliateworldconferences.com/dubai",
-      "date": "2027-02-24T09:00:00.000Z",
-      "eventStart": "2027-02-24T09:00:00.000Z",
-      "eventEnd": "2027-02-25T23:59:59.000Z",
+      "date": "2027-02-24T03:30:00.000Z",
+      "eventStart": "2027-02-24T03:30:00.000Z",
+      "eventEnd": "2027-02-25T18:29:59.000Z",
       "location": "Dubai, UAE",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -972,25 +1256,25 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$944 pass) not covered by organiser).",
       "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
-        "travelNote": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
+        "travelNote": "Est. ₹48k–₹82k (AMD · 4n)",
         "leaders": [
           "Top Performance Marketers",
           "E-Commerce & AdTech Founders"
         ],
         "scale": "",
         "bullets": [
-          "24 Feb – 25 Feb, 2027 · Dubai, UAE",
-          "In the room: Top Performance Marketers, E-Commerce & AdTech Founders.",
-          "Experts will take the stage and present new insights, data-driven strategies, and innovative ideas on affiliate and ecommerce marketing."
+          "Self-funded (flights, hotel stay, ticket (~$944 pass) not covered by organiser).",
+          "Venue: Dubai World Trade Centre (DWTC) (Dubai, UAE).",
+          "24 Feb – 25 Feb, 2027 · Dubai, UAE"
         ],
         "whyHandiAds": "Short reach from Gujarat to Dubai, UAE — practical for booking 10+ live founder & investor meetings."
       },
       "why": "Short reach from Gujarat to Dubai, UAE — practical for booking 10+ live founder & investor meetings.",
-      "cost": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
+      "cost": "AMD: 3h 20m direct (₹18k–₹30k RT) · BOM: 3h 10m direct (₹17k–₹28k RT)",
       "nextMoves": [
         "Check direct flights from Ahmedabad/Mumbai to Dubai, UAE.",
         "Request a startup/founder delegate pass before standard pricing closes.",
@@ -1063,6 +1347,229 @@
           "isEvent": true
         },
         "label": "Rank 2"
+      },
+      "travelPlan": {
+        "venue": "Dubai World Trade Centre (DWTC)",
+        "nights": 4,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "3h 20m direct",
+          "stops": "Direct",
+          "costRange": "₹18k–₹30k",
+          "minInr": 18000,
+          "maxInr": 30000
+        },
+        "bomFlight": {
+          "duration": "3h 10m direct",
+          "stops": "Direct",
+          "costRange": "₹17k–₹28k",
+          "minInr": 17000,
+          "maxInr": 28000
+        },
+        "hotelNearVenue": {
+          "area": "Trade Centre / Al Satwa / Bur Dubai (3★ near DWTC)",
+          "perNightRange": "₹7.5k–₹13k",
+          "nights": 4,
+          "totalRange": "₹30k–₹52k",
+          "minNightInr": 7500,
+          "maxNightInr": 13000
+        },
+        "ticketPriceNote": "~$944 pass",
+        "applyUrl": "",
+        "applyLabel": "",
+        "flightStatus": "AMD: 3h 20m direct (₹18k–₹30k RT) · BOM: 3h 10m direct (₹17k–₹28k RT)",
+        "hotelStatus": "Min 3★ near Dubai World Trade Centre (DWTC): ₹7.5k–₹13k/night (~₹30k–₹52k for 4n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$944 pass) not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹48k–₹82k",
+        "estimatedOutOfPocketMinInr": 48000,
+        "estimatedOutOfPocketMaxInr": 82000
+      }
+    },
+    {
+      "title": "GITEX AI ASIA 2027",
+      "summary": "Join us for GITEX AI ASIA 2027 from May 26 to 28, Singapore. Explore the region's largest AI and tech event featuring global innovators, keynote speakers, and digital transformation leaders. Book your pass now for the 2027 edition!",
+      "source": "GITEX AI Asia",
+      "sourceUrl": "https://www.gitexasia.com/",
+      "date": "2027-05-26T01:00:00.000Z",
+      "eventStart": "2027-05-26T01:00:00.000Z",
+      "eventEnd": "2027-05-28T10:00:00.000Z",
+      "location": "Singapore, SG",
+      "sourceType": "Official",
+      "discovery": "flagship-event",
+      "extractionMethod": "JSON-LD Event",
+      "id": "gitex-ai-asia-2027-gitex-ai-asia",
+      "tags": [
+        "founder"
+      ],
+      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Est. ₹64k–₹1.06L (AMD · 4n)",
+        "leaders": [
+          "Asia Tech Leaders",
+          "Enterprise AI Buyers & Ministers",
+          "Aishah Farha Mohd Raih",
+          "Alex Toh"
+        ],
+        "scale": "",
+        "bullets": [
+          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+          "Venue: Singapore EXPO / Marina Bay Sands (Singapore, SG).",
+          "26 May – 28 May, 2027 · Singapore, SG"
+        ],
+        "whyHandiAds": "Short reach from Gujarat to Singapore, SG — practical for booking 10+ live founder & investor meetings."
+      },
+      "why": "Short reach from Gujarat to Singapore, SG — practical for booking 10+ live founder & investor meetings.",
+      "cost": "AMD: 5h 40m direct (₹26k–₹42k RT) · BOM: 5h 30m direct (₹24k–₹38k RT)",
+      "nextMoves": [
+        "Check direct flights from Ahmedabad/Mumbai to Singapore, SG.",
+        "Request a startup/founder delegate pass before standard pricing closes.",
+        "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
+      ],
+      "outreach": {
+        "people": [
+          {
+            "name": "Gorilla Technology",
+            "role": "CEO",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Gorilla%20Technology"
+          },
+          {
+            "name": "Vincent Zhan",
+            "role": "Vice President",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Vincent%20Zhan"
+          },
+          {
+            "name": "Aishah Farha Mohd Raih",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Aishah%20Farha%20Mohd%20Raih"
+          },
+          {
+            "name": "Alex Toh",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Alex%20Toh"
+          },
+          {
+            "name": "Alexander Antukh",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Alexander%20Antukh"
+          }
+        ],
+        "channels": [
+          {
+            "label": "Speakers on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=GITEX%20AI%20ASIA%202027%20speaker",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Agenda & Speakers",
+            "url": "https://www.google.com/search?q=%22GITEX%20AI%20ASIA%202027%22%20speakers%20agenda",
+            "kind": "search"
+          },
+          {
+            "label": "Official Event Page",
+            "url": "https://www.gitexasia.com/",
+            "kind": "official"
+          }
+        ]
+      },
+      "priority": {
+        "rank": 2,
+        "rankKey": "reachable",
+        "rankLabel": "Rank 2",
+        "rankName": "Near India (Low Travel Cost)",
+        "score": 82,
+        "reasons": [
+          "Near India · 3-4h direct flight",
+          "Executive leaders (ceo)",
+          "AI positioning for HandiAds",
+          "Founder program / accelerator track",
+          "Major MNC / flagship ecosystem",
+          "Verified flagship summit",
+          "Happening in ~5 months"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "near",
+            "label": "Near India · 3-4h direct flight"
+          },
+          "vip": {
+            "level": "executive-role",
+            "names": [],
+            "roles": [
+              "ceo",
+              "vice president",
+              "enterprise leaders"
+            ],
+            "brands": [
+              "gitex"
+            ],
+            "evidence": [
+              "ceo",
+              "vice president",
+              "gitex"
+            ]
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Rank 2"
+      },
+      "travelPlan": {
+        "venue": "Singapore EXPO / Marina Bay Sands",
+        "nights": 4,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "5h 40m direct",
+          "stops": "Direct",
+          "costRange": "₹26k–₹42k",
+          "minInr": 26000,
+          "maxInr": 42000
+        },
+        "bomFlight": {
+          "duration": "5h 30m direct",
+          "stops": "Direct",
+          "costRange": "₹24k–₹38k",
+          "minInr": 24000,
+          "maxInr": 38000
+        },
+        "hotelNearVenue": {
+          "area": "Changi / Bugis / Lavender (3★ near EXPO MRT)",
+          "perNightRange": "₹9.5k–₹16k",
+          "nights": 4,
+          "totalRange": "₹38k–₹64k",
+          "minNightInr": 9500,
+          "maxNightInr": 16000
+        },
+        "ticketPriceNote": "",
+        "applyUrl": "",
+        "applyLabel": "",
+        "flightStatus": "AMD: 5h 40m direct (₹26k–₹42k RT) · BOM: 5h 30m direct (₹24k–₹38k RT)",
+        "hotelStatus": "Min 3★ near Singapore EXPO / Marina Bay Sands: ₹9.5k–₹16k/night (~₹38k–₹64k for 4n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹64k–₹1.06L",
+        "estimatedOutOfPocketMinInr": 64000,
+        "estimatedOutOfPocketMaxInr": 106000
       }
     },
     {
@@ -1082,11 +1589,11 @@
         "ai",
         "founder"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
       "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
-        "travelNote": "Domestic from Ahmedabad (~1.5–2.5h flight)",
+        "travelNote": "Est. ₹28k–₹47k (AMD · 5n)",
         "leaders": [
           "Union Ministers & Regulators",
           "Fintech CEOs",
@@ -1095,14 +1602,14 @@
         ],
         "scale": "",
         "bullets": [
-          "31 Aug – 3 Sept, 2027 · Mumbai, Maharashtra, IN",
-          "In the room: Union Ministers & Regulators, Fintech CEOs, Payments Council of India.",
-          "The world's largest fintech festival bringing together global leaders in finance and technology."
+          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+          "Venue: Jio World Convention Centre (Mumbai, Maharashtra, IN).",
+          "31 Aug – 3 Sept, 2027 · Mumbai, Maharashtra, IN"
         ],
         "whyHandiAds": "Short reach from Gujarat to Mumbai, Maharashtra, IN — practical for booking 10+ live founder & investor meetings."
       },
       "why": "Short reach from Gujarat to Mumbai, Maharashtra, IN — practical for booking 10+ live founder & investor meetings.",
-      "cost": "Domestic from Ahmedabad (~1.5–2.5h flight)",
+      "cost": "AMD: 1h 15m direct (₹5.5k–₹9.5k RT) · BOM: 0h (Local) (₹0 RT)",
       "nextMoves": [
         "Check direct flights from Ahmedabad/Mumbai to Mumbai, Maharashtra, IN.",
         "Request a startup/founder delegate pass before standard pricing closes.",
@@ -1198,6 +1705,49 @@
           "isEvent": true
         },
         "label": "Rank 2"
+      },
+      "travelPlan": {
+        "venue": "Jio World Convention Centre",
+        "nights": 5,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "1h 15m direct",
+          "stops": "Direct",
+          "costRange": "₹5.5k–₹9.5k",
+          "minInr": 5500,
+          "maxInr": 9500
+        },
+        "bomFlight": {
+          "duration": "0h (Local)",
+          "stops": "Local",
+          "costRange": "₹0",
+          "minInr": 0,
+          "maxInr": 0
+        },
+        "hotelNearVenue": {
+          "area": "BKC / Kurla / Santacruz East (3★ near venue)",
+          "perNightRange": "₹4.5k–₹7.5k",
+          "nights": 5,
+          "totalRange": "₹22.5k–₹37.5k",
+          "minNightInr": 4500,
+          "maxNightInr": 7500
+        },
+        "ticketPriceNote": "",
+        "applyUrl": "",
+        "applyLabel": "",
+        "flightStatus": "AMD: 1h 15m direct (₹5.5k–₹9.5k RT) · BOM: 0h (Local) (₹0 RT)",
+        "hotelStatus": "Min 3★ near Jio World Convention Centre: ₹4.5k–₹7.5k/night (~₹22.5k–₹37.5k for 5n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹28k–₹47k",
+        "estimatedOutOfPocketMinInr": 28000,
+        "estimatedOutOfPocketMaxInr": 47000
       }
     },
     {
@@ -1218,25 +1768,27 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Free/complimentary event pass available; flights & min hotel near City Exhibition Centre are self-funded.",
       "distanceFromIndia": "near",
       "highlights": {
-        "perks": [],
-        "travelNote": "Domestic from Ahmedabad (~1.5–2.5h flight)",
+        "perks": [
+          "Free / Hosted Pass"
+        ],
+        "travelNote": "Est. ₹18k–₹31.5k (AMD · 3n)",
         "leaders": [
           "AWS Executives",
           "Cloud & Startup Leaders"
         ],
         "scale": "",
         "bullets": [
-          "India & Global",
-          "In the room: AWS Executives, Cloud & Startup Leaders.",
-          "Foster continuous innovation, gain new skills, and network with peers at AWS Summits."
+          "Free/complimentary event pass available; flights & min hotel near City Exhibition Centre are self-funded.",
+          "Venue: City Exhibition Centre (India & Global).",
+          "India & Global"
         ],
         "whyHandiAds": "Short reach from Gujarat to India & Global — practical for booking 10+ live founder & investor meetings."
       },
       "why": "Short reach from Gujarat to India & Global — practical for booking 10+ live founder & investor meetings.",
-      "cost": "Domestic from Ahmedabad (~1.5–2.5h flight)",
+      "cost": "AMD: 1h 45m–2h 30m direct (₹7.5k–₹13.5k RT) · BOM: 1h 30m–2h direct (₹6.5k–₹12k RT)",
       "nextMoves": [
         "Check direct flights from Ahmedabad/Mumbai to India & Global.",
         "Request a startup/founder delegate pass before standard pricing closes.",
@@ -1308,118 +1860,49 @@
           "isEvent": true
         },
         "label": "Rank 2"
-      }
-    },
-    {
-      "title": "Investors Startup–Investor Ecosystem",
-      "summary": "Join T-Hub's investor ecosystem to discover innovative startups, co-investor opportunities, and scalable ventures.",
-      "source": "T-Hub Hyderabad",
-      "sourceUrl": "https://www.t-hub.co/investor",
-      "date": "Recent",
-      "location": "Hyderabad, India",
-      "defaultLocation": "Hyderabad, India",
-      "sourceType": "Official",
-      "discovery": "official-page",
-      "extractionMethod": "Web Scan",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "investors-startup-investor-ecosystem-t-hub-hyderabad",
-      "tags": [
-        "founder"
-      ],
-      "sponsorship": "Self-funded ticket & travel",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Domestic from Ahmedabad (~1.5–2.5h flight)",
-        "leaders": [
-          "Visionaries"
-        ],
-        "scale": "",
-        "bullets": [
-          "Hyderabad, India",
-          "In the room: Visionaries.",
-          "Join T-Hub's investor ecosystem to discover innovative startups, co-investor opportunities, and scalable ventures."
-        ],
-        "whyHandiAds": "Short reach from Gujarat to Hyderabad, India — practical for booking 10+ live founder & investor meetings."
       },
-      "why": "Short reach from Gujarat to Hyderabad, India — practical for booking 10+ live founder & investor meetings.",
-      "cost": "Domestic from Ahmedabad (~1.5–2.5h flight)",
-      "nextMoves": [
-        "Check direct flights from Ahmedabad/Mumbai to Hyderabad, India.",
-        "Request a startup/founder delegate pass before standard pricing closes.",
-        "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
-      ],
-      "outreach": {
-        "people": [
-          {
-            "name": "Execution Platform.",
-            "role": "Founder",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Execution%20Platform."
-          }
-        ],
-        "channels": [
-          {
-            "label": "Speakers on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Investors%20Startup%E2%80%93Investor%20Ecosystem%20speaker",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Agenda & Speakers",
-            "url": "https://www.google.com/search?q=%22Investors%20Startup%E2%80%93Investor%20Ecosystem%22%20speakers%20agenda",
-            "kind": "search"
-          },
-          {
-            "label": "Official Event Page",
-            "url": "https://www.t-hub.co/investor",
-            "kind": "official"
-          }
-        ]
-      },
-      "priority": {
-        "rank": 2,
-        "rankKey": "reachable",
-        "rankLabel": "Rank 2",
-        "rankName": "Near India (Low Travel Cost)",
-        "score": 80,
-        "reasons": [
-          "India · Low-cost domestic",
-          "Executive leaders (visionaries)",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem",
-          "Registration or applications open",
-          "Official organizer source"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "executive-role",
-            "names": [],
-            "roles": [
-              "visionaries"
-            ],
-            "brands": [
-              "google"
-            ],
-            "evidence": [
-              "visionaries",
-              "google"
-            ]
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
+      "travelPlan": {
+        "venue": "City Exhibition Centre",
+        "nights": 3,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "covered",
+          "meals": "unknown"
         },
-        "label": "Rank 2"
+        "amdFlight": {
+          "duration": "1h 45m–2h 30m direct",
+          "stops": "Direct",
+          "costRange": "₹7.5k–₹13.5k",
+          "minInr": 7500,
+          "maxInr": 13500
+        },
+        "bomFlight": {
+          "duration": "1h 30m–2h direct",
+          "stops": "Direct",
+          "costRange": "₹6.5k–₹12k",
+          "minInr": 6500,
+          "maxInr": 12000
+        },
+        "hotelNearVenue": {
+          "area": "Business District near venue (3★)",
+          "perNightRange": "₹3.5k–₹6k",
+          "nights": 3,
+          "totalRange": "₹10.5k–₹18k",
+          "minNightInr": 3500,
+          "maxNightInr": 6000
+        },
+        "ticketPriceNote": "",
+        "applyUrl": "",
+        "applyLabel": "",
+        "flightStatus": "AMD: 1h 45m–2h 30m direct (₹7.5k–₹13.5k RT) · BOM: 1h 30m–2h direct (₹6.5k–₹12k RT)",
+        "hotelStatus": "Min 3★ near City Exhibition Centre: ₹3.5k–₹6k/night (~₹10.5k–₹18k for 3n)",
+        "fundingSummary": "Free/complimentary event pass available; flights & min hotel near City Exhibition Centre are self-funded.",
+        "estimatedOutOfPocketRange": "₹18k–₹31.5k",
+        "estimatedOutOfPocketMinInr": 18000,
+        "estimatedOutOfPocketMaxInr": 31500
       }
     },
     {
@@ -1427,9 +1910,9 @@
       "summary": "Attend in person in Las Vegas or join us online. Learn from global innovators, connect, and be inspired. Conference is March 23–25, preconference is March 22.",
       "source": "Adobe Summit",
       "sourceUrl": "https://summit.adobe.com/na/",
-      "date": "2027-03-22T09:00:00.000Z",
-      "eventStart": "2027-03-22T09:00:00.000Z",
-      "eventEnd": "2027-03-25T23:59:59.000Z",
+      "date": "2027-03-22T03:30:00.000Z",
+      "eventStart": "2027-03-22T03:30:00.000Z",
+      "eventEnd": "2027-03-25T18:29:59.000Z",
       "location": "Las Vegas, NV & Online",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -1441,11 +1924,11 @@
         "founder",
         "vip"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$2,295 pass) not covered by organiser).",
       "distanceFromIndia": "far",
       "highlights": {
         "perks": [],
-        "travelNote": "Long-haul international · VIP networking room",
+        "travelNote": "Est. ₹1.6L–₹2.62L (AMD · 5n)",
         "leaders": [
           "Shantanu Narayen (Adobe CEO)",
           "Global CMOs & Marketing Leaders",
@@ -1453,14 +1936,14 @@
         ],
         "scale": "",
         "bullets": [
-          "22 Mar – 25 Mar, 2027 · Las Vegas, NV & Online",
-          "In the room: Shantanu Narayen (Adobe CEO), Global CMOs & Marketing Leaders, Chief Marketing Officer.",
-          "Adobe Summit – The Customer Experience Conference Attend in person in Las Vegas or join us online."
+          "Self-funded (flights, hotel stay, ticket (~$2,295 pass) not covered by organiser).",
+          "Venue: Venetian Expo / Las Vegas Convention Center (Las Vegas, NV & Online).",
+          "22 Mar – 25 Mar, 2027 · Las Vegas, NV & Online"
         ],
         "whyHandiAds": "Senior decision-maker room (Shantanu Narayen (Adobe CEO)) — ideal for enterprise positioning & authority Reels."
       },
       "why": "Senior decision-maker room (Shantanu Narayen (Adobe CEO)) — ideal for enterprise positioning & authority Reels.",
-      "cost": "Long-haul international · VIP networking room",
+      "cost": "AMD: 22h–25h (1–2 stops) (₹90k–₹1.42L RT) · BOM: 20h–23h (1-stop) (₹84k–₹1.32L RT)",
       "nextMoves": [
         "Review confirmed keynote & speaker roster; shortlist 3 high-value contacts.",
         "Send a short pre-event LinkedIn note referencing their upcoming talk.",
@@ -1554,6 +2037,49 @@
           "isEvent": true
         },
         "label": "Rank 3"
+      },
+      "travelPlan": {
+        "venue": "Venetian Expo / Las Vegas Convention Center",
+        "nights": 5,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "22h–25h (1–2 stops)",
+          "stops": "1-2 stops",
+          "costRange": "₹90k–₹1.42L",
+          "minInr": 90000,
+          "maxInr": 142000
+        },
+        "bomFlight": {
+          "duration": "20h–23h (1-stop)",
+          "stops": "1-stop",
+          "costRange": "₹84k–₹1.32L",
+          "minInr": 84000,
+          "maxInr": 132000
+        },
+        "hotelNearVenue": {
+          "area": "Convention Center / Off-Strip (3★ incl. resort fee)",
+          "perNightRange": "₹14k–₹24k",
+          "nights": 5,
+          "totalRange": "₹70k–₹1.2L",
+          "minNightInr": 14000,
+          "maxNightInr": 24000
+        },
+        "ticketPriceNote": "~$2,295 pass",
+        "applyUrl": "https://summit.adobe.com/na/pricing/",
+        "applyLabel": "Tickets & Register",
+        "flightStatus": "AMD: 22h–25h (1–2 stops) (₹90k–₹1.42L RT) · BOM: 20h–23h (1-stop) (₹84k–₹1.32L RT)",
+        "hotelStatus": "Min 3★ near Venetian Expo / Las Vegas Convention Center: ₹14k–₹24k/night (~₹70k–₹1.2L for 5n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$2,295 pass) not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹1.6L–₹2.62L",
+        "estimatedOutOfPocketMinInr": 160000,
+        "estimatedOutOfPocketMaxInr": 262000
       }
     },
     {
@@ -1561,9 +2087,9 @@
       "summary": "DMEXCO is where the digital economy meets the future. Join top decision-makers in Marketing, Innovation, Agencies, Commerce, Tech & Media on 22–23 Sept 2027. Don’t miss it.",
       "source": "DMEXCO",
       "sourceUrl": "https://dmexco.com/",
-      "date": "2027-09-22T09:00:00.000Z",
-      "eventStart": "2027-09-22T09:00:00.000Z",
-      "eventEnd": "2027-09-22T23:59:59.000Z",
+      "date": "2027-09-22T03:30:00.000Z",
+      "eventStart": "2027-09-22T03:30:00.000Z",
+      "eventEnd": "2027-09-22T18:29:59.000Z",
       "location": "Cologne, Germany",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -1575,11 +2101,11 @@
         "founder",
         "vip"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
       "distanceFromIndia": "far",
       "highlights": {
         "perks": [],
-        "travelNote": "Long-haul international · VIP networking room",
+        "travelNote": "Est. ₹1L–₹1.6L (AMD · 3n)",
         "leaders": [
           "Global Agency CEOs",
           "CMOs & AdTech Decision-Makers",
@@ -1588,14 +2114,14 @@
         ],
         "scale": "",
         "bullets": [
-          "22 Sept 2027 · Cologne, Germany",
-          "In the room: Global Agency CEOs, CMOs & AdTech Decision-Makers, Chief Marketing Officer.",
-          "Join top decision-makers in Marketing, Innovation, Agencies, Commerce, Tech & Media on 22–23 Sept 2027."
+          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+          "Venue: Koelnmesse (Köln-Deutz) (Cologne, Germany).",
+          "22 Sept 2027 · Cologne, Germany"
         ],
         "whyHandiAds": "Senior decision-maker room (Global Agency CEOs) — ideal for enterprise positioning & authority Reels."
       },
       "why": "Senior decision-maker room (Global Agency CEOs) — ideal for enterprise positioning & authority Reels.",
-      "cost": "Long-haul international · VIP networking room",
+      "cost": "AMD: 11h 30m–14h (1-stop) (₹58k–₹88k RT) · BOM: 8h 55m to FRA + 1h ICE train (₹54k–₹82k RT)",
       "nextMoves": [
         "Review confirmed keynote & speaker roster; shortlist 3 high-value contacts.",
         "Send a short pre-event LinkedIn note referencing their upcoming talk.",
@@ -1677,6 +2203,49 @@
           "isEvent": true
         },
         "label": "Rank 3"
+      },
+      "travelPlan": {
+        "venue": "Koelnmesse (Köln-Deutz)",
+        "nights": 3,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "11h 30m–14h (1-stop)",
+          "stops": "1-stop",
+          "costRange": "₹58k–₹88k",
+          "minInr": 58000,
+          "maxInr": 88000
+        },
+        "bomFlight": {
+          "duration": "8h 55m to FRA + 1h ICE train",
+          "stops": "Direct+Rail",
+          "costRange": "₹54k–₹82k",
+          "minInr": 54000,
+          "maxInr": 82000
+        },
+        "hotelNearVenue": {
+          "area": "Köln-Deutz / Kalk (3★ fair-week rate)",
+          "perNightRange": "₹14k–₹24k",
+          "nights": 3,
+          "totalRange": "₹42k–₹72k",
+          "minNightInr": 14000,
+          "maxNightInr": 24000
+        },
+        "ticketPriceNote": "",
+        "applyUrl": "https://dmexco.com/tickets/",
+        "applyLabel": "Tickets & Register",
+        "flightStatus": "AMD: 11h 30m–14h (1-stop) (₹58k–₹88k RT) · BOM: 8h 55m to FRA + 1h ICE train (₹54k–₹82k RT)",
+        "hotelStatus": "Min 3★ near Koelnmesse (Köln-Deutz): ₹14k–₹24k/night (~₹42k–₹72k for 3n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹1L–₹1.6L",
+        "estimatedOutOfPocketMinInr": 100000,
+        "estimatedOutOfPocketMaxInr": 160000
       }
     },
     {
@@ -1685,9 +2254,9 @@
       "source": "Techmeme Events",
       "sourceUrl": "https://vancouver.websummit.com/",
       "fallbackUrl": "https://www.techmeme.com/r2/vancouver.websummit.com_-tLXtSSzm.htm",
-      "date": "2027-05-25T23:59:59.999Z",
-      "eventStart": "2027-05-25T23:59:59.999Z",
-      "eventEnd": "2027-05-28T23:59:59.999Z",
+      "date": "2027-05-25T18:29:59.999Z",
+      "eventStart": "2027-05-25T18:29:59.999Z",
+      "eventEnd": "2027-05-28T18:29:59.999Z",
       "location": "Vancouver",
       "sourceType": "Curated Events",
       "discovery": "curated-event",
@@ -1700,11 +2269,11 @@
         "founder",
         "vip"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$795 pass) not covered by organiser).",
       "distanceFromIndia": "far",
       "highlights": {
         "perks": [],
-        "travelNote": "Long-haul international · VIP networking room",
+        "travelNote": "Est. ₹1.82L–₹2.85L (AMD · 5n)",
         "leaders": [
           "Sam Altman",
           "CEO",
@@ -1712,14 +2281,14 @@
         ],
         "scale": "",
         "bullets": [
-          "25 May – 28 May, 2027 · Vancouver",
-          "In the room: Sam Altman, CEO, CMO.",
-          "Web Summit Vancouver gathers the people and companies writing the next chapter of global innovation."
+          "Self-funded (flights, hotel stay, ticket (~$795 pass) not covered by organiser).",
+          "Venue: Vancouver Convention Centre (Vancouver).",
+          "25 May – 28 May, 2027 · Vancouver"
         ],
         "whyHandiAds": "Senior decision-maker room (Sam Altman) — ideal for enterprise positioning & authority Reels."
       },
       "why": "Senior decision-maker room (Sam Altman) — ideal for enterprise positioning & authority Reels.",
-      "cost": "Long-haul international · VIP networking room",
+      "cost": "AMD: 20h–24h (1–2 stops) (₹92k–₹1.45L RT) · BOM: 18h 30m–22h (1-stop) (₹85k–₹1.35L RT)",
       "nextMoves": [
         "Review confirmed keynote & speaker roster; shortlist 3 high-value contacts.",
         "Send a short pre-event LinkedIn note referencing their upcoming talk.",
@@ -1803,6 +2372,49 @@
           "isEvent": true
         },
         "label": "Rank 3"
+      },
+      "travelPlan": {
+        "venue": "Vancouver Convention Centre",
+        "nights": 5,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "20h–24h (1–2 stops)",
+          "stops": "1-2 stops",
+          "costRange": "₹92k–₹1.45L",
+          "minInr": 92000,
+          "maxInr": 145000
+        },
+        "bomFlight": {
+          "duration": "18h 30m–22h (1-stop)",
+          "stops": "1-stop",
+          "costRange": "₹85k–₹1.35L",
+          "minInr": 85000,
+          "maxInr": 135000
+        },
+        "hotelNearVenue": {
+          "area": "Downtown / West End / Burnaby SkyTrain (3★)",
+          "perNightRange": "₹18k–₹28k",
+          "nights": 5,
+          "totalRange": "₹90k–₹1.4L",
+          "minNightInr": 18000,
+          "maxNightInr": 28000
+        },
+        "ticketPriceNote": "~$795 pass",
+        "applyUrl": "https://vancouver.websummit.com/startups",
+        "applyLabel": "Startup Program / Apply",
+        "flightStatus": "AMD: 20h–24h (1–2 stops) (₹92k–₹1.45L RT) · BOM: 18h 30m–22h (1-stop) (₹85k–₹1.35L RT)",
+        "hotelStatus": "Min 3★ near Vancouver Convention Centre: ₹18k–₹28k/night (~₹90k–₹1.4L for 5n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$795 pass) not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹1.82L–₹2.85L",
+        "estimatedOutOfPocketMinInr": 182000,
+        "estimatedOutOfPocketMaxInr": 285000
       }
     },
     {
@@ -1810,9 +2422,9 @@
       "summary": "Join AI developers, researchers, and business leaders at NVIDIA GTC 2027 in San Jose. Explore the latest infrastructure, NVIDIA CUDA™ libraries, open-source tools, and much more.",
       "source": "NVIDIA GTC",
       "sourceUrl": "https://www.nvidia.com/gtc/",
-      "date": "2027-03-15T09:00:00.000Z",
-      "eventStart": "2027-03-15T09:00:00.000Z",
-      "eventEnd": "2027-03-18T23:59:59.000Z",
+      "date": "2027-03-15T03:30:00.000Z",
+      "eventStart": "2027-03-15T03:30:00.000Z",
+      "eventEnd": "2027-03-18T18:29:59.000Z",
       "location": "San Jose, CA",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -1823,11 +2435,11 @@
         "founder",
         "vip"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$2,172 pass) not covered by organiser).",
       "distanceFromIndia": "far",
       "highlights": {
         "perks": [],
-        "travelNote": "Long-haul international · VIP networking room",
+        "travelNote": "Est. ₹1.75L–₹2.8L (AMD · 5n)",
         "leaders": [
           "Jensen Huang (NVIDIA CEO)",
           "AI & Enterprise Leaders",
@@ -1835,14 +2447,14 @@
         ],
         "scale": "",
         "bullets": [
-          "15 Mar – 18 Mar, 2027 · San Jose, CA",
-          "In the room: Jensen Huang (NVIDIA CEO), AI & Enterprise Leaders, Chief Scientist.",
-          "Join AI developers, researchers, and business leaders at NVIDIA GTC 2027 in San Jose."
+          "Self-funded (flights, hotel stay, ticket (~$2,172 pass) not covered by organiser).",
+          "Venue: San Jose McEnery Convention Center (San Jose, CA).",
+          "15 Mar – 18 Mar, 2027 · San Jose, CA"
         ],
         "whyHandiAds": "Senior decision-maker room (Jensen Huang (NVIDIA CEO)) — ideal for enterprise positioning & authority Reels."
       },
       "why": "Senior decision-maker room (Jensen Huang (NVIDIA CEO)) — ideal for enterprise positioning & authority Reels.",
-      "cost": "Long-haul international · VIP networking room",
+      "cost": "AMD: 20h–23h (1-stop to SFO/SJC) (₹85k–₹1.35L RT) · BOM: 16h 30m direct to SFO (₹78k–₹1.25L RT)",
       "nextMoves": [
         "Review confirmed keynote & speaker roster; shortlist 3 high-value contacts.",
         "Send a short pre-event LinkedIn note referencing their upcoming talk.",
@@ -1936,6 +2548,49 @@
           "isEvent": true
         },
         "label": "Rank 3"
+      },
+      "travelPlan": {
+        "venue": "San Jose McEnery Convention Center",
+        "nights": 5,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "20h–23h (1-stop to SFO/SJC)",
+          "stops": "1-stop",
+          "costRange": "₹85k–₹1.35L",
+          "minInr": 85000,
+          "maxInr": 135000
+        },
+        "bomFlight": {
+          "duration": "16h 30m direct to SFO",
+          "stops": "Direct (SFO)",
+          "costRange": "₹78k–₹1.25L",
+          "minInr": 78000,
+          "maxInr": 125000
+        },
+        "hotelNearVenue": {
+          "area": "Downtown San Jose / Airport (3★ GTC week)",
+          "perNightRange": "₹18k–₹29k",
+          "nights": 5,
+          "totalRange": "₹90k–₹1.45L",
+          "minNightInr": 18000,
+          "maxNightInr": 29000
+        },
+        "ticketPriceNote": "~$2,172 pass",
+        "applyUrl": "https://www.nvidia.com/gtc/pricing/",
+        "applyLabel": "Tickets & Register",
+        "flightStatus": "AMD: 20h–23h (1-stop to SFO/SJC) (₹85k–₹1.35L RT) · BOM: 16h 30m direct to SFO (₹78k–₹1.25L RT)",
+        "hotelStatus": "Min 3★ near San Jose McEnery Convention Center: ₹18k–₹29k/night (~₹90k–₹1.45L for 5n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$2,172 pass) not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹1.75L–₹2.8L",
+        "estimatedOutOfPocketMinInr": 175000,
+        "estimatedOutOfPocketMaxInr": 280000
       }
     },
     {
@@ -1943,9 +2598,9 @@
       "summary": "Your ticket to Web Summit grants you access to all our content tracks, talks, masterclasses, and exclusive perks. Join our tech industry network.",
       "source": "Web Summit Lisbon",
       "sourceUrl": "https://websummit.com/",
-      "date": "2027-11-08T09:00:00.000Z",
-      "eventStart": "2027-11-08T09:00:00.000Z",
-      "eventEnd": "2027-11-11T23:59:59.000Z",
+      "date": "2027-11-08T03:30:00.000Z",
+      "eventStart": "2027-11-08T03:30:00.000Z",
+      "eventEnd": "2027-11-11T18:29:59.000Z",
       "location": "Lisbon, Portugal",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -1956,11 +2611,11 @@
         "founder",
         "vip"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
       "distanceFromIndia": "far",
       "highlights": {
         "perks": [],
-        "travelNote": "Long-haul international · VIP networking room",
+        "travelNote": "Est. ₹1.35L–₹2.11L (AMD · 5n)",
         "leaders": [
           "Global Tech CEOs",
           "Heads of State & VCs",
@@ -1969,14 +2624,14 @@
         ],
         "scale": "",
         "bullets": [
-          "8 Nov – 11 Nov, 2027 · Lisbon, Portugal",
-          "In the room: Global Tech CEOs, Heads of State & VCs, Sam Altman.",
-          "Your ticket to Web Summit grants you access to all our content tracks, talks, masterclasses, and exclusive perks."
+          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+          "Venue: MEO Arena, Lisbon (Lisbon, Portugal).",
+          "8 Nov – 11 Nov, 2027 · Lisbon, Portugal"
         ],
         "whyHandiAds": "Senior decision-maker room (Global Tech CEOs) — ideal for enterprise positioning & authority Reels."
       },
       "why": "Senior decision-maker room (Global Tech CEOs) — ideal for enterprise positioning & authority Reels.",
-      "cost": "Long-haul international · VIP networking room",
+      "cost": "AMD: 13h 30m–16h (1-stop) (₹65k–₹96k RT) · BOM: 12h 30m–15h (1-stop) (₹60k–₹90k RT)",
       "nextMoves": [
         "Review confirmed keynote & speaker roster; shortlist 3 high-value contacts.",
         "Send a short pre-event LinkedIn note referencing their upcoming talk.",
@@ -2074,6 +2729,49 @@
           "isEvent": true
         },
         "label": "Rank 3"
+      },
+      "travelPlan": {
+        "venue": "MEO Arena, Lisbon",
+        "nights": 5,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "13h 30m–16h (1-stop)",
+          "stops": "1-stop",
+          "costRange": "₹65k–₹96k",
+          "minInr": 65000,
+          "maxInr": 96000
+        },
+        "bomFlight": {
+          "duration": "12h 30m–15h (1-stop)",
+          "stops": "1-stop",
+          "costRange": "₹60k–₹90k",
+          "minInr": 60000,
+          "maxInr": 90000
+        },
+        "hotelNearVenue": {
+          "area": "Parque das Nações / Oriente (3★ expo week)",
+          "perNightRange": "₹14k–₹23k",
+          "nights": 5,
+          "totalRange": "₹70k–₹1.15L",
+          "minNightInr": 14000,
+          "maxNightInr": 23000
+        },
+        "ticketPriceNote": "",
+        "applyUrl": "https://websummit.com/startups/",
+        "applyLabel": "Startup Program / Apply",
+        "flightStatus": "AMD: 13h 30m–16h (1-stop) (₹65k–₹96k RT) · BOM: 12h 30m–15h (1-stop) (₹60k–₹90k RT)",
+        "hotelStatus": "Min 3★ near MEO Arena, Lisbon: ₹14k–₹23k/night (~₹70k–₹1.15L for 5n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹1.35L–₹2.11L",
+        "estimatedOutOfPocketMinInr": 135000,
+        "estimatedOutOfPocketMaxInr": 211000
       }
     },
     {
@@ -2082,9 +2780,9 @@
       "source": "Techmeme Events",
       "sourceUrl": "https://embeddedvisionsummit.com/",
       "fallbackUrl": "https://www.techmeme.com/r2/embeddedvisionsummit.com_-YyFUfX4r.htm",
-      "date": "2027-02-02T23:59:59.999Z",
-      "eventStart": "2027-02-02T23:59:59.999Z",
-      "eventEnd": "2027-02-04T23:59:59.999Z",
+      "date": "2027-02-02T18:29:59.999Z",
+      "eventStart": "2027-02-02T18:29:59.999Z",
+      "eventEnd": "2027-02-04T18:29:59.999Z",
       "location": "San Francisco",
       "sourceType": "Curated Events",
       "discovery": "curated-event",
@@ -2097,24 +2795,24 @@
         "founder",
         "vip"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$980 pass) not covered by organiser).",
       "distanceFromIndia": "far",
       "highlights": {
         "perks": [],
-        "travelNote": "Long-haul international · VIP networking room",
+        "travelNote": "Est. ₹1.61L–₹2.55L (AMD · 4n)",
         "leaders": [
           "Chief Scientist"
         ],
         "scale": "",
         "bullets": [
-          "2 Feb – 4 Feb, 2027 · San Francisco",
-          "In the room: Chief Scientist.",
-          "The best conference for those working to solve real-world problems by developing products enabled with computer vision, visual AI, sensor data, machine learning and other physical AI technology."
+          "Self-funded (flights, hotel stay, ticket (~$980 pass) not covered by organiser).",
+          "Venue: Moscone Center, San Francisco (San Francisco).",
+          "2 Feb – 4 Feb, 2027 · San Francisco"
         ],
         "whyHandiAds": "Senior decision-maker room (Chief Scientist) — ideal for enterprise positioning & authority Reels."
       },
       "why": "Senior decision-maker room (Chief Scientist) — ideal for enterprise positioning & authority Reels.",
-      "cost": "Long-haul international · VIP networking room",
+      "cost": "AMD: 20h–23h (1-stop) (₹85k–₹1.35L RT) · BOM: 16h 30m direct (Air India) (₹78k–₹1.25L RT)",
       "nextMoves": [
         "Review confirmed keynote & speaker roster; shortlist 3 high-value contacts.",
         "Send a short pre-event LinkedIn note referencing their upcoming talk.",
@@ -2186,6 +2884,49 @@
           "isEvent": true
         },
         "label": "Rank 3"
+      },
+      "travelPlan": {
+        "venue": "Moscone Center, San Francisco",
+        "nights": 4,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "20h–23h (1-stop)",
+          "stops": "1-stop",
+          "costRange": "₹85k–₹1.35L",
+          "minInr": 85000,
+          "maxInr": 135000
+        },
+        "bomFlight": {
+          "duration": "16h 30m direct (Air India)",
+          "stops": "Direct",
+          "costRange": "₹78k–₹1.25L",
+          "minInr": 78000,
+          "maxInr": 125000
+        },
+        "hotelNearVenue": {
+          "area": "SoMa / Union Square / Civic Center (3★)",
+          "perNightRange": "₹19k–₹30k",
+          "nights": 4,
+          "totalRange": "₹76k–₹1.2L",
+          "minNightInr": 19000,
+          "maxNightInr": 30000
+        },
+        "ticketPriceNote": "~$980 pass",
+        "applyUrl": "https://embeddedvisionsummit.com/passes/",
+        "applyLabel": "Tickets & Register",
+        "flightStatus": "AMD: 20h–23h (1-stop) (₹85k–₹1.35L RT) · BOM: 16h 30m direct (Air India) (₹78k–₹1.25L RT)",
+        "hotelStatus": "Min 3★ near Moscone Center, San Francisco: ₹19k–₹30k/night (~₹76k–₹1.2L for 4n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$980 pass) not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹1.61L–₹2.55L",
+        "estimatedOutOfPocketMinInr": 161000,
+        "estimatedOutOfPocketMaxInr": 255000
       }
     },
     {
@@ -2332,137 +3073,6 @@
         ],
         "corroboration": 8,
         "conversationOpener": "Hi Prozo — congrats on the $37.9M round (Gurugram). Saw how you position it: \"Store, pack and ship with one partner. Pan-India warehousing plus 30+ courier partners for D2C brands. Trusted by 150+…\". I ran a quick check on Prozo paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
-      "summary": "Brands selling across ecommerce, quick commerce, and offline retail need integrated inventory and fulfilment services – Prozo’s core offering",
-      "source": "Inc42 India",
-      "sourceUrl": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/",
-      "date": "Fri, 18 Dec 2026 07:28:32 +0000",
-      "location": "India",
-      "defaultLocation": "India",
-      "sourceType": "Trusted India",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "supply-chain-startup-prozo-raises-330-cr-in-l-catterton-led-round-inc42-india",
-      "tags": [
-        "ads",
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · India timezone",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed ₹330 Cr — Supply Chain Startup Prozo.",
-          "Brands selling across ecommerce, quick commerce, and offline retail need integrated inventory and fulfilment services – Prozo’s core offering"
-        ],
-        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · India timezone",
-      "nextMoves": [
-        "Open Supply Chain Startup Prozo's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "Supply Chain Startup Prozo",
-        "people": [],
-        "channels": [
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Supply%20Chain%20Startup%20Prozo%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Supply%20Chain%20Startup%20Prozo%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Supply%20Chain%20Startup%20Prozo",
-            "kind": "audit"
-          },
-          {
-            "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22Supply%20Chain%20Startup%20Prozo%22%20official%20website%20contact",
-            "kind": "search"
-          }
-        ],
-        "pitchAngle": "Supply Chain Startup Prozo just closed a $37.9M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": true
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 89,
-        "reasons": [
-          "Raised ~$38M — strong paid-growth budget",
-          "India-based — same timezone & easy pitch",
-          "Paid-acquisition category fit",
-          "Target company: Supply Chain Startup Prozo",
-          "Core HandiAds performance marketing & ad-tech fit",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "Supply Chain Startup Prozo",
-            "amountUsd": 37931034.48275862,
-            "amountDisplay": "₹330 Cr",
-            "series": "",
-            "investors": [],
-            "indiaBased": true
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "Supply Chain Startup Prozo",
-        "website": "",
-        "websiteConfidence": 0,
-        "description": "",
-        "city": "",
-        "people": [],
-        "emails": [],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Supply%20Chain%20Startup%20Prozo",
-        "googleAdsUrl": "",
-        "sources": [
-          "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/"
-        ],
-        "notes": [
-          "Company website not auto-confirmed — use the search links below."
-        ],
-        "conversationOpener": "Hi Supply Chain Startup Prozo — congrats on the $37.9M round. I ran a quick check on Supply Chain Startup Prozo paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -3155,13 +3765,154 @@
       }
     },
     {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "source": "TechCrunch Startups",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "date": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "location": "Global",
+      "defaultLocation": "",
+      "sourceType": "Trusted Tech",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "id": "freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools-techcrunch-startups",
+      "tags": [
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "far",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · International brand",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed $15M — Freebuff.",
+          "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+        ],
+        "whyHandiAds": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · International brand",
+      "nextMoves": [
+        "Open Freebuff's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "Freebuff",
+        "people": [],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://freebuff.com",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=anywhere&domain=freebuff.com",
+            "kind": "audit"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Freebuff%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Freebuff%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Freebuff",
+            "kind": "audit"
+          },
+          {
+            "label": "Company & Press Contact",
+            "url": "https://www.google.com/search?q=%22Freebuff%22%20official%20website%20contact",
+            "kind": "search"
+          }
+        ],
+        "pitchAngle": "Freebuff just closed a $15M round. Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": false
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 59,
+        "reasons": [
+          "Raised ~$15M — strong paid-growth budget",
+          "Paid-acquisition category fit",
+          "Target company: Freebuff",
+          "Major MNC / flagship ecosystem",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "far",
+            "label": "Global · Long-haul flight"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "Freebuff",
+            "amountUsd": 15000000,
+            "amountDisplay": "$15M",
+            "series": "",
+            "investors": [],
+            "indiaBased": false
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "Freebuff",
+        "website": "https://freebuff.com",
+        "websiteConfidence": 100,
+        "description": "One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on any device.",
+        "city": "",
+        "people": [],
+        "emails": [
+          "team@freebuff.com"
+        ],
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Freebuff",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=anywhere&domain=freebuff.com",
+        "sources": [
+          "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "https://freebuff.com",
+          "https://freebuff.com/contact"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links."
+        ],
+        "corroboration": null,
+        "conversationOpener": "Hi Freebuff — congrats on the $15M round. Saw how you position it: \"One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on…\". I ran a quick check on Freebuff paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
       "title": "Affiliate World Asia",
       "summary": "Join the world's top affiliate marketers and ecommerce entrepreneurs at Affiliate World Asia: Bangkok for a two-day conference on 8-9 December 2027.",
       "source": "Affiliate World Asia",
       "sourceUrl": "https://affiliateworldconferences.com/asia",
-      "date": "2027-12-08T09:00:00.000Z",
-      "eventStart": "2027-12-08T09:00:00.000Z",
-      "eventEnd": "2027-12-09T23:59:59.000Z",
+      "date": "2027-12-08T03:30:00.000Z",
+      "eventStart": "2027-12-08T03:30:00.000Z",
+      "eventEnd": "2027-12-09T18:29:59.000Z",
       "location": "Bangkok, Thailand",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -3171,25 +3922,25 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded ticket & travel",
+      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
       "distanceFromIndia": "medium",
       "highlights": {
         "perks": [],
-        "travelNote": "Asia-Pacific medium-haul (~6–8h flight)",
+        "travelNote": "Est. ₹33.8k–₹58k (AMD · 4n)",
         "leaders": [
           "Global Media Buyers",
           "D2C & Performance Marketing Leaders"
         ],
         "scale": "",
         "bullets": [
-          "8 Dec – 9 Dec, 2027 · Bangkok, Thailand",
-          "In the room: Global Media Buyers, D2C & Performance Marketing Leaders.",
-          "Experts will take the stage and present new insights, data-driven strategies, and innovative ideas on affiliate and ecommerce marketing."
+          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+          "Venue: QSNCC / Centara Grand Exhibition Center (Bangkok, Thailand).",
+          "8 Dec – 9 Dec, 2027 · Bangkok, Thailand"
         ],
         "whyHandiAds": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown."
       },
       "why": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown.",
-      "cost": "Asia-Pacific medium-haul (~6–8h flight)",
+      "cost": "AMD: 4h 20m direct (₹17k–₹28k RT) · BOM: 4h 15m direct (₹16.5k–₹27k RT)",
       "nextMoves": [
         "Verify official link and check if it warrants a client alert or Reel breakdown.",
         "Save lead only if it unlocks direct meetings, travel, or client revenue."
@@ -3230,6 +3981,171 @@
           "isEvent": true
         },
         "label": "Watchlist"
+      },
+      "travelPlan": {
+        "venue": "QSNCC / Centara Grand Exhibition Center",
+        "nights": 4,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "4h 20m direct",
+          "stops": "Direct",
+          "costRange": "₹17k–₹28k",
+          "minInr": 17000,
+          "maxInr": 28000
+        },
+        "bomFlight": {
+          "duration": "4h 15m direct",
+          "stops": "Direct",
+          "costRange": "₹16.5k–₹27k",
+          "minInr": 16500,
+          "maxInr": 27000
+        },
+        "hotelNearVenue": {
+          "area": "Sukhumvit / Asok (3★ near QSNCC MRT)",
+          "perNightRange": "₹4.2k–₹7.5k",
+          "nights": 4,
+          "totalRange": "₹16.8k–₹30k",
+          "minNightInr": 4200,
+          "maxNightInr": 7500
+        },
+        "ticketPriceNote": "",
+        "applyUrl": "",
+        "applyLabel": "",
+        "flightStatus": "AMD: 4h 20m direct (₹17k–₹28k RT) · BOM: 4h 15m direct (₹16.5k–₹27k RT)",
+        "hotelStatus": "Min 3★ near QSNCC / Centara Grand Exhibition Center: ₹4.2k–₹7.5k/night (~₹16.8k–₹30k for 4n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹33.8k–₹58k",
+        "estimatedOutOfPocketMinInr": 33800,
+        "estimatedOutOfPocketMaxInr": 58000
+      }
+    },
+    {
+      "title": "#TECHSUPERSHOW Fort",
+      "summary": "#TECHSUPERSHOW will offer everyone from the enterprise mid - market, resellers, service providers and beyond an in-depth look at the communications and technology solutions and trends that are shaping the future. This is your one-stop event for upgrading your skill set, meeting your colleagues and getting the first look at the industry",
+      "source": "Techmeme Events",
+      "sourceUrl": "https://www.itexpo.com/techsupershow/",
+      "fallbackUrl": "https://www.techmeme.com/r2/www.itexpo.com_techsupershow_-yvVieHjA.htm",
+      "date": "2027-02-09T18:29:59.999Z",
+      "eventStart": "2027-02-09T18:29:59.999Z",
+      "eventEnd": "2027-02-11T18:29:59.999Z",
+      "location": "Lauderdale, FL",
+      "sourceType": "Curated Events",
+      "discovery": "curated-event",
+      "extractionMethod": "Curated Calendar",
+      "flags": [],
+      "linkIsWrapper": false,
+      "id": "techsupershow-fort-techmeme-events",
+      "tags": [
+        "ai",
+        "ads",
+        "founder"
+      ],
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$2,999 pass) not covered by organiser).",
+      "distanceFromIndia": "far",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Est. ₹1.46L–₹2.36L (AMD · 4n)",
+        "leaders": [],
+        "scale": "7,000 attendees",
+        "bullets": [
+          "Self-funded (flights, hotel stay, ticket (~$2,999 pass) not covered by organiser).",
+          "Venue: Broward County Convention Center (Lauderdale, FL).",
+          "9 Feb – 11 Feb, 2027 · Lauderdale, FL · 7,000 attendees"
+        ],
+        "whyHandiAds": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown."
+      },
+      "why": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown.",
+      "cost": "AMD: 18h–22h (1-stop) (₹80k–₹1.28L RT) · BOM: 15h 40m direct to JFK/EWR (₹72k–₹1.18L RT)",
+      "nextMoves": [
+        "Verify official link and check if it warrants a client alert or Reel breakdown.",
+        "Save lead only if it unlocks direct meetings, travel, or client revenue."
+      ],
+      "outreach": null,
+      "priority": {
+        "rank": 5,
+        "rankKey": "watchlist",
+        "rankLabel": "Watchlist",
+        "rankName": "Ad Tech & Global Watchlist",
+        "score": 50,
+        "reasons": [
+          "Core HandiAds performance marketing & ad-tech fit",
+          "AI positioning for HandiAds",
+          "Registration or applications open",
+          "Curated Calendar",
+          "Happening in 53 days — actionable window"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "far",
+            "label": "Global · Long-haul flight"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Watchlist"
+      },
+      "travelPlan": {
+        "venue": "Broward County Convention Center",
+        "nights": 4,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "18h–22h (1-stop)",
+          "stops": "1-stop",
+          "costRange": "₹80k–₹1.28L",
+          "minInr": 80000,
+          "maxInr": 128000
+        },
+        "bomFlight": {
+          "duration": "15h 40m direct to JFK/EWR",
+          "stops": "Direct",
+          "costRange": "₹72k–₹1.18L",
+          "minInr": 72000,
+          "maxInr": 118000
+        },
+        "hotelNearVenue": {
+          "area": "Near Convention Center / Midtown (3★)",
+          "perNightRange": "₹16.5k–₹27k",
+          "nights": 4,
+          "totalRange": "₹66k–₹1.08L",
+          "minNightInr": 16500,
+          "maxNightInr": 27000
+        },
+        "ticketPriceNote": "~$2,999 pass",
+        "applyUrl": "https://www.itexpo.com/east/registration.aspx",
+        "applyLabel": "Tickets & Register",
+        "flightStatus": "AMD: 18h–22h (1-stop) (₹80k–₹1.28L RT) · BOM: 15h 40m direct to JFK/EWR (₹72k–₹1.18L RT)",
+        "hotelStatus": "Min 3★ near Broward County Convention Center: ₹16.5k–₹27k/night (~₹66k–₹1.08L for 4n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$2,999 pass) not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹1.46L–₹2.36L",
+        "estimatedOutOfPocketMinInr": 146000,
+        "estimatedOutOfPocketMaxInr": 236000
       }
     }
   ]

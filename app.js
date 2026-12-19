@@ -371,6 +371,62 @@ function renderRadar() {
   newsStack.innerHTML = html;
 }
 
+function renderTravelCostBox(signal) {
+  const tp = signal.travelPlan;
+  if (!tp) return "";
+
+  const cov = tp.coverage || {};
+  const flightCovered = cov.flight === "covered";
+  const hotelCovered = cov.hotel === "covered";
+  const passCovered = cov.pass === "covered";
+  const isZeroCost = tp.estimatedOutOfPocketMinInr === 0 && tp.estimatedOutOfPocketMaxInr === 0;
+
+  const flightPill = cov.flight === "not-needed"
+    ? `<span class="cov-pill covered">Flight: Not needed</span>`
+    : flightCovered
+      ? `<span class="cov-pill covered">Flight: Sponsored ✓</span>`
+      : `<span class="cov-pill">Flight: Self-funded</span>`;
+
+  const hotelPill = cov.hotel === "not-needed"
+    ? `<span class="cov-pill covered">Hotel: Not needed</span>`
+    : hotelCovered
+      ? `<span class="cov-pill covered">Hotel: Sponsored ✓</span>`
+      : `<span class="cov-pill">Hotel: Self-funded</span>`;
+
+  const passPill = passCovered
+    ? `<span class="cov-pill covered">Pass: Free / Hosted ✓</span>`
+    : tp.ticketPriceNote
+      ? `<span class="cov-pill paid">Pass: ${escapeHtml(tp.ticketPriceNote)}</span>`
+      : `<span class="cov-pill">Pass: Paid / Verify</span>`;
+
+  const totalLabel = isZeroCost
+    ? "₹0 travel & stay"
+    : `Est. ${tp.estimatedOutOfPocketRange} (AMD · ${tp.nights}n)`;
+
+  return `
+    <div class="travel-cost-box">
+      <div class="coverage-row">
+        <div class="coverage-pills">
+          ${flightPill}
+          ${hotelPill}
+          ${passPill}
+        </div>
+        <span class="est-total-badge ${isZeroCost ? "free" : ""}">${escapeHtml(totalLabel)}</span>
+      </div>
+      <div class="cost-grid">
+        <div class="cost-line">
+          <strong>Flights</strong>
+          <span class="${flightCovered || cov.flight === "not-needed" ? "covered-text" : "mono"}">${escapeHtml(tp.flightStatus)}</span>
+        </div>
+        <div class="cost-line">
+          <strong>Min Hotel</strong>
+          <span class="${hotelCovered || cov.hotel === "not-needed" ? "covered-text" : ""}">${escapeHtml(tp.hotelStatus)}</span>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
 function renderCard(signal, index) {
   const rank = getRank(signal);
   const score = getScore(signal);
@@ -380,7 +436,9 @@ function renderCard(signal, index) {
   const leaders = hl.leaders || [];
   const bullets = hl.bullets || [];
   const funding = signal.priority?.signals?.funding || {};
+  const tp = signal.travelPlan || null;
   const href = safeUrl(signal.sourceUrl);
+  const applyHref = tp?.applyUrl && tp.applyUrl !== signal.sourceUrl ? safeUrl(tp.applyUrl) : "";
   const delay = Math.min(index * 45, 360);
 
   const fundingChip = rank === 4 && funding.amountDisplay
@@ -430,15 +488,17 @@ function renderCard(signal, index) {
 
         <div class="meta-chips">
           <span class="meta-chip mono">${escapeHtml(formatSignalDate(signal))}</span>
-          <span class="meta-chip">${escapeHtml(signal.location || "Global")}</span>
+          <span class="meta-chip">${escapeHtml(tp?.venue ? `${signal.location} · ${tp.venue}` : (signal.location || "Global"))}</span>
           ${fundingChip}
           ${perkChips}
         </div>
 
+        ${renderTravelCostBox(signal)}
+
         <div class="highlights-box">
           <div class="highlights-head">
-            <span>Key highlights</span>
-            <span>${escapeHtml(hl.travelNote || signal.cost || "")}</span>
+            <span>Key highlights &amp; funding detail</span>
+            <span>${escapeHtml(hl.travelNote || "")}</span>
           </div>
           <ul class="highlights-list">
             ${(bullets.length ? bullets : [signal.why || "Verified opportunity for HandiAds."])
@@ -452,7 +512,8 @@ function renderCard(signal, index) {
 
         <div class="card-actions">
           <div class="action-group">
-            ${href ? `<a class="btn-primary-sm" href="${href}" target="_blank" rel="noopener noreferrer">Open Official ↗</a>` : ""}
+            ${applyHref ? `<a class="btn-apply-sm" href="${applyHref}" target="_blank" rel="noopener noreferrer">${escapeHtml(tp.applyLabel || "Apply / Pass")} ↗</a>` : ""}
+            ${href ? `<a class="btn-primary-sm" href="${href}" target="_blank" rel="noopener noreferrer">${tp?.coverage?.flight === "covered" && !applyHref ? "Apply Hosted Buyer ↗" : "Official Site ↗"}</a>` : ""}
             <button class="btn-subtle-sm" type="button" data-toggle-details="${escapeHtml(signal.id)}">
               ${rank === 4 ? "Dossier &amp; Pitch" : "Details"}
             </button>
@@ -601,26 +662,36 @@ function renderGrowthOps() {
       ` : `<div class="empty-state"><h3>No funded leads in current scan</h3><p>Trigger a fresh scan to pull new Indian and global startup rounds.</p></div>`}
     </section>
 
-    <!-- 2. Chronological Founder Travel Calendar (Rank 1 & Rank 2) -->
+    <!-- 2. Chronological Founder Travel Budget & Calendar (Rank 1 & Rank 2) -->
     <section>
       <div class="ops-panel-head">
-        <h2>Founder Travel Calendar (Sponsored &amp; Near India)</h2>
-        <span>Sorted chronologically from Ahmedabad · ${travelLeads.length} upcoming opportunities</span>
+        <h2>Founder Travel Calendar &amp; Budget (From Ahmedabad / Mumbai)</h2>
+        <span>Exact flight timings, min hotel near exhibition venue &amp; direct apply links · ${travelLeads.length} events</span>
       </div>
       <div class="ops-timeline">
-        ${travelLeads.map((ev) => `
-          <div class="timeline-row">
-            <div class="timeline-date">${escapeHtml(formatSignalDate(ev))}</div>
-            <div class="timeline-info">
-              <strong>
-                <span class="lane-badge rank-${getRank(ev)}" style="margin-right:8px">${escapeHtml(RANK_META[getRank(ev)].short)}</span>
-                ${escapeHtml(ev.title)}
-              </strong>
-              <span>${escapeHtml(ev.location)} · ${escapeHtml(ev.highlights?.travelNote || "")}${ev.highlights?.perks?.length ? ` · Perks: ${escapeHtml(ev.highlights.perks.join(", "))}` : ""}</span>
+        ${travelLeads.map((ev) => {
+          const tp = ev.travelPlan;
+          const isZero = tp && tp.estimatedOutOfPocketMinInr === 0 && tp.estimatedOutOfPocketMaxInr === 0;
+          const targetUrl = safeUrl(tp?.applyUrl || ev.sourceUrl);
+          return `
+            <div class="timeline-row">
+              <div class="timeline-date">
+                ${escapeHtml(formatSignalDate(ev))}
+                ${tp ? `<div style="margin-top:4px"><span class="est-total-badge ${isZero ? "free" : ""}">${escapeHtml(isZero ? "₹0 Travel/Stay" : `Est. ${tp.estimatedOutOfPocketRange}`)}</span></div>` : ""}
+              </div>
+              <div class="timeline-info">
+                <strong>
+                  <span class="lane-badge rank-${getRank(ev)}" style="margin-right:8px">${escapeHtml(RANK_META[getRank(ev)].short)}</span>
+                  ${escapeHtml(ev.title)}
+                </strong>
+                <span>${escapeHtml(tp?.venue ? `${ev.location} · ${tp.venue}` : ev.location)}</span>
+                ${tp ? `<span style="display:block;margin-top:3px"><strong>Flights:</strong> ${escapeHtml(tp.flightStatus)}</span>` : ""}
+                ${tp ? `<span style="display:block;margin-top:2px"><strong>Hotel:</strong> ${escapeHtml(tp.hotelStatus)}</span>` : ""}
+              </div>
+              <a class="${tp?.coverage?.flight === "covered" ? "btn-apply-sm" : "btn-subtle-sm"}" href="${targetUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(tp?.applyLabel || "Open")} ↗</a>
             </div>
-            <a class="btn-subtle-sm" href="${safeUrl(ev.sourceUrl)}" target="_blank" rel="noopener noreferrer">Open ↗</a>
-          </div>
-        `).join("")}
+          `;
+        }).join("")}
       </div>
     </section>
 

@@ -36,8 +36,30 @@ export const config = {
     }
   ],
 
-  // 2. Flagship B2B Performance Marketing, AdTech, MNC & Founder Summits (Schema.org JSON-LD + Structured Page Parser)
+  // 2. Flagship B2B Performance Marketing, AdTech, Hosted Buyer, MNC & Founder Summits
   flagshipEventPages: [
+    // --- Verified Official B2B Hosted Buyer Programs (Complimentary Flights + Hotel + Pass) ---
+    {
+      name: "IMEX Frankfurt Hosted Buyer",
+      url: "https://imex-frankfurt.com/hosted-buyers",
+      defaultLocation: "Frankfurt, Germany",
+      sourceType: "Official",
+      hostedBuyerVerified: true,
+      fundingHints: "hosted buyer programme complimentary flights hotel accommodation airport transfers free vip pass",
+      hintSpeakers: ["Global Agency & Event Buyers", "Corporate Marketing Directors"],
+      contextNote: "IMEX Frankfurt 2027 Hosted Buyer Programme Messe Frankfurt Germany complimentary flights hotel accommodation marketing agency decision makers."
+    },
+    {
+      name: "ITB Asia Hosted Buyer",
+      url: "https://www.itb-asia.com/buyers",
+      defaultLocation: "Jakarta, Indonesia",
+      sourceType: "Official",
+      hostedBuyerVerified: true,
+      fundingHints: "hosted buyer programme complimentary hotel accommodation free delegate pass flight support",
+      hintSpeakers: ["APAC Brand & Travel Marketing Buyers", "Agency Founders"],
+      contextNote: "ITB Asia Select Indonesia 2027 Hosted Buyer Programme Swissotel Jakarta PIK Avenue complimentary accommodation travel buyer networking."
+    },
+
     // --- HandiAds Core Market: Performance Marketing, E-Commerce & AdTech Flagships ---
     {
       name: "Affiliate World Dubai",
@@ -52,8 +74,9 @@ export const config = {
       url: "https://www.terrapinn.com/exhibition/seamless-middle-east/",
       defaultLocation: "Dubai, UAE",
       sourceType: "Official",
+      fundingHints: "free visitor pass registration",
       hintSpeakers: ["MENA Retail & E-Commerce CMOs", "Digital Marketing Leaders"],
-      contextNote: "Seamless Digital Commerce Middle East Dubai digital marketing retail ecommerce payments hosted buyer program enterprise CMOs near India."
+      contextNote: "Seamless Digital Commerce Middle East Dubai digital marketing retail ecommerce payments enterprise CMOs near India."
     },
     {
       name: "STEP Conference Dubai",
@@ -168,6 +191,7 @@ export const config = {
       url: "https://aws.amazon.com/events/summits/",
       defaultLocation: "India & Global",
       sourceType: "Official",
+      fundingHints: "free to attend complimentary pass",
       hintSpeakers: ["AWS Executives", "Cloud & Startup Leaders"],
       contextNote: "AWS Global Summits Amazon Web Services cloud AI startups conference Mumbai Bengaluru Singapore Dubai complimentary pass."
     },

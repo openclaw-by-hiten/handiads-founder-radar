@@ -967,6 +967,128 @@ button {
   font-weight: 600;
 }
 
+/* ---- Structured Travel, Hotel & Exact Funded Breakdown Panel ------------ */
+
+.travel-cost-box {
+  padding: 11px 12px;
+  border-radius: 10px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.coverage-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.coverage-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.cov-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-subtle);
+  color: var(--ink-secondary);
+}
+
+.cov-pill.covered {
+  background: var(--rank-1-soft);
+  border-color: var(--rank-1-border);
+  color: var(--rank-1);
+}
+
+.cov-pill.paid {
+  background: var(--rank-3-soft);
+  border-color: var(--rank-3-border);
+  color: var(--rank-3);
+}
+
+.est-total-badge {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.est-total-badge.free {
+  background: var(--rank-1-soft);
+  border-color: var(--rank-1-border);
+  color: var(--rank-1);
+}
+
+.cost-grid {
+  display: grid;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.cost-line {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  gap: 8px;
+  line-height: 1.4;
+}
+
+.cost-line strong {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-tertiary);
+  padding-top: 1px;
+}
+
+.cost-line span.covered-text {
+  color: var(--rank-1);
+  font-weight: 700;
+}
+
+.btn-apply-sm {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 11px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 1px solid var(--rank-1-border);
+  background: var(--rank-1-soft);
+  color: var(--rank-1);
+  transition: background-color 180ms var(--ease-fluid), transform 140ms var(--ease-fluid);
+}
+
+.btn-apply-sm:hover {
+  background: #dcfce7;
+}
+
+.btn-apply-sm:active {
+  transform: scale(0.975);
+}
+
 .card-actions {
   margin-top: auto;
   display: flex;
