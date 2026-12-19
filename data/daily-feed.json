@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:47:03.266Z",
+  "generatedAt": "2026-12-19T01:00:46.702Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
@@ -11,17 +11,18 @@
     "officialPages": 8,
     "trustedRssFeeds": 13,
     "googleBackupFeeds": 4,
-    "fetchedSignals": 542,
-    "uniqueSignals": 528,
-    "recentSignals": 388,
-    "candidatePagesQueued": 210,
-    "candidatePagesVerified": 198,
-    "rankedSignals": 104,
-    "finalItems": 21,
+    "fetchedSignals": 537,
+    "uniqueSignals": 524,
+    "recentSignals": 385,
+    "candidatePagesQueued": 205,
+    "candidatePagesVerified": 192,
+    "rankedSignals": 95,
+    "finalItems": 20,
     "protocolsUsed": {
-      "Curated Calendar": 4,
-      "JSON-LD Event": 4,
+      "Curated Calendar": 3,
+      "JSON-LD Event": 3,
       "Official Page Schema": 7,
+      "Web Scan": 1,
       "Funding Feed": 6
     },
     "newsApiEnabled": false,
@@ -38,7 +39,7 @@
     },
     "rank2": {
       "name": "Near India (Low Travel Cost)",
-      "available": 31,
+      "available": 26,
       "published": 6,
       "topScores": [
         100,
@@ -62,25 +63,25 @@
     },
     "rank4": {
       "name": "Funded Startups (Pitch Leads)",
-      "available": 13,
+      "available": 12,
       "published": 6,
       "topScores": [
         97,
         89,
+        89,
         87,
-        79,
-        75
+        69
       ]
     },
     "rank5": {
       "name": "Ad Tech & Global Watchlist",
-      "available": 39,
-      "published": 2,
+      "available": 36,
+      "published": 1,
       "topScores": [
-        50,
         50,
         42,
         40,
+        38,
         38
       ]
     }
@@ -170,20 +171,20 @@
     {
       "name": "GITEX AI Asia",
       "type": "flagship-schema",
-      "fetched": 1,
-      "candidates": 1,
-      "verified": 1,
-      "final": 1,
-      "error": ""
+      "fetched": 0,
+      "candidates": 0,
+      "verified": 0,
+      "final": 0,
+      "error": "GITEX AI Asia failed with 403"
     },
     {
       "name": "GITEX Global",
       "type": "flagship-schema",
-      "fetched": 1,
+      "fetched": 0,
       "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": ""
+      "error": "GITEX Global failed with 403"
     },
     {
       "name": "Global Fintech Fest India",
@@ -290,15 +291,15 @@
       "fetched": 62,
       "candidates": 58,
       "verified": 58,
-      "final": 4,
+      "final": 3,
       "error": ""
     },
     {
       "name": "Luma Bengaluru",
       "type": "luma",
-      "fetched": 7,
-      "candidates": 7,
-      "verified": 7,
+      "fetched": 5,
+      "candidates": 5,
+      "verified": 5,
       "final": 0,
       "error": ""
     },
@@ -323,9 +324,9 @@
     {
       "name": "Luma Singapore",
       "type": "luma",
-      "fetched": 6,
-      "candidates": 6,
-      "verified": 6,
+      "fetched": 5,
+      "candidates": 5,
+      "verified": 5,
       "final": 0,
       "error": ""
     },
@@ -369,8 +370,8 @@
       "name": "Salesforce Events",
       "type": "html",
       "fetched": 20,
-      "candidates": 3,
-      "verified": 3,
+      "candidates": 2,
+      "verified": 2,
       "final": 0,
       "error": ""
     },
@@ -398,7 +399,7 @@
       "fetched": 13,
       "candidates": 9,
       "verified": 8,
-      "final": 0,
+      "final": 1,
       "error": ""
     },
     {
@@ -450,8 +451,8 @@
       "name": "Meta Newsroom",
       "type": "rss",
       "fetched": 10,
-      "candidates": 1,
-      "verified": 1,
+      "candidates": 2,
+      "verified": 2,
       "final": 0,
       "error": ""
     },
@@ -459,8 +460,8 @@
       "name": "Salesforce News",
       "type": "rss",
       "fetched": 10,
-      "candidates": 6,
-      "verified": 6,
+      "candidates": 5,
+      "verified": 5,
       "final": 0,
       "error": ""
     },
@@ -477,17 +478,17 @@
       "name": "Inc42 India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
-      "verified": 1,
-      "final": 1,
+      "candidates": 2,
+      "verified": 2,
+      "final": 2,
       "error": ""
     },
     {
       "name": "Entrackr India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 6,
-      "verified": 6,
+      "candidates": 5,
+      "verified": 5,
       "final": 3,
       "error": ""
     },
@@ -495,7 +496,7 @@
       "name": "YourStory India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
+      "candidates": 3,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -504,9 +505,9 @@
       "name": "TechCrunch Startups",
       "type": "rss",
       "fetched": 20,
-      "candidates": 6,
-      "verified": 6,
-      "final": 2,
+      "candidates": 5,
+      "verified": 5,
+      "final": 1,
       "error": ""
     },
     {
@@ -522,7 +523,7 @@
       "name": "Google News · Hosted Buyer & Business Delegations",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -549,7 +550,7 @@
       "name": "Google News · MNC VIPs & Heads of State Summits",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -582,7 +583,16 @@
       "error": ""
     }
   ],
-  "failedFeeds": [],
+  "failedFeeds": [
+    {
+      "name": "GITEX AI Asia",
+      "error": "GITEX AI Asia failed with 403"
+    },
+    {
+      "name": "GITEX Global",
+      "error": "GITEX Global failed with 403"
+    }
+  ],
   "items": [
     {
       "title": "Techarena",
@@ -590,9 +600,9 @@
       "source": "Techmeme Events",
       "sourceUrl": "https://techarena.se/",
       "fallbackUrl": "https://www.techmeme.com/r2/techarena.se_-wQ58R0KA.htm",
-      "date": "2027-02-03T18:29:59.999Z",
-      "eventStart": "2027-02-03T18:29:59.999Z",
-      "eventEnd": "2027-02-04T18:29:59.999Z",
+      "date": "2027-02-03T23:59:59.999Z",
+      "eventStart": "2027-02-03T23:59:59.999Z",
+      "eventEnd": "2027-02-04T23:59:59.999Z",
       "location": "Stockholm",
       "sourceType": "Curated Events",
       "discovery": "curated-event",
@@ -908,7 +918,7 @@
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit",
-          "Happening in 44 days — actionable window"
+          "Happening in 43 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -950,9 +960,9 @@
       "summary": "Join the world's top affiliate marketers and ecommerce entrepreneurs at Affiliate World: Dubai for a two-day conference on February 24-25, 2027.",
       "source": "Affiliate World Dubai",
       "sourceUrl": "https://affiliateworldconferences.com/dubai",
-      "date": "2027-02-24T03:30:00.000Z",
-      "eventStart": "2027-02-24T03:30:00.000Z",
-      "eventEnd": "2027-02-25T18:29:59.000Z",
+      "date": "2027-02-24T09:00:00.000Z",
+      "eventStart": "2027-02-24T09:00:00.000Z",
+      "eventEnd": "2027-02-25T23:59:59.000Z",
       "location": "Dubai, UAE",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -1029,7 +1039,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 68 days — actionable window"
+          "Happening in 67 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1046,143 +1056,6 @@
             "roles": [],
             "brands": [],
             "evidence": []
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 2"
-      }
-    },
-    {
-      "title": "GITEX AI ASIA 2027",
-      "summary": "Join us for GITEX AI ASIA 2027 from May 26 to 28, Singapore. Explore the region's largest AI and tech event featuring global innovators, keynote speakers, and digital transformation leaders. Book your pass now for the 2027 edition!",
-      "source": "GITEX AI Asia",
-      "sourceUrl": "https://www.gitexasia.com/",
-      "date": "2027-05-26T01:00:00.000Z",
-      "eventStart": "2027-05-26T01:00:00.000Z",
-      "eventEnd": "2027-05-28T10:00:00.000Z",
-      "location": "Singapore, SG",
-      "sourceType": "Official",
-      "discovery": "flagship-event",
-      "extractionMethod": "JSON-LD Event",
-      "id": "gitex-ai-asia-2027-gitex-ai-asia",
-      "tags": [
-        "founder"
-      ],
-      "sponsorship": "Self-funded ticket & travel",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
-        "leaders": [
-          "Asia Tech Leaders",
-          "Enterprise AI Buyers & Ministers",
-          "Aishah Farha Mohd Raih",
-          "Alex Toh"
-        ],
-        "scale": "",
-        "bullets": [
-          "26 May – 28 May, 2027 · Singapore, SG",
-          "In the room: Asia Tech Leaders, Enterprise AI Buyers & Ministers, Aishah Farha Mohd Raih.",
-          "Join us for GITEX AI ASIA 2027 from May 26 to 28, Singapore."
-        ],
-        "whyHandiAds": "Short reach from Gujarat to Singapore, SG — practical for booking 10+ live founder & investor meetings."
-      },
-      "why": "Short reach from Gujarat to Singapore, SG — practical for booking 10+ live founder & investor meetings.",
-      "cost": "Short direct flight from Ahmedabad/Mumbai (~3–4.5h)",
-      "nextMoves": [
-        "Check direct flights from Ahmedabad/Mumbai to Singapore, SG.",
-        "Request a startup/founder delegate pass before standard pricing closes.",
-        "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
-      ],
-      "outreach": {
-        "people": [
-          {
-            "name": "Gorilla Technology",
-            "role": "CEO",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Gorilla%20Technology"
-          },
-          {
-            "name": "Vincent Zhan",
-            "role": "Vice President",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Vincent%20Zhan"
-          },
-          {
-            "name": "Aishah Farha Mohd Raih",
-            "role": "Speaker / Host",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Aishah%20Farha%20Mohd%20Raih"
-          },
-          {
-            "name": "Alex Toh",
-            "role": "Speaker / Host",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Alex%20Toh"
-          },
-          {
-            "name": "Alexander Antukh",
-            "role": "Speaker / Host",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Alexander%20Antukh"
-          }
-        ],
-        "channels": [
-          {
-            "label": "Speakers on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=GITEX%20AI%20ASIA%202027%20speaker",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Agenda & Speakers",
-            "url": "https://www.google.com/search?q=%22GITEX%20AI%20ASIA%202027%22%20speakers%20agenda",
-            "kind": "search"
-          },
-          {
-            "label": "Official Event Page",
-            "url": "https://www.gitexasia.com/",
-            "kind": "official"
-          }
-        ]
-      },
-      "priority": {
-        "rank": 2,
-        "rankKey": "reachable",
-        "rankLabel": "Rank 2",
-        "rankName": "Near India (Low Travel Cost)",
-        "score": 82,
-        "reasons": [
-          "Near India · 3-4h direct flight",
-          "Executive leaders (ceo)",
-          "AI positioning for HandiAds",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem",
-          "Verified flagship summit",
-          "Happening in ~5 months"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "near",
-            "label": "Near India · 3-4h direct flight"
-          },
-          "vip": {
-            "level": "executive-role",
-            "names": [],
-            "roles": [
-              "ceo",
-              "vice president",
-              "enterprise leaders"
-            ],
-            "brands": [
-              "gitex"
-            ],
-            "evidence": [
-              "ceo",
-              "vice president",
-              "gitex"
-            ]
           },
           "funding": {
             "isLead": false
@@ -1438,13 +1311,125 @@
       }
     },
     {
+      "title": "Investors Startup–Investor Ecosystem",
+      "summary": "Join T-Hub's investor ecosystem to discover innovative startups, co-investor opportunities, and scalable ventures.",
+      "source": "T-Hub Hyderabad",
+      "sourceUrl": "https://www.t-hub.co/investor",
+      "date": "Recent",
+      "location": "Hyderabad, India",
+      "defaultLocation": "Hyderabad, India",
+      "sourceType": "Official",
+      "discovery": "official-page",
+      "extractionMethod": "Web Scan",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "investors-startup-investor-ecosystem-t-hub-hyderabad",
+      "tags": [
+        "founder"
+      ],
+      "sponsorship": "Self-funded ticket & travel",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Domestic from Ahmedabad (~1.5–2.5h flight)",
+        "leaders": [
+          "Visionaries"
+        ],
+        "scale": "",
+        "bullets": [
+          "Hyderabad, India",
+          "In the room: Visionaries.",
+          "Join T-Hub's investor ecosystem to discover innovative startups, co-investor opportunities, and scalable ventures."
+        ],
+        "whyHandiAds": "Short reach from Gujarat to Hyderabad, India — practical for booking 10+ live founder & investor meetings."
+      },
+      "why": "Short reach from Gujarat to Hyderabad, India — practical for booking 10+ live founder & investor meetings.",
+      "cost": "Domestic from Ahmedabad (~1.5–2.5h flight)",
+      "nextMoves": [
+        "Check direct flights from Ahmedabad/Mumbai to Hyderabad, India.",
+        "Request a startup/founder delegate pass before standard pricing closes.",
+        "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
+      ],
+      "outreach": {
+        "people": [
+          {
+            "name": "Execution Platform.",
+            "role": "Founder",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Execution%20Platform."
+          }
+        ],
+        "channels": [
+          {
+            "label": "Speakers on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Investors%20Startup%E2%80%93Investor%20Ecosystem%20speaker",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Agenda & Speakers",
+            "url": "https://www.google.com/search?q=%22Investors%20Startup%E2%80%93Investor%20Ecosystem%22%20speakers%20agenda",
+            "kind": "search"
+          },
+          {
+            "label": "Official Event Page",
+            "url": "https://www.t-hub.co/investor",
+            "kind": "official"
+          }
+        ]
+      },
+      "priority": {
+        "rank": 2,
+        "rankKey": "reachable",
+        "rankLabel": "Rank 2",
+        "rankName": "Near India (Low Travel Cost)",
+        "score": 80,
+        "reasons": [
+          "India · Low-cost domestic",
+          "Executive leaders (visionaries)",
+          "Founder program / accelerator track",
+          "Major MNC / flagship ecosystem",
+          "Registration or applications open",
+          "Official organizer source"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "executive-role",
+            "names": [],
+            "roles": [
+              "visionaries"
+            ],
+            "brands": [
+              "google"
+            ],
+            "evidence": [
+              "visionaries",
+              "google"
+            ]
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Rank 2"
+      }
+    },
+    {
       "title": "Adobe Summit – The Customer Experience Conference",
       "summary": "Attend in person in Las Vegas or join us online. Learn from global innovators, connect, and be inspired. Conference is March 23–25, preconference is March 22.",
       "source": "Adobe Summit",
       "sourceUrl": "https://summit.adobe.com/na/",
-      "date": "2027-03-22T03:30:00.000Z",
-      "eventStart": "2027-03-22T03:30:00.000Z",
-      "eventEnd": "2027-03-25T18:29:59.000Z",
+      "date": "2027-03-22T09:00:00.000Z",
+      "eventStart": "2027-03-22T09:00:00.000Z",
+      "eventEnd": "2027-03-25T23:59:59.000Z",
       "location": "Las Vegas, NV & Online",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -1535,7 +1520,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 94 days — actionable window"
+          "Happening in 93 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1576,9 +1561,9 @@
       "summary": "DMEXCO is where the digital economy meets the future. Join top decision-makers in Marketing, Innovation, Agencies, Commerce, Tech & Media on 22–23 Sept 2027. Don’t miss it.",
       "source": "DMEXCO",
       "sourceUrl": "https://dmexco.com/",
-      "date": "2027-09-22T03:30:00.000Z",
-      "eventStart": "2027-09-22T03:30:00.000Z",
-      "eventEnd": "2027-09-22T18:29:59.000Z",
+      "date": "2027-09-22T09:00:00.000Z",
+      "eventStart": "2027-09-22T09:00:00.000Z",
+      "eventEnd": "2027-09-22T23:59:59.000Z",
       "location": "Cologne, Germany",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -1700,9 +1685,9 @@
       "source": "Techmeme Events",
       "sourceUrl": "https://vancouver.websummit.com/",
       "fallbackUrl": "https://www.techmeme.com/r2/vancouver.websummit.com_-tLXtSSzm.htm",
-      "date": "2027-05-25T18:29:59.999Z",
-      "eventStart": "2027-05-25T18:29:59.999Z",
-      "eventEnd": "2027-05-28T18:29:59.999Z",
+      "date": "2027-05-25T23:59:59.999Z",
+      "eventStart": "2027-05-25T23:59:59.999Z",
+      "eventEnd": "2027-05-28T23:59:59.999Z",
       "location": "Vancouver",
       "sourceType": "Curated Events",
       "discovery": "curated-event",
@@ -1825,9 +1810,9 @@
       "summary": "Join AI developers, researchers, and business leaders at NVIDIA GTC 2027 in San Jose. Explore the latest infrastructure, NVIDIA CUDA™ libraries, open-source tools, and much more.",
       "source": "NVIDIA GTC",
       "sourceUrl": "https://www.nvidia.com/gtc/",
-      "date": "2027-03-15T03:30:00.000Z",
-      "eventStart": "2027-03-15T03:30:00.000Z",
-      "eventEnd": "2027-03-18T18:29:59.000Z",
+      "date": "2027-03-15T09:00:00.000Z",
+      "eventStart": "2027-03-15T09:00:00.000Z",
+      "eventEnd": "2027-03-18T23:59:59.000Z",
       "location": "San Jose, CA",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -1916,7 +1901,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 87 days — actionable window"
+          "Happening in 86 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1958,9 +1943,9 @@
       "summary": "Your ticket to Web Summit grants you access to all our content tracks, talks, masterclasses, and exclusive perks. Join our tech industry network.",
       "source": "Web Summit Lisbon",
       "sourceUrl": "https://websummit.com/",
-      "date": "2027-11-08T03:30:00.000Z",
-      "eventStart": "2027-11-08T03:30:00.000Z",
-      "eventEnd": "2027-11-11T18:29:59.000Z",
+      "date": "2027-11-08T09:00:00.000Z",
+      "eventStart": "2027-11-08T09:00:00.000Z",
+      "eventEnd": "2027-11-11T23:59:59.000Z",
       "location": "Lisbon, Portugal",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -2097,9 +2082,9 @@
       "source": "Techmeme Events",
       "sourceUrl": "https://embeddedvisionsummit.com/",
       "fallbackUrl": "https://www.techmeme.com/r2/embeddedvisionsummit.com_-YyFUfX4r.htm",
-      "date": "2027-02-02T18:29:59.999Z",
-      "eventStart": "2027-02-02T18:29:59.999Z",
-      "eventEnd": "2027-02-04T18:29:59.999Z",
+      "date": "2027-02-02T23:59:59.999Z",
+      "eventStart": "2027-02-02T23:59:59.999Z",
+      "eventEnd": "2027-02-04T23:59:59.999Z",
       "location": "San Francisco",
       "sourceType": "Curated Events",
       "discovery": "curated-event",
@@ -2347,6 +2332,137 @@
         ],
         "corroboration": 8,
         "conversationOpener": "Hi Prozo — congrats on the $37.9M round (Gurugram). Saw how you position it: \"Store, pack and ship with one partner. Pan-India warehousing plus 30+ courier partners for D2C brands. Trusted by 150+…\". I ran a quick check on Prozo paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
+      "summary": "Brands selling across ecommerce, quick commerce, and offline retail need integrated inventory and fulfilment services – Prozo’s core offering",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/",
+      "date": "Fri, 18 Dec 2026 07:28:32 +0000",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "supply-chain-startup-prozo-raises-330-cr-in-l-catterton-led-round-inc42-india",
+      "tags": [
+        "ads",
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed ₹330 Cr — Supply Chain Startup Prozo.",
+          "Brands selling across ecommerce, quick commerce, and offline retail need integrated inventory and fulfilment services – Prozo’s core offering"
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open Supply Chain Startup Prozo's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "Supply Chain Startup Prozo",
+        "people": [],
+        "channels": [
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Supply%20Chain%20Startup%20Prozo%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Supply%20Chain%20Startup%20Prozo%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Supply%20Chain%20Startup%20Prozo",
+            "kind": "audit"
+          },
+          {
+            "label": "Company & Press Contact",
+            "url": "https://www.google.com/search?q=%22Supply%20Chain%20Startup%20Prozo%22%20official%20website%20contact",
+            "kind": "search"
+          }
+        ],
+        "pitchAngle": "Supply Chain Startup Prozo just closed a $37.9M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 89,
+        "reasons": [
+          "Raised ~$38M — strong paid-growth budget",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: Supply Chain Startup Prozo",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "Supply Chain Startup Prozo",
+            "amountUsd": 37931034.48275862,
+            "amountDisplay": "₹330 Cr",
+            "series": "",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "Supply Chain Startup Prozo",
+        "website": "",
+        "websiteConfidence": 0,
+        "description": "",
+        "city": "",
+        "people": [],
+        "emails": [],
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Supply%20Chain%20Startup%20Prozo",
+        "googleAdsUrl": "",
+        "sources": [
+          "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/"
+        ],
+        "notes": [
+          "Company website not auto-confirmed — use the search links below."
+        ],
+        "conversationOpener": "Hi Supply Chain Startup Prozo — congrats on the $37.9M round. I ran a quick check on Supply Chain Startup Prozo paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -2660,12 +2776,12 @@
       }
     },
     {
-      "title": "GenWorks Health raises Rs 65 Cr from existing investors and Wipro GE Healthcare",
-      "summary": "Bengaluru-based healthcare technology platform GenWorks Health has raised Rs 65 crore in a fresh equity funding round led by existing investors Somerset Indus Capital. Snippets",
+      "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+      "summary": "AI-powered wealthtech platform WealthQ has raised Rs 22 crore ($2.4 million) in its maiden funding round, led by Chiratae Ventures, with participation from Zeropearl VC.",
       "source": "Entrackr India",
-      "sourceUrl": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853",
-      "date": "Wed, 16 Dec 2026 14:59:34 +0530",
-      "location": "Bengaluru, India",
+      "sourceUrl": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+      "date": "Fri, 18 Dec 2026 14:53:12 +0530",
+      "location": "India",
       "defaultLocation": "India",
       "sourceType": "Trusted India",
       "discovery": "funding-news",
@@ -2673,9 +2789,8 @@
       "linkIsWrapper": false,
       "eventStart": "",
       "eventEnd": "",
-      "id": "genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-",
+      "id": "exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-entrack",
       "tags": [
-        "ads",
         "founder",
         "funding"
       ],
@@ -2687,54 +2802,67 @@
         "leaders": [],
         "scale": "",
         "bullets": [
-          "Closed Rs 65 Cr — GenWorks Health.",
-          "Bengaluru-based healthcare technology platform GenWorks Health has raised Rs 65 crore in a fresh equity funding round led by existing investors Somerset Indus Capital."
+          "Closed Rs 22 Cr — WealthQ.",
+          "AI-powered wealthtech platform WealthQ has raised Rs 22 crore ($2.4 million) in its maiden funding round, led by Chiratae Ventures, with participation from Zeropearl VC."
         ],
         "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
       },
       "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
       "cost": "Remote pitch · India timezone",
       "nextMoves": [
-        "Open GenWorks Health's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Open WealthQ's Meta Ad Library & Google Ads Transparency Center links below.",
         "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
         "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
       ],
       "outreach": {
-        "company": "GenWorks Health",
-        "people": [],
+        "company": "WealthQ",
+        "people": [
+          {
+            "name": "Anmol Shivam Chandak",
+            "role": "Co-Founder",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Anmol%20Shivam%20Chandak%20WealthQ"
+          },
+          {
+            "name": "Guwahati Anmol Sinha",
+            "role": "Co-Founder",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Guwahati%20Anmol%20Sinha%20WealthQ"
+          }
+        ],
         "channels": [
           {
             "label": "Official Website",
-            "url": "https://genworkshealth.com",
+            "url": "https://wealthq.ai",
             "kind": "official"
           },
           {
             "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=genworkshealth.com",
+            "url": "https://adstransparency.google.com/?region=IN&domain=wealthq.ai",
             "kind": "audit"
           },
           {
+            "label": "Company LinkedIn",
+            "url": "https://www.linkedin.com/company/wealthq",
+            "kind": "linkedin"
+          },
+          {
             "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=GenWorks%20Health%20founder%20CEO",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=WealthQ%20founder%20CEO",
             "kind": "linkedin"
           },
           {
             "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=GenWorks%20Health%20head%20of%20marketing%20growth%20performance",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=WealthQ%20head%20of%20marketing%20growth%20performance",
             "kind": "linkedin"
           },
           {
             "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=GenWorks%20Health",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=WealthQ",
             "kind": "audit"
-          },
-          {
-            "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22GenWorks%20Health%22%20official%20website%20contact",
-            "kind": "search"
           }
         ],
-        "pitchAngle": "GenWorks Health just closed a $7.5M round (Bengaluru, India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "pitchAngle": "WealthQ just closed a $2.5M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
         "indiaBased": true
       },
       "priority": {
@@ -2742,12 +2870,12 @@
         "rankKey": "funding-outreach",
         "rankLabel": "Rank 4",
         "rankName": "Funded Startups (Pitch Leads)",
-        "score": 79,
+        "score": 69,
         "reasons": [
-          "Raised ~$7.5M — ready to scale acquisition",
+          "Raised ~$2.5M",
           "India-based — same timezone & easy pitch",
-          "Target company: GenWorks Health",
-          "Core HandiAds performance marketing & ad-tech fit",
+          "Paid-acquisition category fit",
+          "Target company: WealthQ",
           "Major MNC / flagship ecosystem",
           "Trusted publication"
         ],
@@ -2769,9 +2897,9 @@
           },
           "funding": {
             "isLead": true,
-            "company": "GenWorks Health",
-            "amountUsd": 7471264.3678160915,
-            "amountDisplay": "Rs 65 Cr",
+            "company": "WealthQ",
+            "amountUsd": 2528735.632183908,
+            "amountDisplay": "Rs 22 Cr",
             "series": "",
             "investors": [],
             "indiaBased": true
@@ -2781,26 +2909,38 @@
         "label": "Rank 4"
       },
       "dossier": {
-        "company": "GenWorks Health",
-        "website": "https://genworkshealth.com",
-        "websiteConfidence": 75,
-        "description": "GenWorks Health a healthcare solutions provider specializing in various field which address gap in availability of specialists in remote areas.",
+        "company": "WealthQ",
+        "website": "https://wealthq.ai",
+        "websiteConfidence": 30,
+        "description": "Intelligence that brings your finances together, spots what needs attention and helps you think ahead. Reserve early access.",
         "city": "",
-        "people": [],
+        "people": [
+          {
+            "name": "Anmol Shivam Chandak",
+            "role": "Co-Founder",
+            "via": "company site"
+          },
+          {
+            "name": "Guwahati Anmol Sinha",
+            "role": "Co-Founder",
+            "via": "company site"
+          }
+        ],
         "emails": [],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=GenWorks%20Health",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=genworkshealth.com",
+        "linkedInCompanyUrl": "https://www.linkedin.com/company/wealthq",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=WealthQ",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=wealthq.ai",
         "sources": [
-          "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853",
-          "https://genworkshealth.com"
+          "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+          "https://wealthq.ai",
+          "https://wealthq.ai/about"
         ],
         "notes": [
-          "No team names on site — use LinkedIn links.",
-          "No public email listed on site."
+          "No public email listed on site.",
+          "Name-only website match — verify company before emailing."
         ],
-        "corroboration": 4,
-        "conversationOpener": "Hi GenWorks Health — congrats on the $7.5M round. Saw how you position it: \"GenWorks Health a healthcare solutions provider specializing in various field which address gap in availability of…\". I ran a quick check on GenWorks Health paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+        "corroboration": 0,
+        "conversationOpener": "Hi Anmol — congrats on the $2.5M round. Saw how you position it: \"Intelligence that brings your finances together, spots what needs attention and helps you think ahead. Reserve early…\". I ran a quick check on WealthQ paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -3015,154 +3155,13 @@
       }
     },
     {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "source": "TechCrunch Startups",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "date": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "location": "Global",
-      "defaultLocation": "",
-      "sourceType": "Trusted Tech",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "id": "freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools-techcrunch-startups",
-      "tags": [
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · International brand",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed $15M — Freebuff.",
-          "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
-        ],
-        "whyHandiAds": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · International brand",
-      "nextMoves": [
-        "Open Freebuff's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "Freebuff",
-        "people": [],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://freebuff.com",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=anywhere&domain=freebuff.com",
-            "kind": "audit"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Freebuff%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Freebuff%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Freebuff",
-            "kind": "audit"
-          },
-          {
-            "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22Freebuff%22%20official%20website%20contact",
-            "kind": "search"
-          }
-        ],
-        "pitchAngle": "Freebuff just closed a $15M round. Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": false
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 59,
-        "reasons": [
-          "Raised ~$15M — strong paid-growth budget",
-          "Paid-acquisition category fit",
-          "Target company: Freebuff",
-          "Major MNC / flagship ecosystem",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "Freebuff",
-            "amountUsd": 15000000,
-            "amountDisplay": "$15M",
-            "series": "",
-            "investors": [],
-            "indiaBased": false
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "Freebuff",
-        "website": "https://freebuff.com",
-        "websiteConfidence": 100,
-        "description": "One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on any device.",
-        "city": "",
-        "people": [],
-        "emails": [
-          "team@freebuff.com"
-        ],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Freebuff",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=anywhere&domain=freebuff.com",
-        "sources": [
-          "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-          "https://freebuff.com",
-          "https://freebuff.com/contact"
-        ],
-        "notes": [
-          "No team names on site — use LinkedIn links."
-        ],
-        "corroboration": null,
-        "conversationOpener": "Hi Freebuff — congrats on the $15M round. Saw how you position it: \"One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on…\". I ran a quick check on Freebuff paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
       "title": "Affiliate World Asia",
       "summary": "Join the world's top affiliate marketers and ecommerce entrepreneurs at Affiliate World Asia: Bangkok for a two-day conference on 8-9 December 2027.",
       "source": "Affiliate World Asia",
       "sourceUrl": "https://affiliateworldconferences.com/asia",
-      "date": "2027-12-08T03:30:00.000Z",
-      "eventStart": "2027-12-08T03:30:00.000Z",
-      "eventEnd": "2027-12-09T18:29:59.000Z",
+      "date": "2027-12-08T09:00:00.000Z",
+      "eventStart": "2027-12-08T09:00:00.000Z",
+      "eventEnd": "2027-12-09T23:59:59.000Z",
       "location": "Bangkok, Thailand",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -3217,84 +3216,6 @@
           "reach": {
             "tier": "medium",
             "label": "Asia-Pacific · Medium-haul"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Watchlist"
-      }
-    },
-    {
-      "title": "#TECHSUPERSHOW Fort",
-      "summary": "#TECHSUPERSHOW will offer everyone from the enterprise mid - market, resellers, service providers and beyond an in-depth look at the communications and technology solutions and trends that are shaping the future. This is your one-stop event for upgrading your skill set, meeting your colleagues and getting the first look at the industry",
-      "source": "Techmeme Events",
-      "sourceUrl": "https://www.itexpo.com/techsupershow/",
-      "fallbackUrl": "https://www.techmeme.com/r2/www.itexpo.com_techsupershow_-yvVieHjA.htm",
-      "date": "2027-02-09T18:29:59.999Z",
-      "eventStart": "2027-02-09T18:29:59.999Z",
-      "eventEnd": "2027-02-11T18:29:59.999Z",
-      "location": "Lauderdale, FL",
-      "sourceType": "Curated Events",
-      "discovery": "curated-event",
-      "extractionMethod": "Curated Calendar",
-      "flags": [],
-      "linkIsWrapper": false,
-      "id": "techsupershow-fort-techmeme-events",
-      "tags": [
-        "ai",
-        "ads",
-        "founder"
-      ],
-      "sponsorship": "Self-funded ticket & travel",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Long-haul international · VIP networking room",
-        "leaders": [],
-        "scale": "7,000 attendees",
-        "bullets": [
-          "9 Feb – 11 Feb, 2027 · Lauderdale, FL · 7,000 attendees",
-          "This is your one-stop event for upgrading your skill set, meeting your colleagues and getting the first look at the industry"
-        ],
-        "whyHandiAds": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown."
-      },
-      "why": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown.",
-      "cost": "Long-haul international · VIP networking room",
-      "nextMoves": [
-        "Verify official link and check if it warrants a client alert or Reel breakdown.",
-        "Save lead only if it unlocks direct meetings, travel, or client revenue."
-      ],
-      "outreach": null,
-      "priority": {
-        "rank": 5,
-        "rankKey": "watchlist",
-        "rankLabel": "Watchlist",
-        "rankName": "Ad Tech & Global Watchlist",
-        "score": 50,
-        "reasons": [
-          "Core HandiAds performance marketing & ad-tech fit",
-          "AI positioning for HandiAds",
-          "Registration or applications open",
-          "Curated Calendar",
-          "Happening in 53 days — actionable window"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
           },
           "vip": {
             "level": "none",
