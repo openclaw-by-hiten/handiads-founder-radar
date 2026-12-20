@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:24:25.718Z",
+  "generatedAt": "2026-12-20T00:29:03.522Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
@@ -11,17 +11,19 @@
     "officialPages": 8,
     "trustedRssFeeds": 13,
     "googleBackupFeeds": 4,
-    "fetchedSignals": 542,
-    "uniqueSignals": 529,
-    "recentSignals": 393,
+    "fetchedSignals": 544,
+    "uniqueSignals": 532,
+    "recentSignals": 395,
     "candidatePagesQueued": 209,
-    "candidatePagesVerified": 199,
+    "candidatePagesVerified": 200,
     "rankedSignals": 104,
     "finalItems": 22,
     "protocolsUsed": {
       "Official Page Schema": 9,
-      "JSON-LD Event": 4,
-      "Curated Calendar": 3,
+      "Google News RSS": 1,
+      "JSON-LD Event": 3,
+      "Web Scan": 1,
+      "Curated Calendar": 2,
       "Funding Feed": 6
     },
     "newsApiEnabled": false,
@@ -30,16 +32,17 @@
   "rankBreakdown": {
     "rank1": {
       "name": "Sponsored Trips (Hotel & Flight)",
-      "available": 2,
-      "published": 2,
+      "available": 3,
+      "published": 3,
       "topScores": [
         94,
-        78
+        78,
+        74
       ]
     },
     "rank2": {
       "name": "Near India (Low Travel Cost)",
-      "available": 29,
+      "available": 32,
       "published": 6,
       "topScores": [
         100,
@@ -51,7 +54,7 @@
     },
     "rank3": {
       "name": "MNC VIPs & Heads of State",
-      "available": 20,
+      "available": 21,
       "published": 6,
       "topScores": [
         98,
@@ -63,25 +66,25 @@
     },
     "rank4": {
       "name": "Funded Startups (Pitch Leads)",
-      "available": 12,
+      "available": 10,
       "published": 6,
       "topScores": [
         97,
-        89,
-        89,
         87,
-        69
+        83,
+        69,
+        67
       ]
     },
     "rank5": {
       "name": "Ad Tech & Global Watchlist",
-      "available": 41,
-      "published": 2,
+      "available": 38,
+      "published": 1,
       "topScores": [
-        50,
         50,
         42,
         40,
+        38,
         38
       ]
     }
@@ -189,20 +192,20 @@
     {
       "name": "GITEX AI Asia",
       "type": "flagship-schema",
-      "fetched": 1,
-      "candidates": 1,
-      "verified": 1,
-      "final": 1,
-      "error": ""
+      "fetched": 0,
+      "candidates": 0,
+      "verified": 0,
+      "final": 0,
+      "error": "GITEX AI Asia failed with 403"
     },
     {
       "name": "GITEX Global",
       "type": "flagship-schema",
-      "fetched": 1,
+      "fetched": 0,
       "candidates": 0,
       "verified": 0,
       "final": 0,
-      "error": ""
+      "error": "GITEX Global failed with 403"
     },
     {
       "name": "Global Fintech Fest India",
@@ -309,24 +312,24 @@
       "fetched": 62,
       "candidates": 58,
       "verified": 58,
-      "final": 3,
+      "final": 2,
       "error": ""
     },
     {
       "name": "Luma Bengaluru",
       "type": "luma",
-      "fetched": 5,
-      "candidates": 5,
-      "verified": 5,
+      "fetched": 9,
+      "candidates": 9,
+      "verified": 9,
       "final": 0,
       "error": ""
     },
     {
       "name": "Luma Mumbai",
       "type": "luma",
-      "fetched": 2,
-      "candidates": 2,
-      "verified": 2,
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -342,9 +345,9 @@
     {
       "name": "Luma Singapore",
       "type": "luma",
-      "fetched": 6,
-      "candidates": 6,
-      "verified": 6,
+      "fetched": 7,
+      "candidates": 7,
+      "verified": 7,
       "final": 0,
       "error": ""
     },
@@ -388,8 +391,8 @@
       "name": "Salesforce Events",
       "type": "html",
       "fetched": 20,
-      "candidates": 3,
-      "verified": 3,
+      "candidates": 2,
+      "verified": 2,
       "final": 0,
       "error": ""
     },
@@ -417,7 +420,7 @@
       "fetched": 13,
       "candidates": 9,
       "verified": 8,
-      "final": 0,
+      "final": 1,
       "error": ""
     },
     {
@@ -496,8 +499,8 @@
       "name": "Inc42 India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
+      "candidates": 1,
+      "verified": 1,
       "final": 1,
       "error": ""
     },
@@ -505,8 +508,8 @@
       "name": "Entrackr India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 5,
-      "verified": 5,
+      "candidates": 4,
+      "verified": 4,
       "final": 3,
       "error": ""
     },
@@ -514,7 +517,7 @@
       "name": "YourStory India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -541,9 +544,9 @@
       "name": "Google News · Hosted Buyer & Business Delegations",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 1,
-      "verified": 1,
-      "final": 0,
+      "candidates": 2,
+      "verified": 2,
+      "final": 1,
       "error": ""
     },
     {
@@ -559,8 +562,8 @@
       "name": "Google News · Gujarat Business & Startup Expos",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 1,
-      "verified": 1,
+      "candidates": 0,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -568,8 +571,8 @@
       "name": "Google News · MNC VIPs & Heads of State Summits",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 1,
-      "verified": 1,
+      "candidates": 2,
+      "verified": 2,
       "final": 0,
       "error": ""
     },
@@ -601,16 +604,25 @@
       "error": ""
     }
   ],
-  "failedFeeds": [],
+  "failedFeeds": [
+    {
+      "name": "GITEX AI Asia",
+      "error": "GITEX AI Asia failed with 403"
+    },
+    {
+      "name": "GITEX Global",
+      "error": "GITEX Global failed with 403"
+    }
+  ],
   "items": [
     {
       "title": "Hosted Buyer Programme | ITB Asia Select Indonesia",
       "summary": "Join the Hosted Buyer Programme at ITB Asia Select Indonesia: pre-scheduled meetings with international suppliers, conferences and networking.",
       "source": "ITB Asia Hosted Buyer",
       "sourceUrl": "https://www.itb-asia.com/buyers",
-      "date": "2027-06-23T03:30:00.000Z",
-      "eventStart": "2027-06-23T03:30:00.000Z",
-      "eventEnd": "2027-06-24T18:29:59.000Z",
+      "date": "2027-06-23T09:00:00.000Z",
+      "eventStart": "2027-06-23T09:00:00.000Z",
+      "eventEnd": "2027-06-24T23:59:59.000Z",
       "location": "Jakarta, Indonesia",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -748,9 +760,9 @@
       "summary": "Our virtual event management platform empowers B2B event organisers with tools for matchmaking, networking, & online meetings at exhibitions & conferences",
       "source": "IMEX Frankfurt Hosted Buyer",
       "sourceUrl": "https://imex-frankfurt.com/hosted-buyers",
-      "date": "2027-05-11T03:30:00.000Z",
-      "eventStart": "2027-05-11T03:30:00.000Z",
-      "eventEnd": "2027-05-11T18:29:59.000Z",
+      "date": "2027-05-11T09:00:00.000Z",
+      "eventStart": "2027-05-11T09:00:00.000Z",
+      "eventEnd": "2027-05-11T23:59:59.000Z",
       "location": "Frankfurt, Germany",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -870,6 +882,128 @@
         "estimatedOutOfPocketRange": "₹0",
         "estimatedOutOfPocketMinInr": 0,
         "estimatedOutOfPocketMaxInr": 0
+      }
+    },
+    {
+      "title": "Indian Business Delegation Visits Romania to Strengthen Trade and Investment Ties",
+      "summary": "Indian Business Delegation Visits Romania to Strengthen Trade and Investment Ties The Indian Panorama",
+      "source": "Google News · Hosted Buyer & Business Delegations",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmR3d1Y4NGlpdk1TSmVZTnk1ZFZpN1IySm5SdF9SVnBYa2hNM003Z2RfakoteDh4M2kwQlhZY0J4aVpmNGxXcVgxcFI2VFlPYjlBN1BFaTBXTTFGaVdqaS1iLUdjVGJSWXdTOVpUbWluRDZQTHZqTHBuZ19xTTBDNmF0S1MwOFd3bHVScV9XRUpvNFkxN0JOSUdQM1d0S0FsUnRyN3Z0MDlBUEJZTHdKbkdGNko1M25z?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "date": "Sun, 13 Dec 2026 14:36:16 GMT",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Aggregator Backup",
+      "discovery": "rss",
+      "extractionMethod": "Google News RSS",
+      "linkIsWrapper": true,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "indian-business-delegation-visits-romania-to-strengthen-trade-and-investment-tie",
+      "tags": [
+        "sponsored",
+        "founder"
+      ],
+      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Est. ₹18k–₹31.5k (AMD · 3n)",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+          "Venue: City Exhibition Centre (India).",
+          "India"
+        ],
+        "whyHandiAds": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay."
+      },
+      "why": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay.",
+      "cost": "AMD: 1h 45m–2h 30m direct (₹7.5k–₹13.5k RT) · BOM: 1h 30m–2h direct (₹6.5k–₹12k RT)",
+      "nextMoves": [
+        "Verify exact covered costs (flight, hotel stay, meals, visa letter) on the official page.",
+        "Note the application deadline and prepare the HandiAds founder bio + 1-page deck.",
+        "Apply early — funded cohorts review rolling submissions."
+      ],
+      "outreach": null,
+      "priority": {
+        "rank": 1,
+        "rankKey": "sponsored",
+        "rankLabel": "Rank 1",
+        "rankName": "Sponsored Trips (Hotel & Flight)",
+        "score": 74,
+        "reasons": [
+          "Fully covered trip/program (business delegation)",
+          "India · Low-cost domestic",
+          "Founder program / accelerator track",
+          "Major MNC / flagship ecosystem"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "full",
+            "evidence": [
+              "business delegation"
+            ]
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Rank 1"
+      },
+      "travelPlan": {
+        "venue": "City Exhibition Centre",
+        "nights": 3,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "1h 45m–2h 30m direct",
+          "stops": "Direct",
+          "costRange": "₹7.5k–₹13.5k",
+          "minInr": 7500,
+          "maxInr": 13500
+        },
+        "bomFlight": {
+          "duration": "1h 30m–2h direct",
+          "stops": "Direct",
+          "costRange": "₹6.5k–₹12k",
+          "minInr": 6500,
+          "maxInr": 12000
+        },
+        "hotelNearVenue": {
+          "area": "Business District near venue (3★)",
+          "perNightRange": "₹3.5k–₹6k",
+          "nights": 3,
+          "totalRange": "₹10.5k–₹18k",
+          "minNightInr": 3500,
+          "maxNightInr": 6000
+        },
+        "ticketPriceNote": "",
+        "applyUrl": "",
+        "applyLabel": "",
+        "flightStatus": "AMD: 1h 45m–2h 30m direct (₹7.5k–₹13.5k RT) · BOM: 1h 30m–2h direct (₹6.5k–₹12k RT)",
+        "hotelStatus": "Min 3★ near City Exhibition Centre: ₹3.5k–₹6k/night (~₹10.5k–₹18k for 3n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹18k–₹31.5k",
+        "estimatedOutOfPocketMinInr": 18000,
+        "estimatedOutOfPocketMaxInr": 31500
       }
     },
     {
@@ -1159,7 +1293,7 @@
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit",
-          "Happening in 43 days — actionable window"
+          "Happening in 42 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1244,9 +1378,9 @@
       "summary": "Join the world's top affiliate marketers and ecommerce entrepreneurs at Affiliate World: Dubai for a two-day conference on February 24-25, 2027.",
       "source": "Affiliate World Dubai",
       "sourceUrl": "https://affiliateworldconferences.com/dubai",
-      "date": "2027-02-24T03:30:00.000Z",
-      "eventStart": "2027-02-24T03:30:00.000Z",
-      "eventEnd": "2027-02-25T18:29:59.000Z",
+      "date": "2027-02-24T09:00:00.000Z",
+      "eventStart": "2027-02-24T09:00:00.000Z",
+      "eventEnd": "2027-02-25T23:59:59.000Z",
       "location": "Dubai, UAE",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -1323,7 +1457,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 67 days — actionable window"
+          "Happening in 66 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1390,186 +1524,6 @@
         "estimatedOutOfPocketRange": "₹48k–₹82k",
         "estimatedOutOfPocketMinInr": 48000,
         "estimatedOutOfPocketMaxInr": 82000
-      }
-    },
-    {
-      "title": "GITEX AI ASIA 2027",
-      "summary": "Join us for GITEX AI ASIA 2027 from May 26 to 28, Singapore. Explore the region's largest AI and tech event featuring global innovators, keynote speakers, and digital transformation leaders. Book your pass now for the 2027 edition!",
-      "source": "GITEX AI Asia",
-      "sourceUrl": "https://www.gitexasia.com/",
-      "date": "2027-05-26T01:00:00.000Z",
-      "eventStart": "2027-05-26T01:00:00.000Z",
-      "eventEnd": "2027-05-28T10:00:00.000Z",
-      "location": "Singapore, SG",
-      "sourceType": "Official",
-      "discovery": "flagship-event",
-      "extractionMethod": "JSON-LD Event",
-      "id": "gitex-ai-asia-2027-gitex-ai-asia",
-      "tags": [
-        "founder"
-      ],
-      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Est. ₹64k–₹1.06L (AMD · 4n)",
-        "leaders": [
-          "Asia Tech Leaders",
-          "Enterprise AI Buyers & Ministers",
-          "Aishah Farha Mohd Raih",
-          "Alex Toh"
-        ],
-        "scale": "",
-        "bullets": [
-          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-          "Venue: Singapore EXPO / Marina Bay Sands (Singapore, SG).",
-          "26 May – 28 May, 2027 · Singapore, SG"
-        ],
-        "whyHandiAds": "Short reach from Gujarat to Singapore, SG — practical for booking 10+ live founder & investor meetings."
-      },
-      "why": "Short reach from Gujarat to Singapore, SG — practical for booking 10+ live founder & investor meetings.",
-      "cost": "AMD: 5h 40m direct (₹26k–₹42k RT) · BOM: 5h 30m direct (₹24k–₹38k RT)",
-      "nextMoves": [
-        "Check direct flights from Ahmedabad/Mumbai to Singapore, SG.",
-        "Request a startup/founder delegate pass before standard pricing closes.",
-        "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
-      ],
-      "outreach": {
-        "people": [
-          {
-            "name": "Gorilla Technology",
-            "role": "CEO",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Gorilla%20Technology"
-          },
-          {
-            "name": "Vincent Zhan",
-            "role": "Vice President",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Vincent%20Zhan"
-          },
-          {
-            "name": "Aishah Farha Mohd Raih",
-            "role": "Speaker / Host",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Aishah%20Farha%20Mohd%20Raih"
-          },
-          {
-            "name": "Alex Toh",
-            "role": "Speaker / Host",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Alex%20Toh"
-          },
-          {
-            "name": "Alexander Antukh",
-            "role": "Speaker / Host",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Alexander%20Antukh"
-          }
-        ],
-        "channels": [
-          {
-            "label": "Speakers on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=GITEX%20AI%20ASIA%202027%20speaker",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Agenda & Speakers",
-            "url": "https://www.google.com/search?q=%22GITEX%20AI%20ASIA%202027%22%20speakers%20agenda",
-            "kind": "search"
-          },
-          {
-            "label": "Official Event Page",
-            "url": "https://www.gitexasia.com/",
-            "kind": "official"
-          }
-        ]
-      },
-      "priority": {
-        "rank": 2,
-        "rankKey": "reachable",
-        "rankLabel": "Rank 2",
-        "rankName": "Near India (Low Travel Cost)",
-        "score": 82,
-        "reasons": [
-          "Near India · 3-4h direct flight",
-          "Executive leaders (ceo)",
-          "AI positioning for HandiAds",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem",
-          "Verified flagship summit",
-          "Happening in ~5 months"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "near",
-            "label": "Near India · 3-4h direct flight"
-          },
-          "vip": {
-            "level": "executive-role",
-            "names": [],
-            "roles": [
-              "ceo",
-              "vice president",
-              "enterprise leaders"
-            ],
-            "brands": [
-              "gitex"
-            ],
-            "evidence": [
-              "ceo",
-              "vice president",
-              "gitex"
-            ]
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 2"
-      },
-      "travelPlan": {
-        "venue": "Singapore EXPO / Marina Bay Sands",
-        "nights": 4,
-        "isVirtual": false,
-        "isLocal": false,
-        "coverage": {
-          "flight": "self-funded",
-          "hotel": "self-funded",
-          "pass": "self-funded",
-          "meals": "unknown"
-        },
-        "amdFlight": {
-          "duration": "5h 40m direct",
-          "stops": "Direct",
-          "costRange": "₹26k–₹42k",
-          "minInr": 26000,
-          "maxInr": 42000
-        },
-        "bomFlight": {
-          "duration": "5h 30m direct",
-          "stops": "Direct",
-          "costRange": "₹24k–₹38k",
-          "minInr": 24000,
-          "maxInr": 38000
-        },
-        "hotelNearVenue": {
-          "area": "Changi / Bugis / Lavender (3★ near EXPO MRT)",
-          "perNightRange": "₹9.5k–₹16k",
-          "nights": 4,
-          "totalRange": "₹38k–₹64k",
-          "minNightInr": 9500,
-          "maxNightInr": 16000
-        },
-        "ticketPriceNote": "",
-        "applyUrl": "",
-        "applyLabel": "",
-        "flightStatus": "AMD: 5h 40m direct (₹26k–₹42k RT) · BOM: 5h 30m direct (₹24k–₹38k RT)",
-        "hotelStatus": "Min 3★ near Singapore EXPO / Marina Bay Sands: ₹9.5k–₹16k/night (~₹38k–₹64k for 4n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-        "estimatedOutOfPocketRange": "₹64k–₹1.06L",
-        "estimatedOutOfPocketMinInr": 64000,
-        "estimatedOutOfPocketMaxInr": 106000
       }
     },
     {
@@ -1906,13 +1860,168 @@
       }
     },
     {
+      "title": "Investors Startup–Investor Ecosystem",
+      "summary": "Join T-Hub's investor ecosystem to discover innovative startups, co-investor opportunities, and scalable ventures.",
+      "source": "T-Hub Hyderabad",
+      "sourceUrl": "https://www.t-hub.co/investor",
+      "date": "Recent",
+      "location": "Hyderabad, India",
+      "defaultLocation": "Hyderabad, India",
+      "sourceType": "Official",
+      "discovery": "official-page",
+      "extractionMethod": "Web Scan",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "investors-startup-investor-ecosystem-t-hub-hyderabad",
+      "tags": [
+        "founder"
+      ],
+      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Est. ₹17.1k–₹30.4k (AMD · 3n)",
+        "leaders": [
+          "Visionaries"
+        ],
+        "scale": "",
+        "bullets": [
+          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+          "Venue: HITEX / HICC / T-Hub, HITEC City (Hyderabad, India).",
+          "Hyderabad, India"
+        ],
+        "whyHandiAds": "Short reach from Gujarat to Hyderabad, India — practical for booking 10+ live founder & investor meetings."
+      },
+      "why": "Short reach from Gujarat to Hyderabad, India — practical for booking 10+ live founder & investor meetings.",
+      "cost": "AMD: 1h 50m direct (₹7.5k–₹13k RT) · BOM: 1h 30m direct (₹6k–₹10.5k RT)",
+      "nextMoves": [
+        "Check direct flights from Ahmedabad/Mumbai to Hyderabad, India.",
+        "Request a startup/founder delegate pass before standard pricing closes.",
+        "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
+      ],
+      "outreach": {
+        "people": [
+          {
+            "name": "Execution Platform.",
+            "role": "Founder",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Execution%20Platform."
+          }
+        ],
+        "channels": [
+          {
+            "label": "Speakers on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Investors%20Startup%E2%80%93Investor%20Ecosystem%20speaker",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Agenda & Speakers",
+            "url": "https://www.google.com/search?q=%22Investors%20Startup%E2%80%93Investor%20Ecosystem%22%20speakers%20agenda",
+            "kind": "search"
+          },
+          {
+            "label": "Official Event Page",
+            "url": "https://www.t-hub.co/investor",
+            "kind": "official"
+          }
+        ]
+      },
+      "priority": {
+        "rank": 2,
+        "rankKey": "reachable",
+        "rankLabel": "Rank 2",
+        "rankName": "Near India (Low Travel Cost)",
+        "score": 80,
+        "reasons": [
+          "India · Low-cost domestic",
+          "Executive leaders (visionaries)",
+          "Founder program / accelerator track",
+          "Major MNC / flagship ecosystem",
+          "Registration or applications open",
+          "Official organizer source"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "executive-role",
+            "names": [],
+            "roles": [
+              "visionaries"
+            ],
+            "brands": [
+              "google"
+            ],
+            "evidence": [
+              "visionaries",
+              "google"
+            ]
+          },
+          "funding": {
+            "isLead": false
+          },
+          "isEvent": true
+        },
+        "label": "Rank 2"
+      },
+      "travelPlan": {
+        "venue": "HITEX / HICC / T-Hub, HITEC City",
+        "nights": 3,
+        "isVirtual": false,
+        "isLocal": false,
+        "coverage": {
+          "flight": "self-funded",
+          "hotel": "self-funded",
+          "pass": "self-funded",
+          "meals": "unknown"
+        },
+        "amdFlight": {
+          "duration": "1h 50m direct",
+          "stops": "Direct",
+          "costRange": "₹7.5k–₹13k",
+          "minInr": 7500,
+          "maxInr": 13000
+        },
+        "bomFlight": {
+          "duration": "1h 30m direct",
+          "stops": "Direct",
+          "costRange": "₹6k–₹10.5k",
+          "minInr": 6000,
+          "maxInr": 10500
+        },
+        "hotelNearVenue": {
+          "area": "HITEC City / Gachibowli (3★ near HITEX)",
+          "perNightRange": "₹3.2k–₹5.8k",
+          "nights": 3,
+          "totalRange": "₹9.6k–₹17.4k",
+          "minNightInr": 3200,
+          "maxNightInr": 5800
+        },
+        "ticketPriceNote": "",
+        "applyUrl": "",
+        "applyLabel": "",
+        "flightStatus": "AMD: 1h 50m direct (₹7.5k–₹13k RT) · BOM: 1h 30m direct (₹6k–₹10.5k RT)",
+        "hotelStatus": "Min 3★ near HITEX / HICC / T-Hub, HITEC City: ₹3.2k–₹5.8k/night (~₹9.6k–₹17.4k for 3n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹17.1k–₹30.4k",
+        "estimatedOutOfPocketMinInr": 17100,
+        "estimatedOutOfPocketMaxInr": 30400
+      }
+    },
+    {
       "title": "Adobe Summit – The Customer Experience Conference",
       "summary": "Attend in person in Las Vegas or join us online. Learn from global innovators, connect, and be inspired. Conference is March 23–25, preconference is March 22.",
       "source": "Adobe Summit",
       "sourceUrl": "https://summit.adobe.com/na/",
-      "date": "2027-03-22T03:30:00.000Z",
-      "eventStart": "2027-03-22T03:30:00.000Z",
-      "eventEnd": "2027-03-25T18:29:59.000Z",
+      "date": "2027-03-22T09:00:00.000Z",
+      "eventStart": "2027-03-22T09:00:00.000Z",
+      "eventEnd": "2027-03-25T23:59:59.000Z",
       "location": "Las Vegas, NV & Online",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -2003,7 +2112,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 93 days — actionable window"
+          "Happening in 92 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2087,9 +2196,9 @@
       "summary": "DMEXCO is where the digital economy meets the future. Join top decision-makers in Marketing, Innovation, Agencies, Commerce, Tech & Media on 22–23 Sept 2027. Don’t miss it.",
       "source": "DMEXCO",
       "sourceUrl": "https://dmexco.com/",
-      "date": "2027-09-22T03:30:00.000Z",
-      "eventStart": "2027-09-22T03:30:00.000Z",
-      "eventEnd": "2027-09-22T18:29:59.000Z",
+      "date": "2027-09-22T09:00:00.000Z",
+      "eventStart": "2027-09-22T09:00:00.000Z",
+      "eventEnd": "2027-09-22T23:59:59.000Z",
       "location": "Cologne, Germany",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -2254,9 +2363,9 @@
       "source": "Techmeme Events",
       "sourceUrl": "https://vancouver.websummit.com/",
       "fallbackUrl": "https://www.techmeme.com/r2/vancouver.websummit.com_-tLXtSSzm.htm",
-      "date": "2027-05-25T18:29:59.999Z",
-      "eventStart": "2027-05-25T18:29:59.999Z",
-      "eventEnd": "2027-05-28T18:29:59.999Z",
+      "date": "2027-05-25T23:59:59.999Z",
+      "eventStart": "2027-05-25T23:59:59.999Z",
+      "eventEnd": "2027-05-28T23:59:59.999Z",
       "location": "Vancouver",
       "sourceType": "Curated Events",
       "discovery": "curated-event",
@@ -2422,9 +2531,9 @@
       "summary": "Join AI developers, researchers, and business leaders at NVIDIA GTC 2027 in San Jose. Explore the latest infrastructure, NVIDIA CUDA™ libraries, open-source tools, and much more.",
       "source": "NVIDIA GTC",
       "sourceUrl": "https://www.nvidia.com/gtc/",
-      "date": "2027-03-15T03:30:00.000Z",
-      "eventStart": "2027-03-15T03:30:00.000Z",
-      "eventEnd": "2027-03-18T18:29:59.000Z",
+      "date": "2027-03-15T09:00:00.000Z",
+      "eventStart": "2027-03-15T09:00:00.000Z",
+      "eventEnd": "2027-03-18T23:59:59.000Z",
       "location": "San Jose, CA",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -2513,7 +2622,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 86 days — actionable window"
+          "Happening in 85 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2598,9 +2707,9 @@
       "summary": "Your ticket to Web Summit grants you access to all our content tracks, talks, masterclasses, and exclusive perks. Join our tech industry network.",
       "source": "Web Summit Lisbon",
       "sourceUrl": "https://websummit.com/",
-      "date": "2027-11-08T03:30:00.000Z",
-      "eventStart": "2027-11-08T03:30:00.000Z",
-      "eventEnd": "2027-11-11T18:29:59.000Z",
+      "date": "2027-11-08T09:00:00.000Z",
+      "eventStart": "2027-11-08T09:00:00.000Z",
+      "eventEnd": "2027-11-11T23:59:59.000Z",
       "location": "Lisbon, Portugal",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -2780,9 +2889,9 @@
       "source": "Techmeme Events",
       "sourceUrl": "https://embeddedvisionsummit.com/",
       "fallbackUrl": "https://www.techmeme.com/r2/embeddedvisionsummit.com_-YyFUfX4r.htm",
-      "date": "2027-02-02T18:29:59.999Z",
-      "eventStart": "2027-02-02T18:29:59.999Z",
-      "eventEnd": "2027-02-04T18:29:59.999Z",
+      "date": "2027-02-02T23:59:59.999Z",
+      "eventStart": "2027-02-02T23:59:59.999Z",
+      "eventEnd": "2027-02-04T23:59:59.999Z",
       "location": "San Francisco",
       "sourceType": "Curated Events",
       "discovery": "curated-event",
@@ -2851,7 +2960,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Curated Calendar",
-          "Happening in 46 days — actionable window"
+          "Happening in 45 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -3076,159 +3185,6 @@
       }
     },
     {
-      "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
-      "summary": "Sugar.fit combines doctor-led programmes, continuous glucose monitoring, personalised nutrition, fitness interventions, and health coaching",
-      "source": "Inc42 India",
-      "sourceUrl": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
-      "date": "Fri, 18 Dec 2026 04:59:43 +0000",
-      "location": "Bengaluru, India",
-      "defaultLocation": "India",
-      "sourceType": "Trusted India",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care-inc42-in",
-      "tags": [
-        "ads",
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · India timezone",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed $17 Mn — Sugar.fit.",
-          "It closes with an in-person convocation and investor pitching."
-        ],
-        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · India timezone",
-      "nextMoves": [
-        "Open Sugar.fit's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "Sugar.fit",
-        "people": [],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://sugarfit.com",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=sugarfit.com",
-            "kind": "audit"
-          },
-          {
-            "label": "Company LinkedIn",
-            "url": "https://www.linkedin.com/company/sugarfit",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Sugar.fit%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Sugar.fit%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Sugar.fit",
-            "kind": "audit"
-          }
-        ],
-        "pitchAngle": "Sugar.fit just closed a $17M round (Bengaluru, India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": true
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 89,
-        "reasons": [
-          "Raised ~$17M — strong paid-growth budget",
-          "India-based — same timezone & easy pitch",
-          "Paid-acquisition category fit",
-          "Target company: Sugar.fit",
-          "Core HandiAds performance marketing & ad-tech fit",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "Sugar.fit",
-            "amountUsd": 17000000,
-            "amountDisplay": "$17 Mn",
-            "series": "",
-            "investors": [],
-            "indiaBased": true
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "Sugar.fit",
-        "website": "https://sugarfit.com",
-        "websiteConfidence": 75,
-        "description": "Doctor-led, clinically designed program that helps you lower blood sugar and manage obesity with CGM, expert doctors, prescription medication and personalised nutrition.",
-        "city": "Bengaluru",
-        "people": [],
-        "emails": [
-          "hello@sugarfit.com"
-        ],
-        "linkedInCompanyUrl": "https://www.linkedin.com/company/sugarfit",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Sugar.fit",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=sugarfit.com",
-        "sources": [
-          "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
-          "https://sugarfit.com",
-          "https://sugarfit.com/about",
-          "https://sugarfit.com/about-us",
-          "https://sugarfit.com/team",
-          "https://sugarfit.com/our-team",
-          "https://sugarfit.com/leadership",
-          "https://sugarfit.com/contact",
-          "https://sugarfit.com/contact-us",
-          "https://sugarfit.com/company"
-        ],
-        "notes": [
-          "No team names on site — use LinkedIn links."
-        ],
-        "corroboration": 12,
-        "conversationOpener": "Hi Sugar.fit — congrats on the $17M round (Bengaluru). Saw how you position it: \"Doctor-led, clinically designed program that helps you lower blood sugar and manage obesity with CGM, expert doctors…\". I ran a quick check on Sugar.fit paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
       "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
       "summary": "The company will use the fresh capital to develop new parametric insurance products, strengthen its climate-risk intelligence capabilities and expand its business through partnerships with insurers, lenders, state governments, employers and CSR organisations.",
       "source": "Entrackr India",
@@ -3383,6 +3339,154 @@
           "Company website not auto-confirmed — use the search links below."
         ],
         "conversationOpener": "Hi Plutas.ai — congrats on the $1.4M round. I ran a quick check on Plutas.ai paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr",
+      "summary": "PhysicsWallah will acquire up to 70% of College Vidya and 100% of TeamLease EdTech in phased deals worth ₹134 Cr upfront",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
+      "date": "Sat, 19 Dec 2026 23:31:07 +0000",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "update-physicswallah-picks-up-30-stake-in-college-vidya-for-60-cr-inc42-india",
+      "tags": [
+        "ads",
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed ₹60 Cr — PhysicsWallah.",
+          "It closes with an in-person convocation and investor pitching."
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open PhysicsWallah's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "PhysicsWallah",
+        "people": [],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://physicswallah.in",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=IN&domain=physicswallah.in",
+            "kind": "audit"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=PhysicsWallah%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=PhysicsWallah%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=PhysicsWallah",
+            "kind": "audit"
+          },
+          {
+            "label": "Company & Press Contact",
+            "url": "https://www.google.com/search?q=%22PhysicsWallah%22%20official%20website%20contact",
+            "kind": "search"
+          }
+        ],
+        "pitchAngle": "PhysicsWallah just closed a $6.9M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 83,
+        "reasons": [
+          "Raised ~$6.9M — ready to scale acquisition",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: PhysicsWallah",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "PhysicsWallah",
+            "amountUsd": 6896551.724137931,
+            "amountDisplay": "₹60 Cr",
+            "series": "",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "PhysicsWallah",
+        "website": "https://physicswallah.in",
+        "websiteConfidence": 30,
+        "description": "Free Class 9 to 12 study material: Physics, Chemistry, Biology and Maths notes with answered practice, NCERT solutions and English summaries.",
+        "city": "",
+        "people": [],
+        "emails": [
+          "trendingsector1@gmail.com"
+        ],
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=PhysicsWallah",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=physicswallah.in",
+        "sources": [
+          "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
+          "https://physicswallah.in",
+          "https://physicswallah.in/about",
+          "https://physicswallah.in/contact"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links.",
+          "Name-only website match — verify company before emailing."
+        ],
+        "corroboration": 0,
+        "conversationOpener": "Hi PhysicsWallah — congrats on the $6.9M round. Saw how you position it: \"Free Class 9 to 12 study material: Physics, Chemistry, Biology and Maths notes with answered practice, NCERT solutions…\". I ran a quick check on PhysicsWallah paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -3910,9 +4014,9 @@
       "summary": "Join the world's top affiliate marketers and ecommerce entrepreneurs at Affiliate World Asia: Bangkok for a two-day conference on 8-9 December 2027.",
       "source": "Affiliate World Asia",
       "sourceUrl": "https://affiliateworldconferences.com/asia",
-      "date": "2027-12-08T03:30:00.000Z",
-      "eventStart": "2027-12-08T03:30:00.000Z",
-      "eventEnd": "2027-12-09T18:29:59.000Z",
+      "date": "2027-12-08T09:00:00.000Z",
+      "eventStart": "2027-12-08T09:00:00.000Z",
+      "eventEnd": "2027-12-09T23:59:59.000Z",
       "location": "Bangkok, Thailand",
       "sourceType": "Official",
       "discovery": "flagship-event",
@@ -4024,128 +4128,6 @@
         "estimatedOutOfPocketRange": "₹33.8k–₹58k",
         "estimatedOutOfPocketMinInr": 33800,
         "estimatedOutOfPocketMaxInr": 58000
-      }
-    },
-    {
-      "title": "#TECHSUPERSHOW Fort",
-      "summary": "#TECHSUPERSHOW will offer everyone from the enterprise mid - market, resellers, service providers and beyond an in-depth look at the communications and technology solutions and trends that are shaping the future. This is your one-stop event for upgrading your skill set, meeting your colleagues and getting the first look at the industry",
-      "source": "Techmeme Events",
-      "sourceUrl": "https://www.itexpo.com/techsupershow/",
-      "fallbackUrl": "https://www.techmeme.com/r2/www.itexpo.com_techsupershow_-yvVieHjA.htm",
-      "date": "2027-02-09T18:29:59.999Z",
-      "eventStart": "2027-02-09T18:29:59.999Z",
-      "eventEnd": "2027-02-11T18:29:59.999Z",
-      "location": "Lauderdale, FL",
-      "sourceType": "Curated Events",
-      "discovery": "curated-event",
-      "extractionMethod": "Curated Calendar",
-      "flags": [],
-      "linkIsWrapper": false,
-      "id": "techsupershow-fort-techmeme-events",
-      "tags": [
-        "ai",
-        "ads",
-        "founder"
-      ],
-      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$2,999 pass) not covered by organiser).",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Est. ₹1.46L–₹2.36L (AMD · 4n)",
-        "leaders": [],
-        "scale": "7,000 attendees",
-        "bullets": [
-          "Self-funded (flights, hotel stay, ticket (~$2,999 pass) not covered by organiser).",
-          "Venue: Broward County Convention Center (Lauderdale, FL).",
-          "9 Feb – 11 Feb, 2027 · Lauderdale, FL · 7,000 attendees"
-        ],
-        "whyHandiAds": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown."
-      },
-      "why": "Actionable ad-tech or AI signal worth turning into a client alert or founder breakdown.",
-      "cost": "AMD: 18h–22h (1-stop) (₹80k–₹1.28L RT) · BOM: 15h 40m direct to JFK/EWR (₹72k–₹1.18L RT)",
-      "nextMoves": [
-        "Verify official link and check if it warrants a client alert or Reel breakdown.",
-        "Save lead only if it unlocks direct meetings, travel, or client revenue."
-      ],
-      "outreach": null,
-      "priority": {
-        "rank": 5,
-        "rankKey": "watchlist",
-        "rankLabel": "Watchlist",
-        "rankName": "Ad Tech & Global Watchlist",
-        "score": 50,
-        "reasons": [
-          "Core HandiAds performance marketing & ad-tech fit",
-          "AI positioning for HandiAds",
-          "Registration or applications open",
-          "Curated Calendar",
-          "Happening in 53 days — actionable window"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Watchlist"
-      },
-      "travelPlan": {
-        "venue": "Broward County Convention Center",
-        "nights": 4,
-        "isVirtual": false,
-        "isLocal": false,
-        "coverage": {
-          "flight": "self-funded",
-          "hotel": "self-funded",
-          "pass": "self-funded",
-          "meals": "unknown"
-        },
-        "amdFlight": {
-          "duration": "18h–22h (1-stop)",
-          "stops": "1-stop",
-          "costRange": "₹80k–₹1.28L",
-          "minInr": 80000,
-          "maxInr": 128000
-        },
-        "bomFlight": {
-          "duration": "15h 40m direct to JFK/EWR",
-          "stops": "Direct",
-          "costRange": "₹72k–₹1.18L",
-          "minInr": 72000,
-          "maxInr": 118000
-        },
-        "hotelNearVenue": {
-          "area": "Near Convention Center / Midtown (3★)",
-          "perNightRange": "₹16.5k–₹27k",
-          "nights": 4,
-          "totalRange": "₹66k–₹1.08L",
-          "minNightInr": 16500,
-          "maxNightInr": 27000
-        },
-        "ticketPriceNote": "~$2,999 pass",
-        "applyUrl": "https://www.itexpo.com/east/registration.aspx",
-        "applyLabel": "Tickets & Register",
-        "flightStatus": "AMD: 18h–22h (1-stop) (₹80k–₹1.28L RT) · BOM: 15h 40m direct to JFK/EWR (₹72k–₹1.18L RT)",
-        "hotelStatus": "Min 3★ near Broward County Convention Center: ₹16.5k–₹27k/night (~₹66k–₹1.08L for 4n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$2,999 pass) not covered by organiser).",
-        "estimatedOutOfPocketRange": "₹1.46L–₹2.36L",
-        "estimatedOutOfPocketMinInr": 146000,
-        "estimatedOutOfPocketMaxInr": 236000
       }
     }
   ]
