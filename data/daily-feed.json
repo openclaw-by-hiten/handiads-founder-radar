@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:29:03.522Z",
+  "generatedAt": "2026-12-21T00:54:35.006Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
@@ -11,12 +11,12 @@
     "officialPages": 8,
     "trustedRssFeeds": 13,
     "googleBackupFeeds": 4,
-    "fetchedSignals": 544,
-    "uniqueSignals": 532,
-    "recentSignals": 395,
-    "candidatePagesQueued": 209,
-    "candidatePagesVerified": 200,
-    "rankedSignals": 104,
+    "fetchedSignals": 549,
+    "uniqueSignals": 537,
+    "recentSignals": 400,
+    "candidatePagesQueued": 215,
+    "candidatePagesVerified": 206,
+    "rankedSignals": 109,
     "finalItems": 22,
     "protocolsUsed": {
       "Official Page Schema": 9,
@@ -42,7 +42,7 @@
     },
     "rank2": {
       "name": "Near India (Low Travel Cost)",
-      "available": 32,
+      "available": 36,
       "published": 6,
       "topScores": [
         100,
@@ -78,7 +78,7 @@
     },
     "rank5": {
       "name": "Ad Tech & Global Watchlist",
-      "available": 38,
+      "available": 39,
       "published": 1,
       "topScores": [
         50,
@@ -318,27 +318,27 @@
     {
       "name": "Luma Bengaluru",
       "type": "luma",
-      "fetched": 9,
-      "candidates": 9,
-      "verified": 9,
+      "fetched": 12,
+      "candidates": 12,
+      "verified": 12,
       "final": 0,
       "error": ""
     },
     {
       "name": "Luma Mumbai",
       "type": "luma",
-      "fetched": 1,
-      "candidates": 1,
-      "verified": 1,
+      "fetched": 0,
+      "candidates": 0,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
     {
       "name": "Luma Dubai",
       "type": "luma",
-      "fetched": 1,
-      "candidates": 1,
-      "verified": 1,
+      "fetched": 4,
+      "candidates": 4,
+      "verified": 4,
       "final": 0,
       "error": ""
     },
@@ -481,8 +481,8 @@
       "name": "Salesforce News",
       "type": "rss",
       "fetched": 10,
-      "candidates": 5,
-      "verified": 5,
+      "candidates": 6,
+      "verified": 6,
       "final": 0,
       "error": ""
     },
@@ -1293,7 +1293,7 @@
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit",
-          "Happening in 42 days — actionable window"
+          "Happening in 41 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1457,7 +1457,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 66 days — actionable window"
+          "Happening in 65 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2112,7 +2112,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 92 days — actionable window"
+          "Happening in 91 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2622,7 +2622,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 85 days — actionable window"
+          "Happening in 84 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2960,7 +2960,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Curated Calendar",
-          "Happening in 45 days — actionable window"
+          "Happening in 44 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
