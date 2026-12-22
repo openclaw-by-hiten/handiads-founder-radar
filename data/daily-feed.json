@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:54:35.006Z",
+  "generatedAt": "2026-12-22T03:00:10.060Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
@@ -14,13 +14,12 @@
     "fetchedSignals": 549,
     "uniqueSignals": 537,
     "recentSignals": 400,
-    "candidatePagesQueued": 215,
+    "candidatePagesQueued": 214,
     "candidatePagesVerified": 206,
-    "rankedSignals": 109,
-    "finalItems": 22,
+    "rankedSignals": 108,
+    "finalItems": 21,
     "protocolsUsed": {
       "Official Page Schema": 9,
-      "Google News RSS": 1,
       "JSON-LD Event": 3,
       "Web Scan": 1,
       "Curated Calendar": 2,
@@ -32,12 +31,11 @@
   "rankBreakdown": {
     "rank1": {
       "name": "Sponsored Trips (Hotel & Flight)",
-      "available": 3,
-      "published": 3,
+      "available": 2,
+      "published": 2,
       "topScores": [
         94,
-        78,
-        74
+        78
       ]
     },
     "rank2": {
@@ -66,26 +64,26 @@
     },
     "rank4": {
       "name": "Funded Startups (Pitch Leads)",
-      "available": 10,
+      "available": 11,
       "published": 6,
       "topScores": [
-        97,
-        87,
         83,
-        69,
-        67
+        83,
+        79,
+        77,
+        77
       ]
     },
     "rank5": {
       "name": "Ad Tech & Global Watchlist",
-      "available": 39,
+      "available": 38,
       "published": 1,
       "topScores": [
         50,
         42,
-        40,
         38,
-        38
+        38,
+        34
       ]
     }
   },
@@ -336,18 +334,18 @@
     {
       "name": "Luma Dubai",
       "type": "luma",
-      "fetched": 4,
-      "candidates": 4,
-      "verified": 4,
+      "fetched": 3,
+      "candidates": 3,
+      "verified": 3,
       "final": 0,
       "error": ""
     },
     {
       "name": "Luma Singapore",
       "type": "luma",
-      "fetched": 7,
-      "candidates": 7,
-      "verified": 7,
+      "fetched": 8,
+      "candidates": 8,
+      "verified": 8,
       "final": 0,
       "error": ""
     },
@@ -427,8 +425,8 @@
       "name": "Google India Blog",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
-      "verified": 4,
+      "candidates": 5,
+      "verified": 5,
       "final": 0,
       "error": ""
     },
@@ -490,22 +488,13 @@
       "name": "OpenAI News",
       "type": "rss",
       "fetched": 20,
-      "candidates": 12,
-      "verified": 12,
+      "candidates": 10,
+      "verified": 10,
       "final": 0,
       "error": ""
     },
     {
       "name": "Inc42 India",
-      "type": "rss",
-      "fetched": 20,
-      "candidates": 1,
-      "verified": 1,
-      "final": 1,
-      "error": ""
-    },
-    {
-      "name": "Entrackr India",
       "type": "rss",
       "fetched": 20,
       "candidates": 4,
@@ -514,10 +503,19 @@
       "error": ""
     },
     {
+      "name": "Entrackr India",
+      "type": "rss",
+      "fetched": 20,
+      "candidates": 2,
+      "verified": 2,
+      "final": 2,
+      "error": ""
+    },
+    {
       "name": "YourStory India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -528,7 +526,7 @@
       "fetched": 20,
       "candidates": 5,
       "verified": 5,
-      "final": 2,
+      "final": 1,
       "error": ""
     },
     {
@@ -544,9 +542,9 @@
       "name": "Google News · Hosted Buyer & Business Delegations",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
-      "final": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 0,
       "error": ""
     },
     {
@@ -562,8 +560,8 @@
       "name": "Google News · Gujarat Business & Startup Expos",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 0,
-      "verified": 0,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -885,128 +883,6 @@
       }
     },
     {
-      "title": "Indian Business Delegation Visits Romania to Strengthen Trade and Investment Ties",
-      "summary": "Indian Business Delegation Visits Romania to Strengthen Trade and Investment Ties The Indian Panorama",
-      "source": "Google News · Hosted Buyer & Business Delegations",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmR3d1Y4NGlpdk1TSmVZTnk1ZFZpN1IySm5SdF9SVnBYa2hNM003Z2RfakoteDh4M2kwQlhZY0J4aVpmNGxXcVgxcFI2VFlPYjlBN1BFaTBXTTFGaVdqaS1iLUdjVGJSWXdTOVpUbWluRDZQTHZqTHBuZ19xTTBDNmF0S1MwOFd3bHVScV9XRUpvNFkxN0JOSUdQM1d0S0FsUnRyN3Z0MDlBUEJZTHdKbkdGNko1M25z?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "date": "Sun, 13 Dec 2026 14:36:16 GMT",
-      "location": "India",
-      "defaultLocation": "India",
-      "sourceType": "Aggregator Backup",
-      "discovery": "rss",
-      "extractionMethod": "Google News RSS",
-      "linkIsWrapper": true,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "indian-business-delegation-visits-romania-to-strengthen-trade-and-investment-tie",
-      "tags": [
-        "sponsored",
-        "founder"
-      ],
-      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Est. ₹18k–₹31.5k (AMD · 3n)",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-          "Venue: City Exhibition Centre (India).",
-          "India"
-        ],
-        "whyHandiAds": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay."
-      },
-      "why": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay.",
-      "cost": "AMD: 1h 45m–2h 30m direct (₹7.5k–₹13.5k RT) · BOM: 1h 30m–2h direct (₹6.5k–₹12k RT)",
-      "nextMoves": [
-        "Verify exact covered costs (flight, hotel stay, meals, visa letter) on the official page.",
-        "Note the application deadline and prepare the HandiAds founder bio + 1-page deck.",
-        "Apply early — funded cohorts review rolling submissions."
-      ],
-      "outreach": null,
-      "priority": {
-        "rank": 1,
-        "rankKey": "sponsored",
-        "rankLabel": "Rank 1",
-        "rankName": "Sponsored Trips (Hotel & Flight)",
-        "score": 74,
-        "reasons": [
-          "Fully covered trip/program (business delegation)",
-          "India · Low-cost domestic",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "full",
-            "evidence": [
-              "business delegation"
-            ]
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 1"
-      },
-      "travelPlan": {
-        "venue": "City Exhibition Centre",
-        "nights": 3,
-        "isVirtual": false,
-        "isLocal": false,
-        "coverage": {
-          "flight": "self-funded",
-          "hotel": "self-funded",
-          "pass": "self-funded",
-          "meals": "unknown"
-        },
-        "amdFlight": {
-          "duration": "1h 45m–2h 30m direct",
-          "stops": "Direct",
-          "costRange": "₹7.5k–₹13.5k",
-          "minInr": 7500,
-          "maxInr": 13500
-        },
-        "bomFlight": {
-          "duration": "1h 30m–2h direct",
-          "stops": "Direct",
-          "costRange": "₹6.5k–₹12k",
-          "minInr": 6500,
-          "maxInr": 12000
-        },
-        "hotelNearVenue": {
-          "area": "Business District near venue (3★)",
-          "perNightRange": "₹3.5k–₹6k",
-          "nights": 3,
-          "totalRange": "₹10.5k–₹18k",
-          "minNightInr": 3500,
-          "maxNightInr": 6000
-        },
-        "ticketPriceNote": "",
-        "applyUrl": "",
-        "applyLabel": "",
-        "flightStatus": "AMD: 1h 45m–2h 30m direct (₹7.5k–₹13.5k RT) · BOM: 1h 30m–2h direct (₹6.5k–₹12k RT)",
-        "hotelStatus": "Min 3★ near City Exhibition Centre: ₹3.5k–₹6k/night (~₹10.5k–₹18k for 3n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-        "estimatedOutOfPocketRange": "₹18k–₹31.5k",
-        "estimatedOutOfPocketMinInr": 18000,
-        "estimatedOutOfPocketMaxInr": 31500
-      }
-    },
-    {
       "title": "Seamless Digital Commerce ME 2027",
       "summary": "Seamless Digital Commerce unites digital marketing, retail, e-commerce, and the payments industries. Meet merchants, enterprises, and SMEs, network with attendees, learn at our conference, and explore cutting-edge solutions from top providers shaping",
       "source": "Seamless Middle East",
@@ -1293,7 +1169,7 @@
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit",
-          "Happening in 41 days — actionable window"
+          "Happening in 40 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1390,7 +1266,7 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$944 pass) not covered by organiser).",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,117 pass) not covered by organiser).",
       "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
@@ -1401,7 +1277,7 @@
         ],
         "scale": "",
         "bullets": [
-          "Self-funded (flights, hotel stay, ticket (~$944 pass) not covered by organiser).",
+          "Self-funded (flights, hotel stay, ticket (~$1,117 pass) not covered by organiser).",
           "Venue: Dubai World Trade Centre (DWTC) (Dubai, UAE).",
           "24 Feb – 25 Feb, 2027 · Dubai, UAE"
         ],
@@ -1457,7 +1333,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 65 days — actionable window"
+          "Happening in 64 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1515,12 +1391,12 @@
           "minNightInr": 7500,
           "maxNightInr": 13000
         },
-        "ticketPriceNote": "~$944 pass",
+        "ticketPriceNote": "~$1,117 pass",
         "applyUrl": "",
         "applyLabel": "",
         "flightStatus": "AMD: 3h 20m direct (₹18k–₹30k RT) · BOM: 3h 10m direct (₹17k–₹28k RT)",
         "hotelStatus": "Min 3★ near Dubai World Trade Centre (DWTC): ₹7.5k–₹13k/night (~₹30k–₹52k for 4n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$944 pass) not covered by organiser).",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,117 pass) not covered by organiser).",
         "estimatedOutOfPocketRange": "₹48k–₹82k",
         "estimatedOutOfPocketMinInr": 48000,
         "estimatedOutOfPocketMaxInr": 82000
@@ -2112,7 +1988,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 91 days — actionable window"
+          "Happening in 90 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2622,7 +2498,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 84 days — actionable window"
+          "Happening in 83 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2960,7 +2836,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Curated Calendar",
-          "Happening in 44 days — actionable window"
+          "Happening in 43 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -3039,11 +2915,11 @@
       }
     },
     {
-      "title": "L Catterton leads Rs 330 Cr Series C round in supply chain startup Prozo",
-      "summary": "The company will use the fresh capital to support its expansion and strengthen its integrated fulfilment solutions amid rising demand from consumer brands and retailers.",
-      "source": "Entrackr India",
-      "sourceUrl": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489",
-      "date": "Fri, 18 Dec 2026 10:58:09 +0530",
+      "title": "Yu Foods Raises $7 Mn From Capitar Ventures",
+      "summary": "Yu Foods sells ready-to-eat meal bowls, including pasta, noodles and other convenience food products",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/",
+      "date": "Mon, 21 Dec 2026 09:35:43 +0000",
       "location": "India",
       "defaultLocation": "India",
       "sourceType": "Trusted India",
@@ -3052,7 +2928,7 @@
       "linkIsWrapper": false,
       "eventStart": "",
       "eventEnd": "",
-      "id": "l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-entrack",
+      "id": "yu-foods-raises-7-mn-from-capitar-ventures-inc42-india",
       "tags": [
         "ads",
         "founder",
@@ -3066,54 +2942,54 @@
         "leaders": [],
         "scale": "",
         "bullets": [
-          "Closed Rs 330 Cr (Series C) — Prozo.",
-          "Gurugram-based supply chain and logistics startup Prozo has raised Rs 330 crore ($35.8 million) in its Series C funding round led by global consumer-focused investment firm L Catterton."
+          "Closed $7 Mn — Yu Foods.",
+          "It closes with an in-person convocation and investor pitching."
         ],
         "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
       },
       "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
       "cost": "Remote pitch · India timezone",
       "nextMoves": [
-        "Open Prozo's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Open Yu Foods's Meta Ad Library & Google Ads Transparency Center links below.",
         "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
         "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
       ],
       "outreach": {
-        "company": "Prozo",
+        "company": "Yu Foods",
         "people": [],
         "channels": [
           {
             "label": "Official Website",
-            "url": "https://prozo.com",
+            "url": "https://yufoods.com",
             "kind": "official"
           },
           {
             "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=prozo.com",
+            "url": "https://adstransparency.google.com/?region=IN&domain=yufoods.com",
             "kind": "audit"
           },
           {
             "label": "Company LinkedIn",
-            "url": "https://www.linkedin.com/company/prozo",
+            "url": "https://www.linkedin.com/company/yufoodlabs",
             "kind": "linkedin"
           },
           {
             "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Prozo%20founder%20CEO",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Yu%20Foods%20founder%20CEO",
             "kind": "linkedin"
           },
           {
             "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Prozo%20head%20of%20marketing%20growth%20performance",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Yu%20Foods%20head%20of%20marketing%20growth%20performance",
             "kind": "linkedin"
           },
           {
             "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Prozo",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Yu%20Foods",
             "kind": "audit"
           }
         ],
-        "pitchAngle": "Prozo just closed a $37.9M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "pitchAngle": "Yu Foods just closed a $7M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
         "indiaBased": true
       },
       "priority": {
@@ -3121,14 +2997,13 @@
         "rankKey": "funding-outreach",
         "rankLabel": "Rank 4",
         "rankName": "Funded Startups (Pitch Leads)",
-        "score": 97,
+        "score": 83,
         "reasons": [
-          "Raised ~$38M — strong paid-growth budget",
+          "Raised ~$7M — ready to scale acquisition",
           "India-based — same timezone & easy pitch",
           "Paid-acquisition category fit",
-          "Target company: Prozo",
+          "Target company: Yu Foods",
           "Core HandiAds performance marketing & ad-tech fit",
-          "Major MNC / flagship ecosystem",
           "Trusted publication"
         ],
         "signals": {
@@ -3149,170 +3024,9 @@
           },
           "funding": {
             "isLead": true,
-            "company": "Prozo",
-            "amountUsd": 37931034.48275862,
-            "amountDisplay": "Rs 330 Cr",
-            "series": "C",
-            "investors": [],
-            "indiaBased": true
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "Prozo",
-        "website": "https://prozo.com",
-        "websiteConfidence": 75,
-        "description": "Store, pack and ship with one partner. Pan-India warehousing plus 30+ courier partners for D2C brands. Trusted by 150+ brands. Get a free quote.",
-        "city": "Gurugram",
-        "people": [],
-        "emails": [
-          "sales@prozo.com"
-        ],
-        "linkedInCompanyUrl": "https://www.linkedin.com/company/prozo",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Prozo",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=prozo.com",
-        "sources": [
-          "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489",
-          "https://prozo.com"
-        ],
-        "notes": [
-          "No team names on site — use LinkedIn links."
-        ],
-        "corroboration": 8,
-        "conversationOpener": "Hi Prozo — congrats on the $37.9M round (Gurugram). Saw how you position it: \"Store, pack and ship with one partner. Pan-India warehousing plus 30+ courier partners for D2C brands. Trusted by 150+…\". I ran a quick check on Prozo paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
-      "summary": "The company will use the fresh capital to develop new parametric insurance products, strengthen its climate-risk intelligence capabilities and expand its business through partnerships with insurers, lenders, state governments, employers and CSR organisations.",
-      "source": "Entrackr India",
-      "sourceUrl": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659",
-      "date": "Thu, 17 Dec 2026 16:49:16 +0530",
-      "location": "Hyderabad, India",
-      "defaultLocation": "India",
-      "sourceType": "Trusted India",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "plutas-ai-raises-rs-12-5-cr-in-seed-round-led-by-next-bharat-ventures-entrackr-i",
-      "tags": [
-        "ai",
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · India timezone",
-        "leaders": [
-          "CEO"
-        ],
-        "scale": "",
-        "bullets": [
-          "Closed Rs 12.5 Cr — Plutas.ai.",
-          "Hyderabad-based climate-risk intelligence and insurance technology startup Plutas.ai has raised Rs 12.5 crore in a seed funding round led by Next Bharat Ventures (NBV)."
-        ],
-        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · India timezone",
-      "nextMoves": [
-        "Open Plutas.ai's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "Plutas.ai",
-        "people": [
-          {
-            "name": "Anupam Shrey",
-            "role": "Founder",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Anupam%20Shrey%20Plutas.ai"
-          },
-          {
-            "name": "Vipul Nath Jindal",
-            "role": "Founder",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Vipul%20Nath%20Jindal%20Plutas.ai"
-          }
-        ],
-        "channels": [
-          {
-            "label": "LinkedIn: Anupam Shrey",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Anupam%20Shrey%20Plutas.ai",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Plutas.ai%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Plutas.ai",
-            "kind": "audit"
-          },
-          {
-            "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22Plutas.ai%22%20official%20website%20contact",
-            "kind": "search"
-          }
-        ],
-        "pitchAngle": "Plutas.ai just closed a $1.4M round (Hyderabad, India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": true
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 87,
-        "reasons": [
-          "Raised ~$1.4M",
-          "India-based — same timezone & easy pitch",
-          "Paid-acquisition category fit",
-          "Target company: Plutas.ai",
-          "Executive leaders (ceo)",
-          "AI positioning for HandiAds",
-          "Major MNC / flagship ecosystem",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "executive-role",
-            "names": [],
-            "roles": [
-              "ceo",
-              "founder and ceo"
-            ],
-            "brands": [
-              "google",
-              "facebook"
-            ],
-            "evidence": [
-              "ceo",
-              "founder and ceo",
-              "google",
-              "facebook"
-            ]
-          },
-          "funding": {
-            "isLead": true,
-            "company": "Plutas.ai",
-            "amountUsd": 1436781.6091954024,
-            "amountDisplay": "Rs 12.5 Cr",
+            "company": "Yu Foods",
+            "amountUsd": 7000000,
+            "amountDisplay": "$7 Mn",
             "series": "",
             "investors": [],
             "indiaBased": true
@@ -3322,23 +3036,26 @@
         "label": "Rank 4"
       },
       "dossier": {
-        "company": "Plutas.ai",
-        "website": "",
-        "websiteConfidence": 0,
+        "company": "Yu Foods",
+        "website": "https://yufoods.com",
+        "websiteConfidence": 75,
         "description": "",
         "city": "",
         "people": [],
         "emails": [],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Plutas.ai",
-        "googleAdsUrl": "",
+        "linkedInCompanyUrl": "https://www.linkedin.com/company/yufoodlabs",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Yu%20Foods",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=yufoods.com",
         "sources": [
-          "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659"
+          "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/",
+          "https://yufoods.com"
         ],
         "notes": [
-          "Company website not auto-confirmed — use the search links below."
+          "No team names on site — use LinkedIn links.",
+          "No public email listed on site."
         ],
-        "conversationOpener": "Hi Plutas.ai — congrats on the $1.4M round. I ran a quick check on Plutas.ai paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+        "corroboration": 5,
+        "conversationOpener": "Hi Yu Foods — congrats on the $7M round. I ran a quick check on Yu Foods paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -3487,6 +3204,294 @@
         ],
         "corroboration": 0,
         "conversationOpener": "Hi PhysicsWallah — congrats on the $6.9M round. Saw how you position it: \"Free Class 9 to 12 study material: Physics, Chemistry, Biology and Maths notes with answered practice, NCERT solutions…\". I ran a quick check on PhysicsWallah paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Pet care brand Nootie raises Rs 11.3 Cr led by Kairon Capital",
+      "summary": "The proceeds will be used to accelerate product innovation, expand its portfolio and strengthen omnichannel distribution as the company scales its presence in India’s pet",
+      "source": "Entrackr India",
+      "sourceUrl": "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691",
+      "date": "Mon, 21 Dec 2026 09:16:35 +0530",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "pet-care-brand-nootie-raises-rs-11-3-cr-led-by-kairon-capital-entrackr-india",
+      "tags": [
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [
+          "CEO"
+        ],
+        "scale": "",
+        "bullets": [
+          "Closed Rs 11.3 Cr — Nootie.",
+          "Nootie, the homegrown pet care brand from Pet Point India, which also operates the retail chain The Pet Point, has raised Rs 11.3 crore in a funding round led by Kairon Capital."
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open Nootie's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "Nootie",
+        "people": [],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://nootie.com",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=IN&domain=nootie.com",
+            "kind": "audit"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Nootie%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Nootie%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Nootie",
+            "kind": "audit"
+          },
+          {
+            "label": "Company & Press Contact",
+            "url": "https://www.google.com/search?q=%22Nootie%22%20official%20website%20contact",
+            "kind": "search"
+          }
+        ],
+        "pitchAngle": "Nootie just closed a $1.3M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 79,
+        "reasons": [
+          "Raised ~$1.3M",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: Nootie",
+          "Executive leaders (ceo)",
+          "Major MNC / flagship ecosystem",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "executive-role",
+            "names": [],
+            "roles": [
+              "ceo"
+            ],
+            "brands": [
+              "google",
+              "facebook"
+            ],
+            "evidence": [
+              "ceo",
+              "google",
+              "facebook"
+            ]
+          },
+          "funding": {
+            "isLead": true,
+            "company": "Nootie",
+            "amountUsd": 1298850.5747126436,
+            "amountDisplay": "Rs 11.3 Cr",
+            "series": "",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "Nootie",
+        "website": "https://nootie.com",
+        "websiteConfidence": 75,
+        "description": "",
+        "city": "",
+        "people": [],
+        "emails": [],
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Nootie",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=nootie.com",
+        "sources": [
+          "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691",
+          "https://nootie.com",
+          "https://nootie.com/about",
+          "https://nootie.com/contact"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links.",
+          "No public email listed on site."
+        ],
+        "corroboration": 2,
+        "conversationOpener": "Hi Nootie — congrats on the $1.3M round. I ran a quick check on Nootie paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "House Of Brands Kharesiya Raises ₹20 Cr From FAAD, Nandan Capital",
+      "summary": "The funding will support product and distribution expansion after years of financing growth through internal cash flows",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/",
+      "date": "Mon, 21 Dec 2026 10:15:47 +0000",
+      "location": "New Delhi, India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "house-of-brands-kharesiya-raises-20-cr-from-faad-nandan-capital-inc42-india",
+      "tags": [
+        "ads",
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed ₹20 Cr — House Of Brands Kharesiya.",
+          "It closes with an in-person convocation and investor pitching."
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open House Of Brands Kharesiya's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "House Of Brands Kharesiya",
+        "people": [],
+        "channels": [
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=House%20Of%20Brands%20Kharesiya%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=House%20Of%20Brands%20Kharesiya%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=House%20Of%20Brands%20Kharesiya",
+            "kind": "audit"
+          },
+          {
+            "label": "Company & Press Contact",
+            "url": "https://www.google.com/search?q=%22House%20Of%20Brands%20Kharesiya%22%20official%20website%20contact",
+            "kind": "search"
+          }
+        ],
+        "pitchAngle": "House Of Brands Kharesiya just closed a $2.3M round (New Delhi, India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 77,
+        "reasons": [
+          "Raised ~$2.3M",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: House Of Brands Kharesiya",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "House Of Brands Kharesiya",
+            "amountUsd": 2298850.574712644,
+            "amountDisplay": "₹20 Cr",
+            "series": "",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "House Of Brands Kharesiya",
+        "website": "",
+        "websiteConfidence": 0,
+        "description": "",
+        "city": "",
+        "people": [],
+        "emails": [],
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=House%20Of%20Brands%20Kharesiya",
+        "googleAdsUrl": "",
+        "sources": [
+          "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/"
+        ],
+        "notes": [
+          "Company website not auto-confirmed — use the search links below."
+        ],
+        "conversationOpener": "Hi House Of Brands Kharesiya — congrats on the $2.3M round. I ran a quick check on House Of Brands Kharesiya paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -3866,147 +3871,6 @@
         "notes": [],
         "corroboration": null,
         "conversationOpener": "Hi Will — congrats on the $41M round backed by amazon. Saw how you position it: \"Hercules builds the custom software your business runs on. Describe it in plain words, and Hercules builds it without a…\". I ran a quick check on Hercules paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "source": "TechCrunch Startups",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "date": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "location": "Global",
-      "defaultLocation": "",
-      "sourceType": "Trusted Tech",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "id": "freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools-techcrunch-startups",
-      "tags": [
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · International brand",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed $15M — Freebuff.",
-          "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
-        ],
-        "whyHandiAds": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · International brand",
-      "nextMoves": [
-        "Open Freebuff's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "Freebuff",
-        "people": [],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://freebuff.com",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=anywhere&domain=freebuff.com",
-            "kind": "audit"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Freebuff%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Freebuff%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Freebuff",
-            "kind": "audit"
-          },
-          {
-            "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22Freebuff%22%20official%20website%20contact",
-            "kind": "search"
-          }
-        ],
-        "pitchAngle": "Freebuff just closed a $15M round. Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": false
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 59,
-        "reasons": [
-          "Raised ~$15M — strong paid-growth budget",
-          "Paid-acquisition category fit",
-          "Target company: Freebuff",
-          "Major MNC / flagship ecosystem",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "Freebuff",
-            "amountUsd": 15000000,
-            "amountDisplay": "$15M",
-            "series": "",
-            "investors": [],
-            "indiaBased": false
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "Freebuff",
-        "website": "https://freebuff.com",
-        "websiteConfidence": 100,
-        "description": "One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on any device.",
-        "city": "",
-        "people": [],
-        "emails": [
-          "team@freebuff.com"
-        ],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Freebuff",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=anywhere&domain=freebuff.com",
-        "sources": [
-          "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-          "https://freebuff.com",
-          "https://freebuff.com/contact"
-        ],
-        "notes": [
-          "No team names on site — use LinkedIn links."
-        ],
-        "corroboration": null,
-        "conversationOpener": "Hi Freebuff — congrats on the $15M round. Saw how you position it: \"One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on…\". I ran a quick check on Freebuff paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
