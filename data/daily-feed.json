@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:00:10.060Z",
+  "generatedAt": "2026-12-23T01:57:22.970Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
@@ -11,12 +11,12 @@
     "officialPages": 8,
     "trustedRssFeeds": 13,
     "googleBackupFeeds": 4,
-    "fetchedSignals": 549,
-    "uniqueSignals": 537,
-    "recentSignals": 400,
-    "candidatePagesQueued": 214,
-    "candidatePagesVerified": 206,
-    "rankedSignals": 108,
+    "fetchedSignals": 548,
+    "uniqueSignals": 534,
+    "recentSignals": 398,
+    "candidatePagesQueued": 216,
+    "candidatePagesVerified": 204,
+    "rankedSignals": 111,
     "finalItems": 21,
     "protocolsUsed": {
       "Official Page Schema": 9,
@@ -40,7 +40,7 @@
     },
     "rank2": {
       "name": "Near India (Low Travel Cost)",
-      "available": 36,
+      "available": 37,
       "published": 6,
       "topScores": [
         100,
@@ -64,19 +64,19 @@
     },
     "rank4": {
       "name": "Funded Startups (Pitch Leads)",
-      "available": 11,
+      "available": 12,
       "published": 6,
       "topScores": [
-        83,
-        83,
-        79,
-        77,
-        77
+        89,
+        89,
+        89,
+        89,
+        81
       ]
     },
     "rank5": {
       "name": "Ad Tech & Global Watchlist",
-      "available": 38,
+      "available": 39,
       "published": 1,
       "topScores": [
         50,
@@ -316,9 +316,9 @@
     {
       "name": "Luma Bengaluru",
       "type": "luma",
-      "fetched": 12,
-      "candidates": 12,
-      "verified": 12,
+      "fetched": 11,
+      "candidates": 11,
+      "verified": 11,
       "final": 0,
       "error": ""
     },
@@ -425,8 +425,8 @@
       "name": "Google India Blog",
       "type": "rss",
       "fetched": 20,
-      "candidates": 5,
-      "verified": 5,
+      "candidates": 6,
+      "verified": 6,
       "final": 0,
       "error": ""
     },
@@ -461,8 +461,8 @@
       "name": "Microsoft Official Blog",
       "type": "rss",
       "fetched": 10,
-      "candidates": 1,
-      "verified": 1,
+      "candidates": 0,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -488,8 +488,8 @@
       "name": "OpenAI News",
       "type": "rss",
       "fetched": 20,
-      "candidates": 10,
-      "verified": 10,
+      "candidates": 8,
+      "verified": 8,
       "final": 0,
       "error": ""
     },
@@ -506,16 +506,16 @@
       "name": "Entrackr India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
-      "final": 2,
+      "candidates": 3,
+      "verified": 3,
+      "final": 1,
       "error": ""
     },
     {
       "name": "YourStory India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 4,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -526,7 +526,7 @@
       "fetched": 20,
       "candidates": 5,
       "verified": 5,
-      "final": 1,
+      "final": 2,
       "error": ""
     },
     {
@@ -551,8 +551,8 @@
       "name": "Google News · AdTech & Performance Marketing Summits",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 1,
-      "verified": 1,
+      "candidates": 2,
+      "verified": 2,
       "final": 0,
       "error": ""
     },
@@ -569,8 +569,8 @@
       "name": "Google News · MNC VIPs & Heads of State Summits",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -1169,7 +1169,7 @@
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit",
-          "Happening in 40 days — actionable window"
+          "Happening in 39 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1333,7 +1333,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 64 days — actionable window"
+          "Happening in 63 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1988,7 +1988,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 90 days — actionable window"
+          "Happening in 89 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2498,7 +2498,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 83 days — actionable window"
+          "Happening in 82 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2836,7 +2836,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Curated Calendar",
-          "Happening in 43 days — actionable window"
+          "Happening in 42 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2915,11 +2915,11 @@
       }
     },
     {
-      "title": "Yu Foods Raises $7 Mn From Capitar Ventures",
-      "summary": "Yu Foods sells ready-to-eat meal bowls, including pasta, noodles and other convenience food products",
+      "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
+      "summary": "HOCCO has secured ₹460 Cr from global investment giant Sofina to expand its manufacturing capacity and geographical footprint across India",
       "source": "Inc42 India",
-      "sourceUrl": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/",
-      "date": "Mon, 21 Dec 2026 09:35:43 +0000",
+      "sourceUrl": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
+      "date": "Wed, 23 Dec 2026 00:30:28 +0000",
       "location": "India",
       "defaultLocation": "India",
       "sourceType": "Trusted India",
@@ -2928,7 +2928,7 @@
       "linkIsWrapper": false,
       "eventStart": "",
       "eventEnd": "",
-      "id": "yu-foods-raises-7-mn-from-capitar-ventures-inc42-india",
+      "id": "ice-cream-brand-hocco-bags-460-cr-to-expand-pan-india-inc42-india",
       "tags": [
         "ads",
         "founder",
@@ -2942,7 +2942,7 @@
         "leaders": [],
         "scale": "",
         "bullets": [
-          "Closed $7 Mn — Yu Foods.",
+          "Closed ₹460 Cr — HOCCO.",
           "It closes with an in-person convocation and investor pitching."
         ],
         "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
@@ -2950,46 +2950,46 @@
       "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
       "cost": "Remote pitch · India timezone",
       "nextMoves": [
-        "Open Yu Foods's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Open HOCCO's Meta Ad Library & Google Ads Transparency Center links below.",
         "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
         "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
       ],
       "outreach": {
-        "company": "Yu Foods",
+        "company": "HOCCO",
         "people": [],
         "channels": [
           {
             "label": "Official Website",
-            "url": "https://yufoods.com",
+            "url": "https://hocco.com",
             "kind": "official"
           },
           {
             "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=yufoods.com",
+            "url": "https://adstransparency.google.com/?region=IN&domain=hocco.com",
             "kind": "audit"
           },
           {
             "label": "Company LinkedIn",
-            "url": "https://www.linkedin.com/company/yufoodlabs",
+            "url": "https://fr.linkedin.com/company/hocco-music-video-broadcast",
             "kind": "linkedin"
           },
           {
             "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Yu%20Foods%20founder%20CEO",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=HOCCO%20founder%20CEO",
             "kind": "linkedin"
           },
           {
             "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Yu%20Foods%20head%20of%20marketing%20growth%20performance",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=HOCCO%20head%20of%20marketing%20growth%20performance",
             "kind": "linkedin"
           },
           {
             "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Yu%20Foods",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=HOCCO",
             "kind": "audit"
           }
         ],
-        "pitchAngle": "Yu Foods just closed a $7M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "pitchAngle": "HOCCO just closed a $52.9M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
         "indiaBased": true
       },
       "priority": {
@@ -2997,12 +2997,12 @@
         "rankKey": "funding-outreach",
         "rankLabel": "Rank 4",
         "rankName": "Funded Startups (Pitch Leads)",
-        "score": 83,
+        "score": 89,
         "reasons": [
-          "Raised ~$7M — ready to scale acquisition",
+          "Raised ~$53M — strong paid-growth budget",
           "India-based — same timezone & easy pitch",
           "Paid-acquisition category fit",
-          "Target company: Yu Foods",
+          "Target company: HOCCO",
           "Core HandiAds performance marketing & ad-tech fit",
           "Trusted publication"
         ],
@@ -3024,9 +3024,9 @@
           },
           "funding": {
             "isLead": true,
-            "company": "Yu Foods",
-            "amountUsd": 7000000,
-            "amountDisplay": "$7 Mn",
+            "company": "HOCCO",
+            "amountUsd": 52873563.21839081,
+            "amountDisplay": "₹460 Cr",
             "series": "",
             "investors": [],
             "indiaBased": true
@@ -3036,174 +3036,331 @@
         "label": "Rank 4"
       },
       "dossier": {
-        "company": "Yu Foods",
-        "website": "https://yufoods.com",
-        "websiteConfidence": 75,
+        "company": "HOCCO",
+        "website": "https://hocco.com",
+        "websiteConfidence": 30,
         "description": "",
         "city": "",
         "people": [],
-        "emails": [],
-        "linkedInCompanyUrl": "https://www.linkedin.com/company/yufoodlabs",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Yu%20Foods",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=yufoods.com",
-        "sources": [
-          "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/",
-          "https://yufoods.com"
-        ],
-        "notes": [
-          "No team names on site — use LinkedIn links.",
-          "No public email listed on site."
-        ],
-        "corroboration": 5,
-        "conversationOpener": "Hi Yu Foods — congrats on the $7M round. I ran a quick check on Yu Foods paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr",
-      "summary": "PhysicsWallah will acquire up to 70% of College Vidya and 100% of TeamLease EdTech in phased deals worth ₹134 Cr upfront",
-      "source": "Inc42 India",
-      "sourceUrl": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
-      "date": "Sat, 19 Dec 2026 23:31:07 +0000",
-      "location": "India",
-      "defaultLocation": "India",
-      "sourceType": "Trusted India",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "update-physicswallah-picks-up-30-stake-in-college-vidya-for-60-cr-inc42-india",
-      "tags": [
-        "ads",
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · India timezone",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed ₹60 Cr — PhysicsWallah.",
-          "It closes with an in-person convocation and investor pitching."
-        ],
-        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · India timezone",
-      "nextMoves": [
-        "Open PhysicsWallah's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "PhysicsWallah",
-        "people": [],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://physicswallah.in",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=physicswallah.in",
-            "kind": "audit"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=PhysicsWallah%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=PhysicsWallah%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=PhysicsWallah",
-            "kind": "audit"
-          },
-          {
-            "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22PhysicsWallah%22%20official%20website%20contact",
-            "kind": "search"
-          }
-        ],
-        "pitchAngle": "PhysicsWallah just closed a $6.9M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": true
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 83,
-        "reasons": [
-          "Raised ~$6.9M — ready to scale acquisition",
-          "India-based — same timezone & easy pitch",
-          "Paid-acquisition category fit",
-          "Target company: PhysicsWallah",
-          "Core HandiAds performance marketing & ad-tech fit",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "PhysicsWallah",
-            "amountUsd": 6896551.724137931,
-            "amountDisplay": "₹60 Cr",
-            "series": "",
-            "investors": [],
-            "indiaBased": true
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "PhysicsWallah",
-        "website": "https://physicswallah.in",
-        "websiteConfidence": 30,
-        "description": "Free Class 9 to 12 study material: Physics, Chemistry, Biology and Maths notes with answered practice, NCERT solutions and English summaries.",
-        "city": "",
-        "people": [],
         "emails": [
-          "trendingsector1@gmail.com"
+          "cedric@hocco.com",
+          "christophe@hocco.com",
+          "audrey@hocco.com",
+          "abdel@hocco.com"
         ],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=PhysicsWallah",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=physicswallah.in",
+        "linkedInCompanyUrl": "https://fr.linkedin.com/company/hocco-music-video-broadcast",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=HOCCO",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=hocco.com",
         "sources": [
-          "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
-          "https://physicswallah.in",
-          "https://physicswallah.in/about",
-          "https://physicswallah.in/contact"
+          "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
+          "https://hocco.com",
+          "https://hocco.com/contact"
         ],
         "notes": [
           "No team names on site — use LinkedIn links.",
           "Name-only website match — verify company before emailing."
         ],
-        "corroboration": 0,
-        "conversationOpener": "Hi PhysicsWallah — congrats on the $6.9M round. Saw how you position it: \"Free Class 9 to 12 study material: Physics, Chemistry, Biology and Maths notes with answered practice, NCERT solutions…\". I ran a quick check on PhysicsWallah paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+        "corroboration": 1,
+        "conversationOpener": "Hi HOCCO — congrats on the $52.9M round. I ran a quick check on HOCCO paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing",
+      "summary": "Cleantech-focused non-banking finance company (NBFC) Metafin has raised ₹150 Cr ($16.2 Mn) in its Series B funding round led by Lightrock",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/",
+      "date": "Tue, 22 Dec 2026 11:27:01 +0000",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "metafin-nets-150-cr-from-lightrock-to-expand-rural-solar-financing-inc42-india",
+      "tags": [
+        "ads",
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed ₹150 Cr (Series B) — Metafin.",
+          "It closes with an in-person convocation and investor pitching."
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open Metafin's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "Metafin",
+        "people": [],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://metafin.in",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=IN&domain=metafin.in",
+            "kind": "audit"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Metafin%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Metafin%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Metafin",
+            "kind": "audit"
+          },
+          {
+            "label": "Company & Press Contact",
+            "url": "https://www.google.com/search?q=%22Metafin%22%20official%20website%20contact",
+            "kind": "search"
+          }
+        ],
+        "pitchAngle": "Metafin just closed a $17.2M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 89,
+        "reasons": [
+          "Raised ~$17M — strong paid-growth budget",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: Metafin",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "Metafin",
+            "amountUsd": 17241379.310344826,
+            "amountDisplay": "₹150 Cr",
+            "series": "B",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "Metafin",
+        "website": "https://metafin.in",
+        "websiteConfidence": 75,
+        "description": "Metafin - Empowering Rural Solar top of page Driving Sustainability. Transforming Lives. Every day, Metafin unites innovative financing with rural expertise to deliver affordable solar energy. Our commitment is to empower millions of micro-businesses and households, leveraging our network and exper",
+        "city": "Mumbai",
+        "people": [],
+        "emails": [
+          "solarfinance@metafin.in"
+        ],
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Metafin",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=metafin.in",
+        "sources": [
+          "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/",
+          "https://metafin.in"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links."
+        ],
+        "corroboration": 6,
+        "conversationOpener": "Hi Metafin — congrats on the $17.2M round (Mumbai). Saw how you position it: \"Metafin - Empowering Rural Solar top of page Driving Sustainability. Transforming Lives. Every day, Metafin unites…\". I ran a quick check on Metafin paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "[Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest",
+      "summary": "Traya is in talks to raise around ₹300 Cr from Verlinvest at a valuation of ₹2,500 Cr-₹3,000 Cr, with the funding amount yet to be finalised",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
+      "date": "Tue, 22 Dec 2026 06:42:21 +0000",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "update-exclusive-traya-raises-500-cr-from-verlinvest-inc42-india",
+      "tags": [
+        "ads",
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed ₹500 Cr — Traya.",
+          "It closes with an in-person convocation and investor pitching."
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open Traya's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "Traya",
+        "people": [],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://traya.com",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=IN&domain=traya.com",
+            "kind": "audit"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Traya%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Traya%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Traya",
+            "kind": "audit"
+          },
+          {
+            "label": "Company & Press Contact",
+            "url": "https://www.google.com/search?q=%22Traya%22%20official%20website%20contact",
+            "kind": "search"
+          }
+        ],
+        "pitchAngle": "Traya just closed a $57.5M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 89,
+        "reasons": [
+          "Raised ~$57M — strong paid-growth budget",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: Traya",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "Traya",
+            "amountUsd": 57471264.36781609,
+            "amountDisplay": "₹500 Cr",
+            "series": "",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "Traya",
+        "website": "https://traya.com",
+        "websiteConfidence": 30,
+        "description": "Wondering how to stop hair loss? At Traya Health, we use the approach of Ayurveda, Dermatology and Nutrition to provide experts Recommended hair fall solutions. Find the root cause of your hair loss now.",
+        "city": "Dubai",
+        "people": [],
+        "emails": [
+          "uaecustomercare@traya.health"
+        ],
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Traya",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=traya.com",
+        "sources": [
+          "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
+          "https://traya.com",
+          "https://traya.com/about",
+          "https://traya.com/about-us",
+          "https://traya.com/team",
+          "https://traya.com/our-team",
+          "https://traya.com/leadership",
+          "https://traya.com/contact",
+          "https://traya.com/contact-us",
+          "https://traya.com/company"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links.",
+          "Name-only website match — verify company before emailing."
+        ],
+        "corroboration": 1,
+        "conversationOpener": "Hi Traya — congrats on the $57.5M round (Dubai). Saw how you position it: \"Wondering how to stop hair loss? At Traya Health, we use the approach of Ayurveda, Dermatology and Nutrition to provide…\". I ran a quick check on Traya paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -3361,305 +3518,6 @@
         ],
         "corroboration": 2,
         "conversationOpener": "Hi Nootie — congrats on the $1.3M round. I ran a quick check on Nootie paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "House Of Brands Kharesiya Raises ₹20 Cr From FAAD, Nandan Capital",
-      "summary": "The funding will support product and distribution expansion after years of financing growth through internal cash flows",
-      "source": "Inc42 India",
-      "sourceUrl": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/",
-      "date": "Mon, 21 Dec 2026 10:15:47 +0000",
-      "location": "New Delhi, India",
-      "defaultLocation": "India",
-      "sourceType": "Trusted India",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "house-of-brands-kharesiya-raises-20-cr-from-faad-nandan-capital-inc42-india",
-      "tags": [
-        "ads",
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · India timezone",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed ₹20 Cr — House Of Brands Kharesiya.",
-          "It closes with an in-person convocation and investor pitching."
-        ],
-        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · India timezone",
-      "nextMoves": [
-        "Open House Of Brands Kharesiya's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "House Of Brands Kharesiya",
-        "people": [],
-        "channels": [
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=House%20Of%20Brands%20Kharesiya%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=House%20Of%20Brands%20Kharesiya%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=House%20Of%20Brands%20Kharesiya",
-            "kind": "audit"
-          },
-          {
-            "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22House%20Of%20Brands%20Kharesiya%22%20official%20website%20contact",
-            "kind": "search"
-          }
-        ],
-        "pitchAngle": "House Of Brands Kharesiya just closed a $2.3M round (New Delhi, India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": true
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 77,
-        "reasons": [
-          "Raised ~$2.3M",
-          "India-based — same timezone & easy pitch",
-          "Paid-acquisition category fit",
-          "Target company: House Of Brands Kharesiya",
-          "Core HandiAds performance marketing & ad-tech fit",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "House Of Brands Kharesiya",
-            "amountUsd": 2298850.574712644,
-            "amountDisplay": "₹20 Cr",
-            "series": "",
-            "investors": [],
-            "indiaBased": true
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "House Of Brands Kharesiya",
-        "website": "",
-        "websiteConfidence": 0,
-        "description": "",
-        "city": "",
-        "people": [],
-        "emails": [],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=House%20Of%20Brands%20Kharesiya",
-        "googleAdsUrl": "",
-        "sources": [
-          "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/"
-        ],
-        "notes": [
-          "Company website not auto-confirmed — use the search links below."
-        ],
-        "conversationOpener": "Hi House Of Brands Kharesiya — congrats on the $2.3M round. I ran a quick check on House Of Brands Kharesiya paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
-      "summary": "AI-powered wealthtech platform WealthQ has raised Rs 22 crore ($2.4 million) in its maiden funding round, led by Chiratae Ventures, with participation from Zeropearl VC.",
-      "source": "Entrackr India",
-      "sourceUrl": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
-      "date": "Fri, 18 Dec 2026 14:53:12 +0530",
-      "location": "India",
-      "defaultLocation": "India",
-      "sourceType": "Trusted India",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-entrack",
-      "tags": [
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · India timezone",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed Rs 22 Cr — WealthQ.",
-          "AI-powered wealthtech platform WealthQ has raised Rs 22 crore ($2.4 million) in its maiden funding round, led by Chiratae Ventures, with participation from Zeropearl VC."
-        ],
-        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · India timezone",
-      "nextMoves": [
-        "Open WealthQ's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "WealthQ",
-        "people": [
-          {
-            "name": "Anmol Shivam Chandak",
-            "role": "Co-Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Anmol%20Shivam%20Chandak%20WealthQ"
-          },
-          {
-            "name": "Guwahati Anmol Sinha",
-            "role": "Co-Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Guwahati%20Anmol%20Sinha%20WealthQ"
-          }
-        ],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://wealthq.ai",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=wealthq.ai",
-            "kind": "audit"
-          },
-          {
-            "label": "Company LinkedIn",
-            "url": "https://www.linkedin.com/company/wealthq",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=WealthQ%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=WealthQ%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=WealthQ",
-            "kind": "audit"
-          }
-        ],
-        "pitchAngle": "WealthQ just closed a $2.5M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": true
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 69,
-        "reasons": [
-          "Raised ~$2.5M",
-          "India-based — same timezone & easy pitch",
-          "Paid-acquisition category fit",
-          "Target company: WealthQ",
-          "Major MNC / flagship ecosystem",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "WealthQ",
-            "amountUsd": 2528735.632183908,
-            "amountDisplay": "Rs 22 Cr",
-            "series": "",
-            "investors": [],
-            "indiaBased": true
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "WealthQ",
-        "website": "https://wealthq.ai",
-        "websiteConfidence": 30,
-        "description": "Intelligence that brings your finances together, spots what needs attention and helps you think ahead. Reserve early access.",
-        "city": "",
-        "people": [
-          {
-            "name": "Anmol Shivam Chandak",
-            "role": "Co-Founder",
-            "via": "company site"
-          },
-          {
-            "name": "Guwahati Anmol Sinha",
-            "role": "Co-Founder",
-            "via": "company site"
-          }
-        ],
-        "emails": [],
-        "linkedInCompanyUrl": "https://www.linkedin.com/company/wealthq",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=WealthQ",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=wealthq.ai",
-        "sources": [
-          "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
-          "https://wealthq.ai",
-          "https://wealthq.ai/about"
-        ],
-        "notes": [
-          "No public email listed on site.",
-          "Name-only website match — verify company before emailing."
-        ],
-        "corroboration": 0,
-        "conversationOpener": "Hi Anmol — congrats on the $2.5M round. Saw how you position it: \"Intelligence that brings your finances together, spots what needs attention and helps you think ahead. Reserve early…\". I ran a quick check on WealthQ paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -3871,6 +3729,147 @@
         "notes": [],
         "corroboration": null,
         "conversationOpener": "Hi Will — congrats on the $41M round backed by amazon. Saw how you position it: \"Hercules builds the custom software your business runs on. Describe it in plain words, and Hercules builds it without a…\". I ran a quick check on Hercules paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "source": "TechCrunch Startups",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "date": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "location": "Global",
+      "defaultLocation": "",
+      "sourceType": "Trusted Tech",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "id": "freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools-techcrunch-startups",
+      "tags": [
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "far",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · International brand",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed $15M — Freebuff.",
+          "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+        ],
+        "whyHandiAds": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · International brand",
+      "nextMoves": [
+        "Open Freebuff's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "Freebuff",
+        "people": [],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://freebuff.com",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=anywhere&domain=freebuff.com",
+            "kind": "audit"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Freebuff%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Freebuff%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Freebuff",
+            "kind": "audit"
+          },
+          {
+            "label": "Company & Press Contact",
+            "url": "https://www.google.com/search?q=%22Freebuff%22%20official%20website%20contact",
+            "kind": "search"
+          }
+        ],
+        "pitchAngle": "Freebuff just closed a $15M round. Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": false
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 59,
+        "reasons": [
+          "Raised ~$15M — strong paid-growth budget",
+          "Paid-acquisition category fit",
+          "Target company: Freebuff",
+          "Major MNC / flagship ecosystem",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "far",
+            "label": "Global · Long-haul flight"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "Freebuff",
+            "amountUsd": 15000000,
+            "amountDisplay": "$15M",
+            "series": "",
+            "investors": [],
+            "indiaBased": false
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "Freebuff",
+        "website": "https://freebuff.com",
+        "websiteConfidence": 100,
+        "description": "One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on any device.",
+        "city": "",
+        "people": [],
+        "emails": [
+          "team@freebuff.com"
+        ],
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Freebuff",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=anywhere&domain=freebuff.com",
+        "sources": [
+          "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "https://freebuff.com",
+          "https://freebuff.com/contact"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links."
+        ],
+        "corroboration": null,
+        "conversationOpener": "Hi Freebuff — congrats on the $15M round. Saw how you position it: \"One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on…\". I ran a quick check on Freebuff paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
