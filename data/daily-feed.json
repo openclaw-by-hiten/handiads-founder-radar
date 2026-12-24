@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:57:22.970Z",
+  "generatedAt": "2026-12-24T02:15:20.820Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
@@ -11,12 +11,12 @@
     "officialPages": 8,
     "trustedRssFeeds": 13,
     "googleBackupFeeds": 4,
-    "fetchedSignals": 548,
-    "uniqueSignals": 534,
-    "recentSignals": 398,
-    "candidatePagesQueued": 216,
-    "candidatePagesVerified": 204,
-    "rankedSignals": 111,
+    "fetchedSignals": 544,
+    "uniqueSignals": 530,
+    "recentSignals": 385,
+    "candidatePagesQueued": 211,
+    "candidatePagesVerified": 200,
+    "rankedSignals": 104,
     "finalItems": 21,
     "protocolsUsed": {
       "Official Page Schema": 9,
@@ -40,7 +40,7 @@
     },
     "rank2": {
       "name": "Near India (Low Travel Cost)",
-      "available": 37,
+      "available": 33,
       "published": 6,
       "topScores": [
         100,
@@ -64,10 +64,10 @@
     },
     "rank4": {
       "name": "Funded Startups (Pitch Leads)",
-      "available": 12,
+      "available": 10,
       "published": 6,
       "topScores": [
-        89,
+        97,
         89,
         89,
         89,
@@ -76,7 +76,7 @@
     },
     "rank5": {
       "name": "Ad Tech & Global Watchlist",
-      "available": 39,
+      "available": 38,
       "published": 1,
       "topScores": [
         50,
@@ -316,9 +316,9 @@
     {
       "name": "Luma Bengaluru",
       "type": "luma",
-      "fetched": 11,
-      "candidates": 11,
-      "verified": 11,
+      "fetched": 9,
+      "candidates": 9,
+      "verified": 9,
       "final": 0,
       "error": ""
     },
@@ -334,9 +334,9 @@
     {
       "name": "Luma Dubai",
       "type": "luma",
-      "fetched": 3,
-      "candidates": 3,
-      "verified": 3,
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -488,8 +488,8 @@
       "name": "OpenAI News",
       "type": "rss",
       "fetched": 20,
-      "candidates": 8,
-      "verified": 8,
+      "candidates": 10,
+      "verified": 10,
       "final": 0,
       "error": ""
     },
@@ -497,8 +497,8 @@
       "name": "Inc42 India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
-      "verified": 4,
+      "candidates": 3,
+      "verified": 3,
       "final": 3,
       "error": ""
     },
@@ -506,16 +506,16 @@
       "name": "Entrackr India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 3,
-      "verified": 3,
-      "final": 1,
+      "candidates": 4,
+      "verified": 4,
+      "final": 2,
       "error": ""
     },
     {
       "name": "YourStory India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
+      "candidates": 3,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -524,9 +524,9 @@
       "name": "TechCrunch Startups",
       "type": "rss",
       "fetched": 20,
-      "candidates": 5,
-      "verified": 5,
-      "final": 2,
+      "candidates": 3,
+      "verified": 3,
+      "final": 1,
       "error": ""
     },
     {
@@ -1169,7 +1169,7 @@
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit",
-          "Happening in 39 days — actionable window"
+          "Happening in 38 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1266,7 +1266,7 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,117 pass) not covered by organiser).",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,175 pass) not covered by organiser).",
       "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
@@ -1277,7 +1277,7 @@
         ],
         "scale": "",
         "bullets": [
-          "Self-funded (flights, hotel stay, ticket (~$1,117 pass) not covered by organiser).",
+          "Self-funded (flights, hotel stay, ticket (~$1,175 pass) not covered by organiser).",
           "Venue: Dubai World Trade Centre (DWTC) (Dubai, UAE).",
           "24 Feb – 25 Feb, 2027 · Dubai, UAE"
         ],
@@ -1333,7 +1333,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 63 days — actionable window"
+          "Happening in 62 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1391,12 +1391,12 @@
           "minNightInr": 7500,
           "maxNightInr": 13000
         },
-        "ticketPriceNote": "~$1,117 pass",
+        "ticketPriceNote": "~$1,175 pass",
         "applyUrl": "",
         "applyLabel": "",
         "flightStatus": "AMD: 3h 20m direct (₹18k–₹30k RT) · BOM: 3h 10m direct (₹17k–₹28k RT)",
         "hotelStatus": "Min 3★ near Dubai World Trade Centre (DWTC): ₹7.5k–₹13k/night (~₹30k–₹52k for 4n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,117 pass) not covered by organiser).",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,175 pass) not covered by organiser).",
         "estimatedOutOfPocketRange": "₹48k–₹82k",
         "estimatedOutOfPocketMinInr": 48000,
         "estimatedOutOfPocketMaxInr": 82000
@@ -1988,7 +1988,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 89 days — actionable window"
+          "Happening in 88 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2498,7 +2498,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 82 days — actionable window"
+          "Happening in 81 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2836,7 +2836,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Curated Calendar",
-          "Happening in 42 days — actionable window"
+          "Happening in 41 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2915,11 +2915,11 @@
       }
     },
     {
-      "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
-      "summary": "HOCCO has secured ₹460 Cr from global investment giant Sofina to expand its manufacturing capacity and geographical footprint across India",
-      "source": "Inc42 India",
-      "sourceUrl": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
-      "date": "Wed, 23 Dec 2026 00:30:28 +0000",
+      "title": "Exclusive: Zouk raises Rs 75 Cr from Tata Capital at Rs 805 Cr valuation",
+      "summary": "Zouk has raised Rs 75 crore in its Series C funding round led by Tata Capital. The latest fundraise comes within six months of its pre-Series C round",
+      "source": "Entrackr India",
+      "sourceUrl": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353",
+      "date": "Wed, 23 Dec 2026 13:24:50 +0530",
       "location": "India",
       "defaultLocation": "India",
       "sourceType": "Trusted India",
@@ -2928,7 +2928,7 @@
       "linkIsWrapper": false,
       "eventStart": "",
       "eventEnd": "",
-      "id": "ice-cream-brand-hocco-bags-460-cr-to-expand-pan-india-inc42-india",
+      "id": "exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-entrackr",
       "tags": [
         "ads",
         "founder",
@@ -2942,54 +2942,199 @@
         "leaders": [],
         "scale": "",
         "bullets": [
-          "Closed ₹460 Cr — HOCCO.",
-          "It closes with an in-person convocation and investor pitching."
+          "Closed Rs 805 Cr (Series C) — Zouk.",
+          "The latest fundraise comes within six months of its pre-Series C round"
         ],
         "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
       },
       "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
       "cost": "Remote pitch · India timezone",
       "nextMoves": [
-        "Open HOCCO's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Open Zouk's Meta Ad Library & Google Ads Transparency Center links below.",
         "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
         "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
       ],
       "outreach": {
-        "company": "HOCCO",
+        "company": "Zouk",
         "people": [],
         "channels": [
           {
             "label": "Official Website",
-            "url": "https://hocco.com",
+            "url": "https://zouk.co.in",
             "kind": "official"
           },
           {
             "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=hocco.com",
+            "url": "https://adstransparency.google.com/?region=IN&domain=zouk.co.in",
             "kind": "audit"
           },
           {
             "label": "Company LinkedIn",
-            "url": "https://fr.linkedin.com/company/hocco-music-video-broadcast",
+            "url": "https://www.linkedin.com/company/zouk",
             "kind": "linkedin"
           },
           {
             "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=HOCCO%20founder%20CEO",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Zouk%20founder%20CEO",
             "kind": "linkedin"
           },
           {
             "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=HOCCO%20head%20of%20marketing%20growth%20performance",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Zouk%20head%20of%20marketing%20growth%20performance",
             "kind": "linkedin"
           },
           {
             "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=HOCCO",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Zouk",
             "kind": "audit"
           }
         ],
-        "pitchAngle": "HOCCO just closed a $52.9M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "pitchAngle": "Zouk just closed a $92.5M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 97,
+        "reasons": [
+          "Raised ~$93M — strong paid-growth budget",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: Zouk",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Major MNC / flagship ecosystem",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "Zouk",
+            "amountUsd": 92528735.63218391,
+            "amountDisplay": "Rs 805 Cr",
+            "series": "C",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "Zouk",
+        "website": "https://zouk.co.in",
+        "websiteConfidence": 75,
+        "description": "Online Shopping Site in India: Buy the latest fashion &amp; lifestyle products for men &amp; women online at Zouk. Check out the latest collection of Bags, Wallets, Footwear &amp; Accessories at best price. ✔Indian Fabrics like Ikat ✔PeTA approved 100% Vegan ✔Free Delivery",
+        "city": "Mumbai",
+        "people": [],
+        "emails": [],
+        "linkedInCompanyUrl": "https://www.linkedin.com/company/zouk",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Zouk",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=zouk.co.in",
+        "sources": [
+          "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353",
+          "https://zouk.co.in"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links.",
+          "No public email listed on site."
+        ],
+        "corroboration": 5,
+        "conversationOpener": "Hi Zouk — congrats on the $92.5M round (Mumbai). Saw how you position it: \"Online Shopping Site in India: Buy the latest fashion &amp; lifestyle products for men &amp; women online at Zouk.…\". I ran a quick check on Zouk paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
+      "summary": "Bounce has raised $27 Mn led by Sofina, with Eicher Motors joining as a strategic investor as it plans to scale its EV fleet to 1 lakh E2Ws",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
+      "date": "Wed, 23 Dec 2026 12:54:13 +0000",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor-inc4",
+      "tags": [
+        "ads",
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed $27 Mn — Bounce.",
+          "Bounce has raised $27 Mn led by Sofina, with Eicher Motors joining as a strategic investor as it plans to scale its EV fleet to 1 lakh E2Ws"
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open Bounce's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "Bounce",
+        "people": [],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://bounce.com",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=IN&domain=bounce.com",
+            "kind": "audit"
+          },
+          {
+            "label": "Company LinkedIn",
+            "url": "https://www.linkedin.com/company/bounceyourstuff",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Bounce%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Bounce%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Bounce",
+            "kind": "audit"
+          }
+        ],
+        "pitchAngle": "Bounce just closed a $27M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
         "indiaBased": true
       },
       "priority": {
@@ -2999,10 +3144,10 @@
         "rankName": "Funded Startups (Pitch Leads)",
         "score": 89,
         "reasons": [
-          "Raised ~$53M — strong paid-growth budget",
+          "Raised ~$27M — strong paid-growth budget",
           "India-based — same timezone & easy pitch",
           "Paid-acquisition category fit",
-          "Target company: HOCCO",
+          "Target company: Bounce",
           "Core HandiAds performance marketing & ad-tech fit",
           "Trusted publication"
         ],
@@ -3024,9 +3169,9 @@
           },
           "funding": {
             "isLead": true,
-            "company": "HOCCO",
-            "amountUsd": 52873563.21839081,
-            "amountDisplay": "₹460 Cr",
+            "company": "Bounce",
+            "amountUsd": 27000000,
+            "amountDisplay": "$27 Mn",
             "series": "",
             "investors": [],
             "indiaBased": true
@@ -3036,40 +3181,34 @@
         "label": "Rank 4"
       },
       "dossier": {
-        "company": "HOCCO",
-        "website": "https://hocco.com",
-        "websiteConfidence": 30,
-        "description": "",
-        "city": "",
+        "company": "Bounce",
+        "website": "https://bounce.com",
+        "websiteConfidence": 75,
+        "description": "Luggage Storage Near Me 24/7 - Store your baggage in 32,000+ worldwide locations. Bounce is the BEST luggage storage app for finding and booking left luggage &amp; lockers near you!",
+        "city": "New York",
         "people": [],
-        "emails": [
-          "cedric@hocco.com",
-          "christophe@hocco.com",
-          "audrey@hocco.com",
-          "abdel@hocco.com"
-        ],
-        "linkedInCompanyUrl": "https://fr.linkedin.com/company/hocco-music-video-broadcast",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=HOCCO",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=hocco.com",
+        "emails": [],
+        "linkedInCompanyUrl": "https://www.linkedin.com/company/bounceyourstuff",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Bounce",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=bounce.com",
         "sources": [
-          "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
-          "https://hocco.com",
-          "https://hocco.com/contact"
+          "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
+          "https://bounce.com"
         ],
         "notes": [
           "No team names on site — use LinkedIn links.",
-          "Name-only website match — verify company before emailing."
+          "No public email listed on site."
         ],
-        "corroboration": 1,
-        "conversationOpener": "Hi HOCCO — congrats on the $52.9M round. I ran a quick check on HOCCO paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+        "corroboration": 2,
+        "conversationOpener": "Hi Bounce — congrats on the $27M round (New York). Saw how you position it: \"Luggage Storage Near Me 24/7 - Store your baggage in 32,000+ worldwide locations. Bounce is the BEST luggage storage…\". I ran a quick check on Bounce paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
-      "title": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing",
-      "summary": "Cleantech-focused non-banking finance company (NBFC) Metafin has raised ₹150 Cr ($16.2 Mn) in its Series B funding round led by Lightrock",
+      "title": "Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More",
+      "summary": "After a breakout 2026, the next year will see Indian deeptech ventures move out of the labs. So, what will define the ecosystem in 2027?",
       "source": "Inc42 India",
-      "sourceUrl": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/",
-      "date": "Tue, 22 Dec 2026 11:27:01 +0000",
+      "sourceUrl": "https://inc42.com/buzz/deeptechs-gravity-check-traya-nets-%e2%82%b9500-cr-more/",
+      "date": "Wed, 23 Dec 2026 02:30:45 +0000",
       "location": "India",
       "defaultLocation": "India",
       "sourceType": "Trusted India",
@@ -3078,152 +3217,7 @@
       "linkIsWrapper": false,
       "eventStart": "",
       "eventEnd": "",
-      "id": "metafin-nets-150-cr-from-lightrock-to-expand-rural-solar-financing-inc42-india",
-      "tags": [
-        "ads",
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · India timezone",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed ₹150 Cr (Series B) — Metafin.",
-          "It closes with an in-person convocation and investor pitching."
-        ],
-        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · India timezone",
-      "nextMoves": [
-        "Open Metafin's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "Metafin",
-        "people": [],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://metafin.in",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=metafin.in",
-            "kind": "audit"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Metafin%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Metafin%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Metafin",
-            "kind": "audit"
-          },
-          {
-            "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22Metafin%22%20official%20website%20contact",
-            "kind": "search"
-          }
-        ],
-        "pitchAngle": "Metafin just closed a $17.2M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": true
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 89,
-        "reasons": [
-          "Raised ~$17M — strong paid-growth budget",
-          "India-based — same timezone & easy pitch",
-          "Paid-acquisition category fit",
-          "Target company: Metafin",
-          "Core HandiAds performance marketing & ad-tech fit",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "Metafin",
-            "amountUsd": 17241379.310344826,
-            "amountDisplay": "₹150 Cr",
-            "series": "B",
-            "investors": [],
-            "indiaBased": true
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "Metafin",
-        "website": "https://metafin.in",
-        "websiteConfidence": 75,
-        "description": "Metafin - Empowering Rural Solar top of page Driving Sustainability. Transforming Lives. Every day, Metafin unites innovative financing with rural expertise to deliver affordable solar energy. Our commitment is to empower millions of micro-businesses and households, leveraging our network and exper",
-        "city": "Mumbai",
-        "people": [],
-        "emails": [
-          "solarfinance@metafin.in"
-        ],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Metafin",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=metafin.in",
-        "sources": [
-          "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/",
-          "https://metafin.in"
-        ],
-        "notes": [
-          "No team names on site — use LinkedIn links."
-        ],
-        "corroboration": 6,
-        "conversationOpener": "Hi Metafin — congrats on the $17.2M round (Mumbai). Saw how you position it: \"Metafin - Empowering Rural Solar top of page Driving Sustainability. Transforming Lives. Every day, Metafin unites…\". I ran a quick check on Metafin paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "[Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest",
-      "summary": "Traya is in talks to raise around ₹300 Cr from Verlinvest at a valuation of ₹2,500 Cr-₹3,000 Cr, with the funding amount yet to be finalised",
-      "source": "Inc42 India",
-      "sourceUrl": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
-      "date": "Tue, 22 Dec 2026 06:42:21 +0000",
-      "location": "India",
-      "defaultLocation": "India",
-      "sourceType": "Trusted India",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "update-exclusive-traya-raises-500-cr-from-verlinvest-inc42-india",
+      "id": "deeptech-s-gravity-check-traya-nets-500-cr-more-inc42-india",
       "tags": [
         "ads",
         "founder",
@@ -3333,7 +3327,7 @@
       "dossier": {
         "company": "Traya",
         "website": "https://traya.com",
-        "websiteConfidence": 30,
+        "websiteConfidence": 75,
         "description": "Wondering how to stop hair loss? At Traya Health, we use the approach of Ayurveda, Dermatology and Nutrition to provide experts Recommended hair fall solutions. Find the root cause of your hair loss now.",
         "city": "Dubai",
         "people": [],
@@ -3344,7 +3338,7 @@
         "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Traya",
         "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=traya.com",
         "sources": [
-          "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
+          "https://inc42.com/buzz/deeptechs-gravity-check-traya-nets-%e2%82%b9500-cr-more/",
           "https://traya.com",
           "https://traya.com/about",
           "https://traya.com/about-us",
@@ -3356,19 +3350,18 @@
           "https://traya.com/company"
         ],
         "notes": [
-          "No team names on site — use LinkedIn links.",
-          "Name-only website match — verify company before emailing."
+          "No team names on site — use LinkedIn links."
         ],
-        "corroboration": 1,
+        "corroboration": 2,
         "conversationOpener": "Hi Traya — congrats on the $57.5M round (Dubai). Saw how you position it: \"Wondering how to stop hair loss? At Traya Health, we use the approach of Ayurveda, Dermatology and Nutrition to provide…\". I ran a quick check on Traya paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
-      "title": "Pet care brand Nootie raises Rs 11.3 Cr led by Kairon Capital",
-      "summary": "The proceeds will be used to accelerate product innovation, expand its portfolio and strengthen omnichannel distribution as the company scales its presence in India’s pet",
-      "source": "Entrackr India",
-      "sourceUrl": "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691",
-      "date": "Mon, 21 Dec 2026 09:16:35 +0530",
+      "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
+      "summary": "HOCCO has secured ₹460 Cr from global investment giant Sofina to expand its manufacturing capacity and geographical footprint across India",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
+      "date": "Wed, 23 Dec 2026 00:30:28 +0000",
       "location": "India",
       "defaultLocation": "India",
       "sourceType": "Trusted India",
@@ -3377,8 +3370,9 @@
       "linkIsWrapper": false,
       "eventStart": "",
       "eventEnd": "",
-      "id": "pet-care-brand-nootie-raises-rs-11-3-cr-led-by-kairon-capital-entrackr-india",
+      "id": "ice-cream-brand-hocco-bags-460-cr-to-expand-pan-india-inc42-india",
       "tags": [
+        "ads",
         "founder",
         "funding"
       ],
@@ -3387,59 +3381,94 @@
       "highlights": {
         "perks": [],
         "travelNote": "Remote pitch · India timezone",
-        "leaders": [
-          "CEO"
-        ],
+        "leaders": [],
         "scale": "",
         "bullets": [
-          "Closed Rs 11.3 Cr — Nootie.",
-          "Nootie, the homegrown pet care brand from Pet Point India, which also operates the retail chain The Pet Point, has raised Rs 11.3 crore in a funding round led by Kairon Capital."
+          "Closed ₹460 Cr — HOCCO.",
+          "It closes with an in-person convocation and investor pitching."
         ],
         "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
       },
       "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
       "cost": "Remote pitch · India timezone",
       "nextMoves": [
-        "Open Nootie's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Open HOCCO's Meta Ad Library & Google Ads Transparency Center links below.",
         "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
         "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
       ],
       "outreach": {
-        "company": "Nootie",
-        "people": [],
+        "company": "HOCCO",
+        "people": [
+          {
+            "name": "Chairman Ankit Chona",
+            "role": "Managing Director",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Chairman%20Ankit%20Chona%20HOCCO"
+          },
+          {
+            "name": "Japesh Jayadhevan",
+            "role": "CEO",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Japesh%20Jayadhevan%20HOCCO"
+          },
+          {
+            "name": "Cream Kamal Desai",
+            "role": "Director",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Cream%20Kamal%20Desai%20HOCCO"
+          },
+          {
+            "name": "Strategy Nitesh Mathur",
+            "role": "Director",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Strategy%20Nitesh%20Mathur%20HOCCO"
+          },
+          {
+            "name": "Operations Anuj Shah",
+            "role": "CEO",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Operations%20Anuj%20Shah%20HOCCO"
+          },
+          {
+            "name": "Capital Roli Shrivastava",
+            "role": "Chief Marketing Officer",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Capital%20Roli%20Shrivastava%20HOCCO"
+          }
+        ],
         "channels": [
           {
             "label": "Official Website",
-            "url": "https://nootie.com",
+            "url": "https://hocco.in",
             "kind": "official"
           },
           {
             "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=nootie.com",
+            "url": "https://adstransparency.google.com/?region=IN&domain=hocco.in",
             "kind": "audit"
           },
           {
             "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Nootie%20founder%20CEO",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=HOCCO%20founder%20CEO",
             "kind": "linkedin"
           },
           {
             "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Nootie%20head%20of%20marketing%20growth%20performance",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=HOCCO%20head%20of%20marketing%20growth%20performance",
             "kind": "linkedin"
           },
           {
             "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Nootie",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=HOCCO",
             "kind": "audit"
           },
           {
             "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22Nootie%22%20official%20website%20contact",
+            "url": "https://www.google.com/search?q=%22HOCCO%22%20official%20website%20contact",
             "kind": "search"
           }
         ],
-        "pitchAngle": "Nootie just closed a $1.3M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "pitchAngle": "HOCCO just closed a $52.9M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
         "indiaBased": true
       },
       "priority": {
@@ -3447,14 +3476,13 @@
         "rankKey": "funding-outreach",
         "rankLabel": "Rank 4",
         "rankName": "Funded Startups (Pitch Leads)",
-        "score": 79,
+        "score": 89,
         "reasons": [
-          "Raised ~$1.3M",
+          "Raised ~$53M — strong paid-growth budget",
           "India-based — same timezone & easy pitch",
           "Paid-acquisition category fit",
-          "Target company: Nootie",
-          "Executive leaders (ceo)",
-          "Major MNC / flagship ecosystem",
+          "Target company: HOCCO",
+          "Core HandiAds performance marketing & ad-tech fit",
           "Trusted publication"
         ],
         "signals": {
@@ -3467,26 +3495,17 @@
             "label": "India · Low-cost domestic"
           },
           "vip": {
-            "level": "executive-role",
+            "level": "none",
             "names": [],
-            "roles": [
-              "ceo"
-            ],
-            "brands": [
-              "google",
-              "facebook"
-            ],
-            "evidence": [
-              "ceo",
-              "google",
-              "facebook"
-            ]
+            "roles": [],
+            "brands": [],
+            "evidence": []
           },
           "funding": {
             "isLead": true,
-            "company": "Nootie",
-            "amountUsd": 1298850.5747126436,
-            "amountDisplay": "Rs 11.3 Cr",
+            "company": "HOCCO",
+            "amountUsd": 52873563.21839081,
+            "amountDisplay": "₹460 Cr",
             "series": "",
             "investors": [],
             "indiaBased": true
@@ -3496,239 +3515,60 @@
         "label": "Rank 4"
       },
       "dossier": {
-        "company": "Nootie",
-        "website": "https://nootie.com",
+        "company": "HOCCO",
+        "website": "https://hocco.in",
         "websiteConfidence": 75,
         "description": "",
-        "city": "",
-        "people": [],
-        "emails": [],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Nootie",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=nootie.com",
-        "sources": [
-          "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691",
-          "https://nootie.com",
-          "https://nootie.com/about",
-          "https://nootie.com/contact"
-        ],
-        "notes": [
-          "No team names on site — use LinkedIn links.",
-          "No public email listed on site."
-        ],
-        "corroboration": 2,
-        "conversationOpener": "Hi Nootie — congrats on the $1.3M round. I ran a quick check on Nootie paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "source": "TechCrunch Startups",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "date": "Wed, 09 Dec 2026 17:00:00 +0000",
-      "location": "Global",
-      "defaultLocation": "",
-      "sourceType": "Trusted Tech",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "id": "founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses-tec",
-      "tags": [
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · International brand",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed $41M — Hercules.",
-          "Backed by Amazon.",
-          "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
-        ],
-        "whyHandiAds": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · International brand",
-      "nextMoves": [
-        "Open Hercules's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "Hercules",
+        "city": "Ahmedabad",
         "people": [
           {
-            "name": "Will Helixon",
-            "role": "Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Will%20Helixon%20Hercules"
+            "name": "Chairman Ankit Chona",
+            "role": "Managing Director",
+            "via": "company site"
           },
           {
-            "name": "Universal Marketing",
-            "role": "Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Universal%20Marketing%20Hercules"
-          },
-          {
-            "name": "Global Connectors",
-            "role": "Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Global%20Connectors%20Hercules"
-          },
-          {
-            "name": "Doug Dostal",
-            "role": "Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Doug%20Dostal%20Hercules"
-          },
-          {
-            "name": "Helixon Law",
-            "role": "Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Helixon%20Law%20Hercules"
-          },
-          {
-            "name": "Roberto Ortiz",
+            "name": "Japesh Jayadhevan",
             "role": "CEO",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Roberto%20Ortiz%20Hercules"
-          }
-        ],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://hercules.app",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=anywhere&domain=hercules.app",
-            "kind": "audit"
-          },
-          {
-            "label": "Company LinkedIn",
-            "url": "https://www.linkedin.com/company/37897552",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Hercules%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Hercules%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Hercules",
-            "kind": "audit"
-          }
-        ],
-        "pitchAngle": "Hercules just closed a $41M round. Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": false
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 67,
-        "reasons": [
-          "Raised ~$41M — strong paid-growth budget",
-          "Backed by amazon",
-          "Paid-acquisition category fit",
-          "Target company: Hercules",
-          "Major MNC / flagship ecosystem",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "Hercules",
-            "amountUsd": 41000000,
-            "amountDisplay": "$41M",
-            "series": "",
-            "investors": [
-              "amazon"
-            ],
-            "indiaBased": false
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "Hercules",
-        "website": "https://hercules.app",
-        "websiteConfidence": 100,
-        "description": "Hercules builds the custom software your business runs on. Describe it in plain words, and Hercules builds it without a developer.",
-        "city": "",
-        "people": [
-          {
-            "name": "Will Helixon",
-            "role": "Founder",
             "via": "company site"
           },
           {
-            "name": "Universal Marketing",
-            "role": "Founder",
+            "name": "Cream Kamal Desai",
+            "role": "Director",
             "via": "company site"
           },
           {
-            "name": "Global Connectors",
-            "role": "Founder",
+            "name": "Strategy Nitesh Mathur",
+            "role": "Director",
             "via": "company site"
           },
           {
-            "name": "Doug Dostal",
-            "role": "Founder",
-            "via": "company site"
-          },
-          {
-            "name": "Helixon Law",
-            "role": "Founder",
-            "via": "company site"
-          },
-          {
-            "name": "Roberto Ortiz",
+            "name": "Operations Anuj Shah",
             "role": "CEO",
+            "via": "company site"
+          },
+          {
+            "name": "Capital Roli Shrivastava",
+            "role": "Chief Marketing Officer",
             "via": "company site"
           }
         ],
         "emails": [
-          "hello@hercules.app"
+          "letstalk@hocco.in",
+          "grievance@hocco.in"
         ],
-        "linkedInCompanyUrl": "https://www.linkedin.com/company/37897552",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Hercules",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=anywhere&domain=hercules.app",
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=HOCCO",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=hocco.in",
         "sources": [
-          "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-          "https://hercules.app",
-          "https://hercules.app/about"
+          "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
+          "https://hocco.in",
+          "https://hocco.in/about",
+          "https://hocco.in/team",
+          "https://hocco.in/contact"
         ],
         "notes": [],
-        "corroboration": null,
-        "conversationOpener": "Hi Will — congrats on the $41M round backed by amazon. Saw how you position it: \"Hercules builds the custom software your business runs on. Describe it in plain words, and Hercules builds it without a…\". I ran a quick check on Hercules paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+        "corroboration": 3,
+        "conversationOpener": "Hi Chairman — congrats on the $52.9M round (Ahmedabad). I ran a quick check on HOCCO paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -3870,6 +3710,113 @@
         ],
         "corroboration": null,
         "conversationOpener": "Hi Freebuff — congrats on the $15M round. Saw how you position it: \"One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on…\". I ran a quick check on Freebuff paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Aavishkaar Capital leads Rs 20 Cr in specialty chemicals startup Atomgrid",
+      "summary": "The investment marks the tenth transaction by GSCSF and adds to its portfolio of companies operating across agriculture, automotive components, textiles and financial",
+      "source": "Entrackr India",
+      "sourceUrl": "https://entrackr.com/snippets/aavishkaar-capital-leads-rs-20-cr-in-specialty-chemicals-startup-atomgrid-12937144",
+      "date": "Tue, 22 Dec 2026 17:47:27 +0530",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "aavishkaar-capital-leads-rs-20-cr-in-specialty-chemicals-startup-atomgrid-entrac",
+      "tags": [
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed Rs 20 Cr.",
+          "The investment marks the tenth transaction by GSCSF and adds to its portfolio of companies operating across agriculture, automotive components, textiles and financial"
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open this startup's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "",
+        "people": [],
+        "channels": [],
+        "pitchAngle": "This company just closed a $2.3M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 51,
+        "reasons": [
+          "Raised ~$2.3M",
+          "India-based — same timezone & easy pitch",
+          "Major MNC / flagship ecosystem",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "",
+            "amountUsd": 2298850.574712644,
+            "amountDisplay": "Rs 20 Cr",
+            "series": "",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "",
+        "website": "",
+        "websiteConfidence": 0,
+        "description": "",
+        "city": "",
+        "people": [],
+        "emails": [],
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "",
+        "googleAdsUrl": "",
+        "sources": [
+          "https://entrackr.com/snippets/aavishkaar-capital-leads-rs-20-cr-in-specialty-chemicals-startup-atomgrid-12937144"
+        ],
+        "notes": [
+          "Company website not auto-confirmed — use the search links below."
+        ],
+        "conversationOpener": "Hi team — congrats on the $2.3M round. I ran a quick check on your paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
