@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:10:19.821Z",
+  "generatedAt": "2026-12-26T02:01:05.294Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
@@ -11,16 +11,15 @@
     "officialPages": 8,
     "trustedRssFeeds": 13,
     "googleBackupFeeds": 4,
-    "fetchedSignals": 544,
-    "uniqueSignals": 531,
-    "recentSignals": 374,
-    "candidatePagesQueued": 212,
-    "candidatePagesVerified": 202,
-    "rankedSignals": 106,
-    "finalItems": 22,
+    "fetchedSignals": 545,
+    "uniqueSignals": 532,
+    "recentSignals": 373,
+    "candidatePagesQueued": 208,
+    "candidatePagesVerified": 197,
+    "rankedSignals": 102,
+    "finalItems": 21,
     "protocolsUsed": {
       "Official Page Schema": 9,
-      "Google News RSS": 1,
       "JSON-LD Event": 3,
       "Web Scan": 1,
       "Curated Calendar": 2,
@@ -32,17 +31,16 @@
   "rankBreakdown": {
     "rank1": {
       "name": "Sponsored Trips (Hotel & Flight)",
-      "available": 3,
-      "published": 3,
+      "available": 2,
+      "published": 2,
       "topScores": [
         94,
-        78,
-        74
+        78
       ]
     },
     "rank2": {
       "name": "Near India (Low Travel Cost)",
-      "available": 33,
+      "available": 32,
       "published": 6,
       "topScores": [
         100,
@@ -66,14 +64,14 @@
     },
     "rank4": {
       "name": "Funded Startups (Pitch Leads)",
-      "available": 11,
+      "available": 9,
       "published": 6,
       "topScores": [
         97,
         89,
         85,
         81,
-        77
+        69
       ]
     },
     "rank5": {
@@ -345,9 +343,9 @@
     {
       "name": "Luma Singapore",
       "type": "luma",
-      "fetched": 6,
-      "candidates": 6,
-      "verified": 6,
+      "fetched": 7,
+      "candidates": 7,
+      "verified": 7,
       "final": 0,
       "error": ""
     },
@@ -499,17 +497,17 @@
       "name": "Inc42 India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
-      "final": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 0,
       "error": ""
     },
     {
       "name": "Entrackr India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 6,
-      "verified": 6,
+      "candidates": 5,
+      "verified": 5,
       "final": 3,
       "error": ""
     },
@@ -517,7 +515,7 @@
       "name": "YourStory India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -528,7 +526,7 @@
       "fetched": 20,
       "candidates": 3,
       "verified": 3,
-      "final": 2,
+      "final": 3,
       "error": ""
     },
     {
@@ -545,16 +543,16 @@
       "type": "google-rss",
       "fetched": 20,
       "candidates": 2,
-      "verified": 2,
-      "final": 1,
+      "verified": 1,
+      "final": 0,
       "error": ""
     },
     {
       "name": "Google News · AdTech & Performance Marketing Summits",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -563,7 +561,7 @@
       "type": "google-rss",
       "fetched": 20,
       "candidates": 2,
-      "verified": 2,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -885,128 +883,6 @@
       }
     },
     {
-      "title": "Indian Business Delegation Visits Romania to Strengthen Trade and Investment Ties",
-      "summary": "Indian Business Delegation Visits Romania to Strengthen Trade and Investment Ties The Indian Panorama",
-      "source": "Google News · Hosted Buyer & Business Delegations",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmR3d1Y4NGlpdk1TSmVZTnk1ZFZpN1IySm5SdF9SVnBYa2hNM003Z2RfakoteDh4M2kwQlhZY0J4aVpmNGxXcVgxcFI2VFlPYjlBN1BFaTBXTTFGaVdqaS1iLUdjVGJSWXdTOVpUbWluRDZQTHZqTHBuZ19xTTBDNmF0S1MwOFd3bHVScV9XRUpvNFkxN0JOSUdQM1d0S0FsUnRyN3Z0MDlBUEJZTHdKbkdGNko1M25z?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "date": "Sun, 13 Dec 2026 14:36:16 GMT",
-      "location": "India",
-      "defaultLocation": "India",
-      "sourceType": "Aggregator Backup",
-      "discovery": "rss",
-      "extractionMethod": "Google News RSS",
-      "linkIsWrapper": true,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "indian-business-delegation-visits-romania-to-strengthen-trade-and-investment-tie",
-      "tags": [
-        "sponsored",
-        "founder"
-      ],
-      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Est. ₹18k–₹31.5k (AMD · 3n)",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-          "Venue: City Exhibition Centre (India).",
-          "India"
-        ],
-        "whyHandiAds": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay."
-      },
-      "why": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay.",
-      "cost": "AMD: 1h 45m–2h 30m direct (₹7.5k–₹13.5k RT) · BOM: 1h 30m–2h direct (₹6.5k–₹12k RT)",
-      "nextMoves": [
-        "Verify exact covered costs (flight, hotel stay, meals, visa letter) on the official page.",
-        "Note the application deadline and prepare the HandiAds founder bio + 1-page deck.",
-        "Apply early — funded cohorts review rolling submissions."
-      ],
-      "outreach": null,
-      "priority": {
-        "rank": 1,
-        "rankKey": "sponsored",
-        "rankLabel": "Rank 1",
-        "rankName": "Sponsored Trips (Hotel & Flight)",
-        "score": 74,
-        "reasons": [
-          "Fully covered trip/program (business delegation)",
-          "India · Low-cost domestic",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "full",
-            "evidence": [
-              "business delegation"
-            ]
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 1"
-      },
-      "travelPlan": {
-        "venue": "City Exhibition Centre",
-        "nights": 3,
-        "isVirtual": false,
-        "isLocal": false,
-        "coverage": {
-          "flight": "self-funded",
-          "hotel": "self-funded",
-          "pass": "self-funded",
-          "meals": "unknown"
-        },
-        "amdFlight": {
-          "duration": "1h 45m–2h 30m direct",
-          "stops": "Direct",
-          "costRange": "₹7.5k–₹13.5k",
-          "minInr": 7500,
-          "maxInr": 13500
-        },
-        "bomFlight": {
-          "duration": "1h 30m–2h direct",
-          "stops": "Direct",
-          "costRange": "₹6.5k–₹12k",
-          "minInr": 6500,
-          "maxInr": 12000
-        },
-        "hotelNearVenue": {
-          "area": "Business District near venue (3★)",
-          "perNightRange": "₹3.5k–₹6k",
-          "nights": 3,
-          "totalRange": "₹10.5k–₹18k",
-          "minNightInr": 3500,
-          "maxNightInr": 6000
-        },
-        "ticketPriceNote": "",
-        "applyUrl": "",
-        "applyLabel": "",
-        "flightStatus": "AMD: 1h 45m–2h 30m direct (₹7.5k–₹13.5k RT) · BOM: 1h 30m–2h direct (₹6.5k–₹12k RT)",
-        "hotelStatus": "Min 3★ near City Exhibition Centre: ₹3.5k–₹6k/night (~₹10.5k–₹18k for 3n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-        "estimatedOutOfPocketRange": "₹18k–₹31.5k",
-        "estimatedOutOfPocketMinInr": 18000,
-        "estimatedOutOfPocketMaxInr": 31500
-      }
-    },
-    {
       "title": "Seamless Digital Commerce ME 2027",
       "summary": "Seamless Digital Commerce unites digital marketing, retail, e-commerce, and the payments industries. Meet merchants, enterprises, and SMEs, network with attendees, learn at our conference, and explore cutting-edge solutions from top providers shaping",
       "source": "Seamless Middle East",
@@ -1293,7 +1169,7 @@
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit",
-          "Happening in 37 days — actionable window"
+          "Happening in 36 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1390,7 +1266,7 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,204 pass) not covered by organiser).",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,233 pass) not covered by organiser).",
       "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
@@ -1401,7 +1277,7 @@
         ],
         "scale": "",
         "bullets": [
-          "Self-funded (flights, hotel stay, ticket (~$1,204 pass) not covered by organiser).",
+          "Self-funded (flights, hotel stay, ticket (~$1,233 pass) not covered by organiser).",
           "Venue: Dubai World Trade Centre (DWTC) (Dubai, UAE).",
           "24 Feb – 25 Feb, 2027 · Dubai, UAE"
         ],
@@ -1457,7 +1333,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 61 days — actionable window"
+          "Happening in 60 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1515,12 +1391,12 @@
           "minNightInr": 7500,
           "maxNightInr": 13000
         },
-        "ticketPriceNote": "~$1,204 pass",
+        "ticketPriceNote": "~$1,233 pass",
         "applyUrl": "",
         "applyLabel": "",
         "flightStatus": "AMD: 3h 20m direct (₹18k–₹30k RT) · BOM: 3h 10m direct (₹17k–₹28k RT)",
         "hotelStatus": "Min 3★ near Dubai World Trade Centre (DWTC): ₹7.5k–₹13k/night (~₹30k–₹52k for 4n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,204 pass) not covered by organiser).",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,233 pass) not covered by organiser).",
         "estimatedOutOfPocketRange": "₹48k–₹82k",
         "estimatedOutOfPocketMinInr": 48000,
         "estimatedOutOfPocketMaxInr": 82000
@@ -2110,7 +1986,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 87 days — actionable window"
+          "Happening in 86 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2620,7 +2496,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 80 days — actionable window"
+          "Happening in 79 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2958,7 +2834,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Curated Calendar",
-          "Happening in 40 days — actionable window"
+          "Happening in 39 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -3460,219 +3336,6 @@
       }
     },
     {
-      "title": "Precision Engineering Startup Five Lasercut Bags ₹20 Cr To Bolster Manufacturing",
-      "summary": "Five Lasercut, a machinery parts manufacturing startup, has raised ₹20 Cr ($2.2 Mn) in a funding round led by Negen Capital",
-      "source": "Inc42 India",
-      "sourceUrl": "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/",
-      "date": "Thu, 24 Dec 2026 10:11:45 +0000",
-      "location": "India",
-      "defaultLocation": "India",
-      "sourceType": "Trusted India",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "precision-engineering-startup-five-lasercut-bags-20-cr-to-bolster-manufacturing-",
-      "tags": [
-        "ads",
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · India timezone",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed ₹20 Cr — Five Lasercut.",
-          "Five Lasercut, a machinery parts manufacturing startup, has raised ₹20 Cr ($2.2 Mn) in a funding round led by Negen Capital"
-        ],
-        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · India timezone",
-      "nextMoves": [
-        "Open Five Lasercut's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "Five Lasercut",
-        "people": [
-          {
-            "name": "Directors Akhil Shrimal",
-            "role": "Co-Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Directors%20Akhil%20Shrimal%20Five%20Lasercut"
-          },
-          {
-            "name": "Akhil Shrimal Co-founder",
-            "role": "Director & Chief Executive",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Akhil%20Shrimal%20Co-founder%20Five%20Lasercut"
-          },
-          {
-            "name": "Ishwar Singh Rathore",
-            "role": "Co-Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Ishwar%20Singh%20Rathore%20Five%20Lasercut"
-          },
-          {
-            "name": "Singh Rathore Co-founder",
-            "role": "Director",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Singh%20Rathore%20Co-founder%20Five%20Lasercut"
-          },
-          {
-            "name": "Arpit Kumar Dixit",
-            "role": "Co-Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Arpit%20Kumar%20Dixit%20Five%20Lasercut"
-          },
-          {
-            "name": "Kumar Dixit Co-founder",
-            "role": "Director & Chief Business Officer",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Kumar%20Dixit%20Co-founder%20Five%20Lasercut"
-          }
-        ],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://fivelasercut.com",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=fivelasercut.com",
-            "kind": "audit"
-          },
-          {
-            "label": "Company LinkedIn",
-            "url": "https://www.linkedin.com/company/five-lasercut-metal-technology",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Five%20Lasercut%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Five%20Lasercut%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Five%20Lasercut",
-            "kind": "audit"
-          }
-        ],
-        "pitchAngle": "Five Lasercut just closed a $2.3M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": true
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 77,
-        "reasons": [
-          "Raised ~$2.3M",
-          "India-based — same timezone & easy pitch",
-          "Paid-acquisition category fit",
-          "Target company: Five Lasercut",
-          "Core HandiAds performance marketing & ad-tech fit",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "Five Lasercut",
-            "amountUsd": 2298850.574712644,
-            "amountDisplay": "₹20 Cr",
-            "series": "",
-            "investors": [],
-            "indiaBased": true
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "Five Lasercut",
-        "website": "https://fivelasercut.com",
-        "websiteConfidence": 75,
-        "description": "",
-        "city": "",
-        "people": [
-          {
-            "name": "Directors Akhil Shrimal",
-            "role": "Co-Founder",
-            "via": "company site"
-          },
-          {
-            "name": "Akhil Shrimal Co-founder",
-            "role": "Director & Chief Executive",
-            "via": "company site"
-          },
-          {
-            "name": "Ishwar Singh Rathore",
-            "role": "Co-Founder",
-            "via": "company site"
-          },
-          {
-            "name": "Singh Rathore Co-founder",
-            "role": "Director",
-            "via": "company site"
-          },
-          {
-            "name": "Arpit Kumar Dixit",
-            "role": "Co-Founder",
-            "via": "company site"
-          },
-          {
-            "name": "Kumar Dixit Co-founder",
-            "role": "Director & Chief Business Officer",
-            "via": "company site"
-          }
-        ],
-        "emails": [],
-        "linkedInCompanyUrl": "https://www.linkedin.com/company/five-lasercut-metal-technology",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Five%20Lasercut",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=fivelasercut.com",
-        "sources": [
-          "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/",
-          "https://fivelasercut.com",
-          "https://fivelasercut.com/about-us",
-          "https://fivelasercut.com/contact-us"
-        ],
-        "notes": [
-          "No public email listed on site."
-        ],
-        "corroboration": 3,
-        "conversationOpener": "Hi Directors — congrats on the $2.3M round. I ran a quick check on Five Lasercut paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
       "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
       "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
       "source": "TechCrunch Startups",
@@ -3957,6 +3620,201 @@
         ],
         "corroboration": null,
         "conversationOpener": "Hi Kara — congrats on the $8.2M round. Saw how you position it: \"Kara is advancing engineered diamond for advanced computing, thermal, electronic and quantum systems. Discuss the…\". I ran a quick check on Kara paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "source": "TechCrunch Startups",
+      "sourceUrl": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "date": "Mon, 14 Dec 2026 19:20:57 +0000",
+      "location": "Global",
+      "defaultLocation": "",
+      "sourceType": "Trusted Tech",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "id": "clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs-techcrunch-startups",
+      "tags": [
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "far",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · International brand",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed $500M — ClickHouse.",
+          "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year."
+        ],
+        "whyHandiAds": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · International brand",
+      "nextMoves": [
+        "Open ClickHouse's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "ClickHouse",
+        "people": [
+          {
+            "name": "Aaron Katz",
+            "role": "Co-Founder",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Aaron%20Katz%20ClickHouse"
+          },
+          {
+            "name": "Alexey Milovidov Co-Founder",
+            "role": "CEO",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Alexey%20Milovidov%20Co-Founder%20ClickHouse"
+          },
+          {
+            "name": "Alexey Milovidov",
+            "role": "Co-Founder",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Alexey%20Milovidov%20ClickHouse"
+          },
+          {
+            "name": "Yury Izrailevsky Co-Founder",
+            "role": "CTO",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Yury%20Izrailevsky%20Co-Founder%20ClickHouse"
+          },
+          {
+            "name": "Yury Izrailevsky",
+            "role": "Co-Founder",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Yury%20Izrailevsky%20ClickHouse"
+          }
+        ],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://clickhouse.com",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=anywhere&domain=clickhouse.com",
+            "kind": "audit"
+          },
+          {
+            "label": "Company LinkedIn",
+            "url": "https://www.linkedin.com/company/clickhouseinc",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=ClickHouse",
+            "kind": "audit"
+          }
+        ],
+        "pitchAngle": "ClickHouse just closed a $500M round. Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": false
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 39,
+        "reasons": [
+          "Raised ~$500M — strong paid-growth budget",
+          "Target company: ClickHouse",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "far",
+            "label": "Global · Long-haul flight"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "ClickHouse",
+            "amountUsd": 500000000,
+            "amountDisplay": "$500M",
+            "series": "",
+            "investors": [],
+            "indiaBased": false
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "ClickHouse",
+        "website": "https://clickhouse.com",
+        "websiteConfidence": 100,
+        "description": "ClickHouse is the open, composable platform for data-intensive workloads, from real-time analytics and transactions to observability, security, and AI engineering.",
+        "city": "San Francisco",
+        "people": [
+          {
+            "name": "Aaron Katz",
+            "role": "Co-Founder",
+            "via": "company site"
+          },
+          {
+            "name": "Alexey Milovidov Co-Founder",
+            "role": "CEO",
+            "via": "company site"
+          },
+          {
+            "name": "Alexey Milovidov",
+            "role": "Co-Founder",
+            "via": "company site"
+          },
+          {
+            "name": "Yury Izrailevsky Co-Founder",
+            "role": "CTO",
+            "via": "company site"
+          },
+          {
+            "name": "Yury Izrailevsky",
+            "role": "Co-Founder",
+            "via": "company site"
+          }
+        ],
+        "emails": [],
+        "linkedInCompanyUrl": "https://www.linkedin.com/company/clickhouseinc",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=ClickHouse",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=anywhere&domain=clickhouse.com",
+        "sources": [
+          "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+          "https://clickhouse.com",
+          "https://clickhouse.com/contact",
+          "https://clickhouse.com/company"
+        ],
+        "notes": [
+          "No public email listed on site."
+        ],
+        "corroboration": null,
+        "conversationOpener": "Hi Aaron — congrats on the $500M round (San Francisco). Saw how you position it: \"ClickHouse is the open, composable platform for data-intensive workloads, from real-time analytics and transactions to…\". I ran a quick check on ClickHouse paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
