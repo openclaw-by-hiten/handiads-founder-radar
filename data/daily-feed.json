@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:10:53.096Z",
+  "generatedAt": "2026-12-28T01:56:25.005Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
@@ -13,14 +13,13 @@
     "googleBackupFeeds": 4,
     "fetchedSignals": 548,
     "uniqueSignals": 534,
-    "recentSignals": 377,
-    "candidatePagesQueued": 210,
-    "candidatePagesVerified": 202,
-    "rankedSignals": 106,
-    "finalItems": 22,
+    "recentSignals": 379,
+    "candidatePagesQueued": 209,
+    "candidatePagesVerified": 201,
+    "rankedSignals": 105,
+    "finalItems": 21,
     "protocolsUsed": {
       "Official Page Schema": 9,
-      "Google News RSS": 1,
       "JSON-LD Event": 3,
       "Web Scan": 1,
       "Curated Calendar": 2,
@@ -32,12 +31,11 @@
   "rankBreakdown": {
     "rank1": {
       "name": "Sponsored Trips (Hotel & Flight)",
-      "available": 3,
-      "published": 3,
+      "available": 2,
+      "published": 2,
       "topScores": [
         94,
-        78,
-        74
+        78
       ]
     },
     "rank2": {
@@ -318,9 +316,9 @@
     {
       "name": "Luma Bengaluru",
       "type": "luma",
-      "fetched": 12,
-      "candidates": 12,
-      "verified": 12,
+      "fetched": 13,
+      "candidates": 13,
+      "verified": 13,
       "final": 0,
       "error": ""
     },
@@ -345,9 +343,9 @@
     {
       "name": "Luma Singapore",
       "type": "luma",
-      "fetched": 8,
-      "candidates": 8,
-      "verified": 8,
+      "fetched": 7,
+      "candidates": 7,
+      "verified": 7,
       "final": 0,
       "error": ""
     },
@@ -544,9 +542,9 @@
       "name": "Google News · Hosted Buyer & Business Delegations",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
-      "final": 1,
+      "candidates": 1,
+      "verified": 1,
+      "final": 0,
       "error": ""
     },
     {
@@ -812,7 +810,7 @@
           "Founder program / accelerator track",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in ~5 months"
+          "Happening in ~4 months"
         ],
         "signals": {
           "sponsorship": {
@@ -882,128 +880,6 @@
         "estimatedOutOfPocketRange": "₹0",
         "estimatedOutOfPocketMinInr": 0,
         "estimatedOutOfPocketMaxInr": 0
-      }
-    },
-    {
-      "title": "Indian Business Delegation Visits Romania to Strengthen Trade and Investment Ties",
-      "summary": "Indian Business Delegation Visits Romania to Strengthen Trade and Investment Ties The Indian Panorama",
-      "source": "Google News · Hosted Buyer & Business Delegations",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmR3d1Y4NGlpdk1TSmVZTnk1ZFZpN1IySm5SdF9SVnBYa2hNM003Z2RfakoteDh4M2kwQlhZY0J4aVpmNGxXcVgxcFI2VFlPYjlBN1BFaTBXTTFGaVdqaS1iLUdjVGJSWXdTOVpUbWluRDZQTHZqTHBuZ19xTTBDNmF0S1MwOFd3bHVScV9XRUpvNFkxN0JOSUdQM1d0S0FsUnRyN3Z0MDlBUEJZTHdKbkdGNko1M25z?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "date": "Sun, 13 Dec 2026 08:00:00 GMT",
-      "location": "India",
-      "defaultLocation": "India",
-      "sourceType": "Aggregator Backup",
-      "discovery": "rss",
-      "extractionMethod": "Google News RSS",
-      "linkIsWrapper": true,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "indian-business-delegation-visits-romania-to-strengthen-trade-and-investment-tie",
-      "tags": [
-        "sponsored",
-        "founder"
-      ],
-      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Est. ₹18k–₹31.5k (AMD · 3n)",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-          "Venue: City Exhibition Centre (India).",
-          "India"
-        ],
-        "whyHandiAds": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay."
-      },
-      "why": "Organiser covers key travel/stay costs — high-leverage international exposure for HandiAds with minimal cash outlay.",
-      "cost": "AMD: 1h 45m–2h 30m direct (₹7.5k–₹13.5k RT) · BOM: 1h 30m–2h direct (₹6.5k–₹12k RT)",
-      "nextMoves": [
-        "Verify exact covered costs (flight, hotel stay, meals, visa letter) on the official page.",
-        "Note the application deadline and prepare the HandiAds founder bio + 1-page deck.",
-        "Apply early — funded cohorts review rolling submissions."
-      ],
-      "outreach": null,
-      "priority": {
-        "rank": 1,
-        "rankKey": "sponsored",
-        "rankLabel": "Rank 1",
-        "rankName": "Sponsored Trips (Hotel & Flight)",
-        "score": 74,
-        "reasons": [
-          "Fully covered trip/program (business delegation)",
-          "India · Low-cost domestic",
-          "Founder program / accelerator track",
-          "Major MNC / flagship ecosystem"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "full",
-            "evidence": [
-              "business delegation"
-            ]
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": false
-          },
-          "isEvent": true
-        },
-        "label": "Rank 1"
-      },
-      "travelPlan": {
-        "venue": "City Exhibition Centre",
-        "nights": 3,
-        "isVirtual": false,
-        "isLocal": false,
-        "coverage": {
-          "flight": "self-funded",
-          "hotel": "self-funded",
-          "pass": "self-funded",
-          "meals": "unknown"
-        },
-        "amdFlight": {
-          "duration": "1h 45m–2h 30m direct",
-          "stops": "Direct",
-          "costRange": "₹7.5k–₹13.5k",
-          "minInr": 7500,
-          "maxInr": 13500
-        },
-        "bomFlight": {
-          "duration": "1h 30m–2h direct",
-          "stops": "Direct",
-          "costRange": "₹6.5k–₹12k",
-          "minInr": 6500,
-          "maxInr": 12000
-        },
-        "hotelNearVenue": {
-          "area": "Business District near venue (3★)",
-          "perNightRange": "₹3.5k–₹6k",
-          "nights": 3,
-          "totalRange": "₹10.5k–₹18k",
-          "minNightInr": 3500,
-          "maxNightInr": 6000
-        },
-        "ticketPriceNote": "",
-        "applyUrl": "",
-        "applyLabel": "",
-        "flightStatus": "AMD: 1h 45m–2h 30m direct (₹7.5k–₹13.5k RT) · BOM: 1h 30m–2h direct (₹6.5k–₹12k RT)",
-        "hotelStatus": "Min 3★ near City Exhibition Centre: ₹3.5k–₹6k/night (~₹10.5k–₹18k for 3n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-        "estimatedOutOfPocketRange": "₹18k–₹31.5k",
-        "estimatedOutOfPocketMinInr": 18000,
-        "estimatedOutOfPocketMaxInr": 31500
       }
     },
     {
@@ -1293,7 +1169,7 @@
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit",
-          "Happening in 35 days — actionable window"
+          "Happening in 34 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1390,7 +1266,7 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,262 pass) not covered by organiser).",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,291 pass) not covered by organiser).",
       "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
@@ -1401,7 +1277,7 @@
         ],
         "scale": "",
         "bullets": [
-          "Self-funded (flights, hotel stay, ticket (~$1,262 pass) not covered by organiser).",
+          "Self-funded (flights, hotel stay, ticket (~$1,291 pass) not covered by organiser).",
           "Venue: Dubai World Trade Centre (DWTC) (Dubai, UAE).",
           "24 Feb – 25 Feb, 2027 · Dubai, UAE"
         ],
@@ -1457,7 +1333,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 59 days — actionable window"
+          "Happening in 58 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1515,12 +1391,12 @@
           "minNightInr": 7500,
           "maxNightInr": 13000
         },
-        "ticketPriceNote": "~$1,262 pass",
+        "ticketPriceNote": "~$1,291 pass",
         "applyUrl": "",
         "applyLabel": "",
         "flightStatus": "AMD: 3h 20m direct (₹18k–₹30k RT) · BOM: 3h 10m direct (₹17k–₹28k RT)",
         "hotelStatus": "Min 3★ near Dubai World Trade Centre (DWTC): ₹7.5k–₹13k/night (~₹30k–₹52k for 4n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,262 pass) not covered by organiser).",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,291 pass) not covered by organiser).",
         "estimatedOutOfPocketRange": "₹48k–₹82k",
         "estimatedOutOfPocketMinInr": 48000,
         "estimatedOutOfPocketMaxInr": 82000
@@ -2110,7 +1986,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 85 days — actionable window"
+          "Happening in 84 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2620,7 +2496,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 78 days — actionable window"
+          "Happening in 77 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2958,7 +2834,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Curated Calendar",
-          "Happening in 38 days — actionable window"
+          "Happening in 37 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -3436,7 +3312,7 @@
         "website": "https://bounce.com",
         "websiteConfidence": 30,
         "description": "Luggage Storage Near Me 24/7 - Store your baggage in 32,000+ worldwide locations. Bounce is the BEST luggage storage app for finding and booking left luggage &amp; lockers near you!",
-        "city": "London",
+        "city": "New York",
         "people": [],
         "emails": [],
         "linkedInCompanyUrl": "https://www.linkedin.com/company/bounceyourstuff",
@@ -3452,7 +3328,7 @@
           "Name-only website match — verify company before emailing."
         ],
         "corroboration": 1,
-        "conversationOpener": "Hi Bounce — congrats on the $27M round (London). Saw how you position it: \"Luggage Storage Near Me 24/7 - Store your baggage in 32,000+ worldwide locations. Bounce is the BEST luggage storage…\". I ran a quick check on Bounce paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+        "conversationOpener": "Hi Bounce — congrats on the $27M round (New York). Saw how you position it: \"Luggage Storage Near Me 24/7 - Store your baggage in 32,000+ worldwide locations. Bounce is the BEST luggage storage…\". I ran a quick check on Bounce paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
