@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:56:25.005Z",
+  "generatedAt": "2026-12-29T04:07:11.811Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
@@ -11,19 +11,18 @@
     "officialPages": 8,
     "trustedRssFeeds": 13,
     "googleBackupFeeds": 4,
-    "fetchedSignals": 548,
-    "uniqueSignals": 534,
-    "recentSignals": 379,
-    "candidatePagesQueued": 209,
-    "candidatePagesVerified": 201,
-    "rankedSignals": 105,
-    "finalItems": 21,
+    "fetchedSignals": 550,
+    "uniqueSignals": 538,
+    "recentSignals": 373,
+    "candidatePagesQueued": 208,
+    "candidatePagesVerified": 199,
+    "rankedSignals": 103,
+    "finalItems": 20,
     "protocolsUsed": {
       "Official Page Schema": 9,
-      "JSON-LD Event": 3,
-      "Web Scan": 1,
+      "JSON-LD Event": 4,
       "Curated Calendar": 2,
-      "Funding Feed": 6
+      "Funding Feed": 5
     },
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
@@ -64,19 +63,19 @@
     },
     "rank4": {
       "name": "Funded Startups (Pitch Leads)",
-      "available": 7,
-      "published": 6,
+      "available": 6,
+      "published": 5,
       "topScores": [
-        97,
         85,
-        69,
-        59,
-        57
+        85,
+        83,
+        77,
+        69
       ]
     },
     "rank5": {
       "name": "Ad Tech & Global Watchlist",
-      "available": 38,
+      "available": 37,
       "published": 1,
       "topScores": [
         50,
@@ -220,7 +219,7 @@
       "fetched": 1,
       "candidates": 1,
       "verified": 1,
-      "final": 0,
+      "final": 1,
       "error": ""
     },
     {
@@ -307,9 +306,9 @@
     {
       "name": "Techmeme Events",
       "type": "techmeme",
-      "fetched": 63,
-      "candidates": 59,
-      "verified": 59,
+      "fetched": 64,
+      "candidates": 60,
+      "verified": 60,
       "final": 2,
       "error": ""
     },
@@ -343,9 +342,9 @@
     {
       "name": "Luma Singapore",
       "type": "luma",
-      "fetched": 7,
-      "candidates": 7,
-      "verified": 7,
+      "fetched": 8,
+      "candidates": 8,
+      "verified": 8,
       "final": 0,
       "error": ""
     },
@@ -418,15 +417,15 @@
       "fetched": 13,
       "candidates": 9,
       "verified": 8,
-      "final": 1,
+      "final": 0,
       "error": ""
     },
     {
       "name": "Google India Blog",
       "type": "rss",
       "fetched": 20,
-      "candidates": 5,
-      "verified": 5,
+      "candidates": 3,
+      "verified": 3,
       "final": 0,
       "error": ""
     },
@@ -443,8 +442,8 @@
       "name": "NVIDIA Newsroom",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
-      "verified": 1,
+      "candidates": 0,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -479,8 +478,8 @@
       "name": "Salesforce News",
       "type": "rss",
       "fetched": 10,
-      "candidates": 6,
-      "verified": 6,
+      "candidates": 5,
+      "verified": 5,
       "final": 0,
       "error": ""
     },
@@ -497,25 +496,25 @@
       "name": "Inc42 India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
-      "verified": 0,
-      "final": 0,
+      "candidates": 3,
+      "verified": 3,
+      "final": 1,
       "error": ""
     },
     {
       "name": "Entrackr India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 4,
-      "verified": 4,
-      "final": 3,
+      "candidates": 5,
+      "verified": 5,
+      "final": 4,
       "error": ""
     },
     {
       "name": "YourStory India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -524,9 +523,9 @@
       "name": "TechCrunch Startups",
       "type": "rss",
       "fetched": 20,
-      "candidates": 3,
-      "verified": 3,
-      "final": 3,
+      "candidates": 1,
+      "verified": 1,
+      "final": 0,
       "error": ""
     },
     {
@@ -560,8 +559,8 @@
       "name": "Google News · Gujarat Business & Startup Expos",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 3,
-      "verified": 3,
+      "candidates": 2,
+      "verified": 2,
       "final": 0,
       "error": ""
     },
@@ -569,8 +568,8 @@
       "name": "Google News · MNC VIPs & Heads of State Summits",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 1,
-      "verified": 1,
+      "candidates": 0,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -1169,7 +1168,7 @@
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit",
-          "Happening in 34 days — actionable window"
+          "Happening in 33 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1266,7 +1265,7 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,291 pass) not covered by organiser).",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,320 pass) not covered by organiser).",
       "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
@@ -1277,7 +1276,7 @@
         ],
         "scale": "",
         "bullets": [
-          "Self-funded (flights, hotel stay, ticket (~$1,291 pass) not covered by organiser).",
+          "Self-funded (flights, hotel stay, ticket (~$1,320 pass) not covered by organiser).",
           "Venue: Dubai World Trade Centre (DWTC) (Dubai, UAE).",
           "24 Feb – 25 Feb, 2027 · Dubai, UAE"
         ],
@@ -1333,7 +1332,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 58 days — actionable window"
+          "Happening in 57 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1391,12 +1390,12 @@
           "minNightInr": 7500,
           "maxNightInr": 13000
         },
-        "ticketPriceNote": "~$1,291 pass",
+        "ticketPriceNote": "~$1,320 pass",
         "applyUrl": "",
         "applyLabel": "",
         "flightStatus": "AMD: 3h 20m direct (₹18k–₹30k RT) · BOM: 3h 10m direct (₹17k–₹28k RT)",
         "hotelStatus": "Min 3★ near Dubai World Trade Centre (DWTC): ₹7.5k–₹13k/night (~₹30k–₹52k for 4n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,291 pass) not covered by organiser).",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,320 pass) not covered by organiser).",
         "estimatedOutOfPocketRange": "₹48k–₹82k",
         "estimatedOutOfPocketMinInr": 48000,
         "estimatedOutOfPocketMaxInr": 82000
@@ -1734,68 +1733,84 @@
       }
     },
     {
-      "title": "Investors Startup–Investor Ecosystem",
-      "summary": "Join T-Hub's investor ecosystem to discover innovative startups, co-investor opportunities, and scalable ventures.",
-      "source": "T-Hub Hyderabad",
-      "sourceUrl": "https://www.t-hub.co/investor",
-      "date": "Recent",
-      "location": "Hyderabad, India",
-      "defaultLocation": "Hyderabad, India",
+      "title": "Singapore FinTech Festival 2027",
+      "summary": "The Singapore FinTech Festival (SFF) is the world's largest global gathering of the policy, finance and technology leaders and communities — convening over 70,000 participants from 154 countries to shape the future of financial services.",
+      "source": "Singapore FinTech Festival",
+      "sourceUrl": "https://www.fintechfestival.sg/",
+      "date": "2027-11-10T00:00:00.000Z",
+      "eventStart": "2027-11-10T00:00:00.000Z",
+      "eventEnd": "2027-11-12T00:00:00.000Z",
+      "location": "SG",
       "sourceType": "Official",
-      "discovery": "official-page",
-      "extractionMethod": "Web Scan",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "investors-startup-investor-ecosystem-t-hub-hyderabad",
+      "discovery": "flagship-event",
+      "extractionMethod": "JSON-LD Event",
+      "id": "singapore-fintech-festival-2027-singapore-fintech-festival",
       "tags": [
         "founder"
       ],
-      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$499 pass) not covered by organiser).",
       "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
-        "travelNote": "Est. ₹17.1k–₹30.4k (AMD · 3n)",
+        "travelNote": "Est. ₹64k–₹1.06L (AMD · 4n)",
         "leaders": [
-          "Visionaries"
+          "Heads of State & Central Bank Leaders",
+          "Global Tech CEOs",
+          "Global Finance & Technology Network (GFTN)",
+          "Monetary Authority of Singapore (MAS)"
         ],
-        "scale": "",
+        "scale": "154 countries",
         "bullets": [
-          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-          "Venue: HITEX / HICC / T-Hub, HITEC City (Hyderabad, India).",
-          "Hyderabad, India"
+          "Self-funded (flights, hotel stay, ticket (~$499 pass) not covered by organiser).",
+          "Venue: Singapore EXPO (Halls 1-6) (SG).",
+          "10 Nov – 12 Nov, 2027 · SG · 154 countries"
         ],
-        "whyHandiAds": "Short reach from Gujarat to Hyderabad, India — practical for booking 10+ live founder & investor meetings."
+        "whyHandiAds": "Short reach from Gujarat to SG — practical for booking 10+ live founder & investor meetings."
       },
-      "why": "Short reach from Gujarat to Hyderabad, India — practical for booking 10+ live founder & investor meetings.",
-      "cost": "AMD: 1h 50m direct (₹7.5k–₹13k RT) · BOM: 1h 30m direct (₹6k–₹10.5k RT)",
+      "why": "Short reach from Gujarat to SG — practical for booking 10+ live founder & investor meetings.",
+      "cost": "AMD: 5h 40m direct (₹26k–₹42k RT) · BOM: 5h 30m direct (₹24k–₹38k RT)",
       "nextMoves": [
-        "Check direct flights from Ahmedabad/Mumbai to Hyderabad, India.",
+        "Check direct flights from Ahmedabad/Mumbai to SG.",
         "Request a startup/founder delegate pass before standard pricing closes.",
         "Book 8–10 LinkedIn meetings with exhibitors & founders 2 weeks ahead."
       ],
       "outreach": {
         "people": [
           {
-            "name": "Execution Platform.",
-            "role": "Founder",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Execution%20Platform."
+            "name": "Global Finance & Technology Network (GFTN)",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Global%20Finance%20%26%20Technology%20Network%20(GFTN)"
+          },
+          {
+            "name": "Monetary Authority of Singapore (MAS)",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Monetary%20Authority%20of%20Singapore%20(MAS)"
+          },
+          {
+            "name": "Heads of State & Central Bank Leaders",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Heads%20of%20State%20%26%20Central%20Bank%20Leaders"
+          },
+          {
+            "name": "Global Tech CEOs",
+            "role": "Speaker / Host",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Global%20Tech%20CEOs"
           }
         ],
         "channels": [
           {
             "label": "Speakers on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Investors%20Startup%E2%80%93Investor%20Ecosystem%20speaker",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Singapore%20FinTech%20Festival%202027%20speaker",
             "kind": "linkedin"
           },
           {
             "label": "Agenda & Speakers",
-            "url": "https://www.google.com/search?q=%22Investors%20Startup%E2%80%93Investor%20Ecosystem%22%20speakers%20agenda",
+            "url": "https://www.google.com/search?q=%22Singapore%20FinTech%20Festival%202027%22%20speakers%20agenda",
             "kind": "search"
           },
           {
             "label": "Official Event Page",
-            "url": "https://www.t-hub.co/investor",
+            "url": "https://www.fintechfestival.sg/",
             "kind": "official"
           }
         ]
@@ -1805,14 +1820,13 @@
         "rankKey": "reachable",
         "rankLabel": "Rank 2",
         "rankName": "Near India (Low Travel Cost)",
-        "score": 80,
+        "score": 76,
         "reasons": [
-          "India · Low-cost domestic",
-          "Executive leaders (visionaries)",
+          "Near India · 3-4h direct flight",
+          "Government leaders (policy leaders)",
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
-          "Registration or applications open",
-          "Official organizer source"
+          "Verified flagship summit"
         ],
         "signals": {
           "sponsorship": {
@@ -1820,21 +1834,21 @@
             "evidence": []
           },
           "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
+            "tier": "near",
+            "label": "Near India · 3-4h direct flight"
           },
           "vip": {
-            "level": "executive-role",
+            "level": "head-of-state",
             "names": [],
             "roles": [
-              "visionaries"
+              "policy leaders"
             ],
             "brands": [
-              "google"
+              "stripe",
+              "fintech festival"
             ],
             "evidence": [
-              "visionaries",
-              "google"
+              "policy leaders"
             ]
           },
           "funding": {
@@ -1845,8 +1859,8 @@
         "label": "Rank 2"
       },
       "travelPlan": {
-        "venue": "HITEX / HICC / T-Hub, HITEC City",
-        "nights": 3,
+        "venue": "Singapore EXPO (Halls 1-6)",
+        "nights": 4,
         "isVirtual": false,
         "isLocal": false,
         "coverage": {
@@ -1856,36 +1870,36 @@
           "meals": "unknown"
         },
         "amdFlight": {
-          "duration": "1h 50m direct",
+          "duration": "5h 40m direct",
           "stops": "Direct",
-          "costRange": "₹7.5k–₹13k",
-          "minInr": 7500,
-          "maxInr": 13000
+          "costRange": "₹26k–₹42k",
+          "minInr": 26000,
+          "maxInr": 42000
         },
         "bomFlight": {
-          "duration": "1h 30m direct",
+          "duration": "5h 30m direct",
           "stops": "Direct",
-          "costRange": "₹6k–₹10.5k",
-          "minInr": 6000,
-          "maxInr": 10500
+          "costRange": "₹24k–₹38k",
+          "minInr": 24000,
+          "maxInr": 38000
         },
         "hotelNearVenue": {
-          "area": "HITEC City / Gachibowli (3★ near HITEX)",
-          "perNightRange": "₹3.2k–₹5.8k",
-          "nights": 3,
-          "totalRange": "₹9.6k–₹17.4k",
-          "minNightInr": 3200,
-          "maxNightInr": 5800
+          "area": "Changi / Bugis / Lavender (3★ near EXPO MRT)",
+          "perNightRange": "₹9.5k–₹16k",
+          "nights": 4,
+          "totalRange": "₹38k–₹64k",
+          "minNightInr": 9500,
+          "maxNightInr": 16000
         },
-        "ticketPriceNote": "",
+        "ticketPriceNote": "~$499 pass",
         "applyUrl": "",
         "applyLabel": "",
-        "flightStatus": "AMD: 1h 50m direct (₹7.5k–₹13k RT) · BOM: 1h 30m direct (₹6k–₹10.5k RT)",
-        "hotelStatus": "Min 3★ near HITEX / HICC / T-Hub, HITEC City: ₹3.2k–₹5.8k/night (~₹9.6k–₹17.4k for 3n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
-        "estimatedOutOfPocketRange": "₹17.1k–₹30.4k",
-        "estimatedOutOfPocketMinInr": 17100,
-        "estimatedOutOfPocketMaxInr": 30400
+        "flightStatus": "AMD: 5h 40m direct (₹26k–₹42k RT) · BOM: 5h 30m direct (₹24k–₹38k RT)",
+        "hotelStatus": "Min 3★ near Singapore EXPO (Halls 1-6): ₹9.5k–₹16k/night (~₹38k–₹64k for 4n)",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$499 pass) not covered by organiser).",
+        "estimatedOutOfPocketRange": "₹64k–₹1.06L",
+        "estimatedOutOfPocketMinInr": 64000,
+        "estimatedOutOfPocketMaxInr": 106000
       }
     },
     {
@@ -1986,7 +2000,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 84 days — actionable window"
+          "Happening in 83 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2252,7 +2266,7 @@
         "founder",
         "vip"
       ],
-      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$795 pass) not covered by organiser).",
+      "sponsorship": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
       "distanceFromIndia": "far",
       "highlights": {
         "perks": [],
@@ -2264,7 +2278,7 @@
         ],
         "scale": "",
         "bullets": [
-          "Self-funded (flights, hotel stay, ticket (~$795 pass) not covered by organiser).",
+          "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
           "Venue: Vancouver Convention Centre (Vancouver).",
           "25 May – 28 May, 2027 · Vancouver"
         ],
@@ -2389,12 +2403,12 @@
           "minNightInr": 18000,
           "maxNightInr": 28000
         },
-        "ticketPriceNote": "~$795 pass",
+        "ticketPriceNote": "",
         "applyUrl": "https://vancouver.websummit.com/startups",
         "applyLabel": "Startup Program / Apply",
         "flightStatus": "AMD: 20h–24h (1–2 stops) (₹92k–₹1.45L RT) · BOM: 18h 30m–22h (1-stop) (₹85k–₹1.35L RT)",
         "hotelStatus": "Min 3★ near Vancouver Convention Centre: ₹18k–₹28k/night (~₹90k–₹1.4L for 5n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$795 pass) not covered by organiser).",
+        "fundingSummary": "Self-funded (flights, hotel stay, event ticket not covered by organiser).",
         "estimatedOutOfPocketRange": "₹1.82L–₹2.85L",
         "estimatedOutOfPocketMinInr": 182000,
         "estimatedOutOfPocketMaxInr": 285000
@@ -2496,7 +2510,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 77 days — actionable window"
+          "Happening in 76 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2834,7 +2848,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Curated Calendar",
-          "Happening in 37 days — actionable window"
+          "Happening in 36 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2913,11 +2927,11 @@
       }
     },
     {
-      "title": "Exclusive: Zouk raises Rs 75 Cr from Tata Capital at Rs 805 Cr valuation",
-      "summary": "Zouk has raised Rs 75 crore in its Series C funding round led by Tata Capital. The latest fundraise comes within six months of its pre-Series C round",
+      "title": "Homecare startup KleeNest raises $2.4 Mn led by Sharrp Ventures",
+      "summary": "The proceeds will be deployed towards strengthening the company",
       "source": "Entrackr India",
-      "sourceUrl": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353",
-      "date": "Wed, 23 Dec 2026 13:24:50 +0530",
+      "sourceUrl": "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941",
+      "date": "Mon, 28 Dec 2026 15:42:05 +0530",
       "location": "India",
       "defaultLocation": "India",
       "sourceType": "Trusted India",
@@ -2926,7 +2940,7 @@
       "linkIsWrapper": false,
       "eventStart": "",
       "eventEnd": "",
-      "id": "exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-entrackr",
+      "id": "homecare-startup-kleenest-raises-2-4-mn-led-by-sharrp-ventures-entrackr-india",
       "tags": [
         "ads",
         "founder",
@@ -2940,54 +2954,54 @@
         "leaders": [],
         "scale": "",
         "bullets": [
-          "Closed Rs 805 Cr (Series C) — Zouk.",
-          "The latest fundraise comes within six months of its pre-Series C round"
+          "Closed $2.4 Mn — KleeNest.",
+          "Gurugram-based homecare startup KleeNest has secured $2.4 million in a funding round led by Sharrp Ventures, the investment arm of the Mariwala family."
         ],
         "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
       },
       "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
       "cost": "Remote pitch · India timezone",
       "nextMoves": [
-        "Open Zouk's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Open KleeNest's Meta Ad Library & Google Ads Transparency Center links below.",
         "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
         "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
       ],
       "outreach": {
-        "company": "Zouk",
+        "company": "KleeNest",
         "people": [],
         "channels": [
           {
             "label": "Official Website",
-            "url": "https://zouk.co.in",
+            "url": "https://kleenest.in",
             "kind": "official"
           },
           {
             "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=zouk.co.in",
+            "url": "https://adstransparency.google.com/?region=IN&domain=kleenest.in",
             "kind": "audit"
           },
           {
-            "label": "Company LinkedIn",
-            "url": "https://www.linkedin.com/company/zouk",
-            "kind": "linkedin"
-          },
-          {
             "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Zouk%20founder%20CEO",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=KleeNest%20founder%20CEO",
             "kind": "linkedin"
           },
           {
             "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Zouk%20head%20of%20marketing%20growth%20performance",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=KleeNest%20head%20of%20marketing%20growth%20performance",
             "kind": "linkedin"
           },
           {
             "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Zouk",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=KleeNest",
             "kind": "audit"
+          },
+          {
+            "label": "Company & Press Contact",
+            "url": "https://www.google.com/search?q=%22KleeNest%22%20official%20website%20contact",
+            "kind": "search"
           }
         ],
-        "pitchAngle": "Zouk just closed a $92.5M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "pitchAngle": "KleeNest just closed a $2.4M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
         "indiaBased": true
       },
       "priority": {
@@ -2995,12 +3009,12 @@
         "rankKey": "funding-outreach",
         "rankLabel": "Rank 4",
         "rankName": "Funded Startups (Pitch Leads)",
-        "score": 97,
+        "score": 85,
         "reasons": [
-          "Raised ~$93M — strong paid-growth budget",
+          "Raised ~$2.4M",
           "India-based — same timezone & easy pitch",
           "Paid-acquisition category fit",
-          "Target company: Zouk",
+          "Target company: KleeNest",
           "Core HandiAds performance marketing & ad-tech fit",
           "Major MNC / flagship ecosystem",
           "Trusted publication"
@@ -3023,10 +3037,10 @@
           },
           "funding": {
             "isLead": true,
-            "company": "Zouk",
-            "amountUsd": 92528735.63218391,
-            "amountDisplay": "Rs 805 Cr",
-            "series": "C",
+            "company": "KleeNest",
+            "amountUsd": 2400000,
+            "amountDisplay": "$2.4 Mn",
+            "series": "",
             "investors": [],
             "indiaBased": true
           },
@@ -3035,26 +3049,27 @@
         "label": "Rank 4"
       },
       "dossier": {
-        "company": "Zouk",
-        "website": "https://zouk.co.in",
-        "websiteConfidence": 75,
-        "description": "Online Shopping Site in India: Buy the latest fashion &amp; lifestyle products for men &amp; women online at Zouk. Check out the latest collection of Bags, Wallets, Footwear &amp; Accessories at best price. ✔Indian Fabrics like Ikat ✔PeTA approved 100% Vegan ✔Free Delivery",
-        "city": "Mumbai",
+        "company": "KleeNest",
+        "website": "https://kleenest.in",
+        "websiteConfidence": 30,
+        "description": "home care products - Shop top rated Floor cleaner, washing machine cleaner, toilet cleaner, dishwash liquid cleaner, and bathroom cleaner. Order now and get great discounts!",
+        "city": "Gurugram",
         "people": [],
         "emails": [],
-        "linkedInCompanyUrl": "https://www.linkedin.com/company/zouk",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Zouk",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=zouk.co.in",
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=KleeNest",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=kleenest.in",
         "sources": [
-          "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353",
-          "https://zouk.co.in"
+          "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941",
+          "https://kleenest.in"
         ],
         "notes": [
           "No team names on site — use LinkedIn links.",
-          "No public email listed on site."
+          "No public email listed on site.",
+          "Name-only website match — verify company before emailing."
         ],
-        "corroboration": 5,
-        "conversationOpener": "Hi Zouk — congrats on the $92.5M round (Mumbai). Saw how you position it: \"Online Shopping Site in India: Buy the latest fashion &amp; lifestyle products for men &amp; women online at Zouk.…\". I ran a quick check on Zouk paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+        "corroboration": 1,
+        "conversationOpener": "Hi KleeNest — congrats on the $2.4M round (Gurugram). Saw how you position it: \"home care products - Shop top rated Floor cleaner, washing machine cleaner, toilet cleaner, dishwash liquid cleaner…\". I ran a quick check on KleeNest paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -3186,6 +3201,150 @@
           "Company website not auto-confirmed — use the search links below."
         ],
         "conversationOpener": "Hi Mainr — congrats on the $1.7M round. I ran a quick check on Mainr paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
+      "summary": "Founders are aggressively using AI to automate workflows, which is reshaping entry-level roles, pay and promotions.",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
+      "date": "Tue, 29 Dec 2026 02:34:10 +0000",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "year-of-hiring-reset-unmannd-nets-5-mn-more-inc42-india",
+      "tags": [
+        "ads",
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed $5 Mn — UNMANND.",
+          "Founders are aggressively using AI to automate workflows, which is reshaping entry-level roles, pay and promotions."
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open UNMANND's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "UNMANND",
+        "people": [],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://unmannd.in",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=IN&domain=unmannd.in",
+            "kind": "audit"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=UNMANND%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=UNMANND%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=UNMANND",
+            "kind": "audit"
+          },
+          {
+            "label": "Company & Press Contact",
+            "url": "https://www.google.com/search?q=%22UNMANND%22%20official%20website%20contact",
+            "kind": "search"
+          }
+        ],
+        "pitchAngle": "UNMANND just closed a $5M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 83,
+        "reasons": [
+          "Raised ~$5M — ready to scale acquisition",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: UNMANND",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "UNMANND",
+            "amountUsd": 5000000,
+            "amountDisplay": "$5 Mn",
+            "series": "",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "UNMANND",
+        "website": "https://unmannd.in",
+        "websiteConfidence": 75,
+        "description": "",
+        "city": "",
+        "people": [],
+        "emails": [],
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=UNMANND",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=unmannd.in",
+        "sources": [
+          "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
+          "https://unmannd.in"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links.",
+          "No public email listed on site."
+        ],
+        "corroboration": 2,
+        "conversationOpener": "Hi UNMANND — congrats on the $5M round. I ran a quick check on UNMANND paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
@@ -3332,89 +3491,116 @@
       }
     },
     {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "source": "TechCrunch Startups",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "date": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "location": "Global",
-      "defaultLocation": "",
-      "sourceType": "Trusted Tech",
+      "title": "Five Lasercut raises Rs 20 Cr led by Negen Capital",
+      "summary": "The company will use the proceeds to expand its operations, including investments in land, plant and machinery, along with meeting working capital requirements.",
+      "source": "Entrackr India",
+      "sourceUrl": "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070",
+      "date": "Thu, 24 Dec 2026 11:45:30 +0530",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
       "discovery": "funding-news",
       "extractionMethod": "Funding Feed",
-      "id": "freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools-techcrunch-startups",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "five-lasercut-raises-rs-20-cr-led-by-negen-capital-entrackr-india",
       "tags": [
-        "founder",
         "funding"
       ],
       "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "far",
+      "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
-        "travelNote": "Remote pitch · International brand",
+        "travelNote": "Remote pitch · India timezone",
         "leaders": [],
         "scale": "",
         "bullets": [
-          "Closed $15M — Freebuff.",
-          "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+          "Closed Rs 20 Cr — Five Lasercut.",
+          "Five Lasercut Metal Technology, a precision engineering and manufacturing company, has raised Rs 20 crore in a funding round led by Negen Undiscovered Value Fund, managed by Negen Capital."
         ],
-        "whyHandiAds": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
       },
-      "why": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · International brand",
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
       "nextMoves": [
-        "Open Freebuff's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Open Five Lasercut's Meta Ad Library & Google Ads Transparency Center links below.",
         "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
         "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
       ],
       "outreach": {
-        "company": "Freebuff",
-        "people": [],
+        "company": "Five Lasercut",
+        "people": [
+          {
+            "name": "Akhil Shrimal",
+            "role": "Director",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Akhil%20Shrimal%20Five%20Lasercut"
+          },
+          {
+            "name": "Ishwar Singh Rathore",
+            "role": "Director",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Ishwar%20Singh%20Rathore%20Five%20Lasercut"
+          },
+          {
+            "name": "Arpit Kumar Dixit",
+            "role": "Director",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Arpit%20Kumar%20Dixit%20Five%20Lasercut"
+          },
+          {
+            "name": "Anil Shukla",
+            "role": "Director",
+            "via": "company site",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Anil%20Shukla%20Five%20Lasercut"
+          }
+        ],
         "channels": [
           {
             "label": "Official Website",
-            "url": "https://freebuff.com",
+            "url": "https://fivelasercut.com",
             "kind": "official"
           },
           {
             "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=anywhere&domain=freebuff.com",
+            "url": "https://adstransparency.google.com/?region=IN&domain=fivelasercut.com",
             "kind": "audit"
           },
           {
             "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Freebuff%20founder%20CEO",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Five%20Lasercut%20founder%20CEO",
             "kind": "linkedin"
           },
           {
             "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Freebuff%20head%20of%20marketing%20growth%20performance",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Five%20Lasercut%20head%20of%20marketing%20growth%20performance",
             "kind": "linkedin"
           },
           {
             "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Freebuff",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Five%20Lasercut",
             "kind": "audit"
           },
           {
             "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22Freebuff%22%20official%20website%20contact",
+            "url": "https://www.google.com/search?q=%22Five%20Lasercut%22%20official%20website%20contact",
             "kind": "search"
           }
         ],
-        "pitchAngle": "Freebuff just closed a $15M round. Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": false
+        "pitchAngle": "Five Lasercut just closed a $2.3M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
       },
       "priority": {
         "rank": 4,
         "rankKey": "funding-outreach",
         "rankLabel": "Rank 4",
         "rankName": "Funded Startups (Pitch Leads)",
-        "score": 59,
+        "score": 57,
         "reasons": [
-          "Raised ~$15M — strong paid-growth budget",
-          "Paid-acquisition category fit",
-          "Target company: Freebuff",
+          "Raised ~$2.3M",
+          "India-based — same timezone & easy pitch",
+          "Target company: Five Lasercut",
           "Major MNC / flagship ecosystem",
           "Trusted publication"
         ],
@@ -3424,8 +3610,8 @@
             "evidence": []
           },
           "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
+            "tier": "india",
+            "label": "India · Low-cost domestic"
           },
           "vip": {
             "level": "none",
@@ -3436,381 +3622,60 @@
           },
           "funding": {
             "isLead": true,
-            "company": "Freebuff",
-            "amountUsd": 15000000,
-            "amountDisplay": "$15M",
+            "company": "Five Lasercut",
+            "amountUsd": 2298850.574712644,
+            "amountDisplay": "Rs 20 Cr",
             "series": "",
             "investors": [],
-            "indiaBased": false
+            "indiaBased": true
           },
           "isEvent": false
         },
         "label": "Rank 4"
       },
       "dossier": {
-        "company": "Freebuff",
-        "website": "https://freebuff.com",
-        "websiteConfidence": 100,
-        "description": "One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on any device.",
+        "company": "Five Lasercut",
+        "website": "https://fivelasercut.com",
+        "websiteConfidence": 75,
+        "description": "ISO-certified fiber laser cutting, CNC bending, Hardox wear parts, VIRAT tippers &amp; OEM components. 217,000 sq ft plant in Pithampur, MP. Request a quote.",
         "city": "",
-        "people": [],
-        "emails": [
-          "team@freebuff.com"
-        ],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Freebuff",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=anywhere&domain=freebuff.com",
-        "sources": [
-          "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-          "https://freebuff.com",
-          "https://freebuff.com/contact"
-        ],
-        "notes": [
-          "No team names on site — use LinkedIn links."
-        ],
-        "corroboration": null,
-        "conversationOpener": "Hi Freebuff — congrats on the $15M round. Saw how you position it: \"One free, unlimited AI for everything. Automate tasks with Buffy, code with an AI agent, build websites, and chat on…\". I ran a quick check on Freebuff paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "source": "TechCrunch Startups",
-      "sourceUrl": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "date": "Mon, 14 Dec 2026 17:00:00 +0000",
-      "location": "Global",
-      "defaultLocation": "",
-      "sourceType": "Trusted Tech",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "id": "kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds-techcrunch-startups",
-      "tags": [
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · International brand",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed $8.2M — Kara.",
-          "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks."
-        ],
-        "whyHandiAds": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · International brand",
-      "nextMoves": [
-        "Open Kara's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "Kara",
-        "people": [],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://karalabs.ai",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=anywhere&domain=karalabs.ai",
-            "kind": "audit"
-          },
-          {
-            "label": "Company LinkedIn",
-            "url": "https://www.linkedin.com/company/kara-labs",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Kara%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Kara%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Kara",
-            "kind": "audit"
-          }
-        ],
-        "pitchAngle": "Kara just closed a $8.2M round. Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": false
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 45,
-        "reasons": [
-          "Raised ~$8.2M — ready to scale acquisition",
-          "Paid-acquisition category fit",
-          "Target company: Kara",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "Kara",
-            "amountUsd": 8199999.999999999,
-            "amountDisplay": "$8.2M",
-            "series": "",
-            "investors": [],
-            "indiaBased": false
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "Kara",
-        "website": "https://karalabs.ai",
-        "websiteConfidence": 80,
-        "description": "Kara is advancing engineered diamond for advanced computing, thermal, electronic and quantum systems. Discuss the demands of your application.",
-        "city": "",
-        "people": [],
-        "emails": [
-          "founders@karalabs.ai"
-        ],
-        "linkedInCompanyUrl": "https://www.linkedin.com/company/kara-labs",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=Kara",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=anywhere&domain=karalabs.ai",
-        "sources": [
-          "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-          "https://karalabs.ai",
-          "https://karalabs.ai/about",
-          "https://karalabs.ai/about-us",
-          "https://karalabs.ai/team",
-          "https://karalabs.ai/our-team",
-          "https://karalabs.ai/leadership",
-          "https://karalabs.ai/contact",
-          "https://karalabs.ai/contact-us",
-          "https://karalabs.ai/company"
-        ],
-        "notes": [
-          "No team names on site — use LinkedIn links."
-        ],
-        "corroboration": null,
-        "conversationOpener": "Hi Kara — congrats on the $8.2M round. Saw how you position it: \"Kara is advancing engineered diamond for advanced computing, thermal, electronic and quantum systems. Discuss the…\". I ran a quick check on Kara paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-      "source": "TechCrunch Startups",
-      "sourceUrl": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-      "date": "Mon, 14 Dec 2026 19:20:57 +0000",
-      "location": "Global",
-      "defaultLocation": "",
-      "sourceType": "Trusted Tech",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "id": "clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs-techcrunch-startups",
-      "tags": [
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "far",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · International brand",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed $500M — ClickHouse.",
-          "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year."
-        ],
-        "whyHandiAds": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded growth brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · International brand",
-      "nextMoves": [
-        "Open ClickHouse's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "ClickHouse",
         "people": [
           {
-            "name": "Aaron Katz",
-            "role": "Co-Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Aaron%20Katz%20ClickHouse"
-          },
-          {
-            "name": "Alexey Milovidov Co-Founder",
-            "role": "CEO",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Alexey%20Milovidov%20Co-Founder%20ClickHouse"
-          },
-          {
-            "name": "Alexey Milovidov",
-            "role": "Co-Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Alexey%20Milovidov%20ClickHouse"
-          },
-          {
-            "name": "Yury Izrailevsky Co-Founder",
-            "role": "CTO",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Yury%20Izrailevsky%20Co-Founder%20ClickHouse"
-          },
-          {
-            "name": "Yury Izrailevsky",
-            "role": "Co-Founder",
-            "via": "company site",
-            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Yury%20Izrailevsky%20ClickHouse"
-          }
-        ],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://clickhouse.com",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=anywhere&domain=clickhouse.com",
-            "kind": "audit"
-          },
-          {
-            "label": "Company LinkedIn",
-            "url": "https://www.linkedin.com/company/clickhouseinc",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=ClickHouse",
-            "kind": "audit"
-          }
-        ],
-        "pitchAngle": "ClickHouse just closed a $500M round. Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": false
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 39,
-        "reasons": [
-          "Raised ~$500M — strong paid-growth budget",
-          "Target company: ClickHouse",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "far",
-            "label": "Global · Long-haul flight"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "ClickHouse",
-            "amountUsd": 500000000,
-            "amountDisplay": "$500M",
-            "series": "",
-            "investors": [],
-            "indiaBased": false
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "ClickHouse",
-        "website": "https://clickhouse.com",
-        "websiteConfidence": 100,
-        "description": "ClickHouse is the open, composable platform for data-intensive workloads, from real-time analytics and transactions to observability, security, and AI engineering.",
-        "city": "San Francisco",
-        "people": [
-          {
-            "name": "Aaron Katz",
-            "role": "Co-Founder",
+            "name": "Akhil Shrimal",
+            "role": "Director",
             "via": "company site"
           },
           {
-            "name": "Alexey Milovidov Co-Founder",
-            "role": "CEO",
+            "name": "Ishwar Singh Rathore",
+            "role": "Director",
             "via": "company site"
           },
           {
-            "name": "Alexey Milovidov",
-            "role": "Co-Founder",
+            "name": "Arpit Kumar Dixit",
+            "role": "Director",
             "via": "company site"
           },
           {
-            "name": "Yury Izrailevsky Co-Founder",
-            "role": "CTO",
-            "via": "company site"
-          },
-          {
-            "name": "Yury Izrailevsky",
-            "role": "Co-Founder",
+            "name": "Anil Shukla",
+            "role": "Director",
             "via": "company site"
           }
         ],
         "emails": [],
-        "linkedInCompanyUrl": "https://www.linkedin.com/company/clickhouseinc",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=ClickHouse",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=anywhere&domain=clickhouse.com",
+        "linkedInCompanyUrl": "",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Five%20Lasercut",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=fivelasercut.com",
         "sources": [
-          "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-          "https://clickhouse.com",
-          "https://clickhouse.com/contact",
-          "https://clickhouse.com/company"
+          "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070",
+          "https://fivelasercut.com",
+          "https://fivelasercut.com/about-us",
+          "https://fivelasercut.com/contact-us"
         ],
         "notes": [
           "No public email listed on site."
         ],
-        "corroboration": null,
-        "conversationOpener": "Hi Aaron — congrats on the $500M round (San Francisco). Saw how you position it: \"ClickHouse is the open, composable platform for data-intensive workloads, from real-time analytics and transactions to…\". I ran a quick check on ClickHouse paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+        "corroboration": 4,
+        "conversationOpener": "Hi Akhil — congrats on the $2.3M round. Saw how you position it: \"ISO-certified fiber laser cutting, CNC bending, Hardox wear parts, VIRAT tippers &amp; OEM components. 217,000 sq ft…\". I ran a quick check on Five Lasercut paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
