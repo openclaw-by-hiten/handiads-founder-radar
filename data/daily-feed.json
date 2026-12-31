@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:26:36.079Z",
+  "generatedAt": "2026-12-31T02:09:17.153Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
@@ -11,19 +11,19 @@
     "officialPages": 8,
     "trustedRssFeeds": 13,
     "googleBackupFeeds": 4,
-    "fetchedSignals": 550,
-    "uniqueSignals": 537,
-    "recentSignals": 373,
-    "candidatePagesQueued": 202,
-    "candidatePagesVerified": 193,
+    "fetchedSignals": 552,
+    "uniqueSignals": 541,
+    "recentSignals": 364,
+    "candidatePagesQueued": 196,
+    "candidatePagesVerified": 188,
     "rankedSignals": 99,
-    "finalItems": 19,
+    "finalItems": 17,
     "protocolsUsed": {
       "Official Page Schema": 9,
       "Google News RSS": 1,
       "JSON-LD Event": 4,
       "Curated Calendar": 2,
-      "Funding Feed": 3
+      "Funding Feed": 1
     },
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
@@ -41,7 +41,7 @@
     },
     "rank2": {
       "name": "Near India (Low Travel Cost)",
-      "available": 34,
+      "available": 37,
       "published": 6,
       "topScores": [
         100,
@@ -53,7 +53,7 @@
     },
     "rank3": {
       "name": "MNC VIPs & Heads of State",
-      "available": 21,
+      "available": 20,
       "published": 6,
       "topScores": [
         98,
@@ -65,18 +65,15 @@
     },
     "rank4": {
       "name": "Funded Startups (Pitch Leads)",
-      "available": 4,
-      "published": 3,
+      "available": 1,
+      "published": 1,
       "topScores": [
-        85,
-        85,
-        83,
-        77
+        85
       ]
     },
     "rank5": {
       "name": "Ad Tech & Global Watchlist",
-      "available": 37,
+      "available": 38,
       "published": 1,
       "topScores": [
         50,
@@ -92,8 +89,8 @@
       "name": "Microsoft Events API",
       "type": "json-api",
       "fetched": 12,
-      "candidates": 4,
-      "verified": 4,
+      "candidates": 5,
+      "verified": 5,
       "final": 0,
       "error": ""
     },
@@ -307,27 +304,27 @@
     {
       "name": "Techmeme Events",
       "type": "techmeme",
-      "fetched": 65,
-      "candidates": 61,
-      "verified": 61,
+      "fetched": 64,
+      "candidates": 60,
+      "verified": 60,
       "final": 2,
       "error": ""
     },
     {
       "name": "Luma Bengaluru",
       "type": "luma",
-      "fetched": 12,
-      "candidates": 12,
-      "verified": 12,
+      "fetched": 14,
+      "candidates": 14,
+      "verified": 14,
       "final": 0,
       "error": ""
     },
     {
       "name": "Luma Mumbai",
       "type": "luma",
-      "fetched": 0,
-      "candidates": 0,
-      "verified": 0,
+      "fetched": 1,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -425,8 +422,8 @@
       "name": "Google India Blog",
       "type": "rss",
       "fetched": 20,
-      "candidates": 3,
-      "verified": 3,
+      "candidates": 2,
+      "verified": 2,
       "final": 0,
       "error": ""
     },
@@ -470,8 +467,8 @@
       "name": "Meta Newsroom",
       "type": "rss",
       "fetched": 10,
-      "candidates": 2,
-      "verified": 2,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -479,8 +476,8 @@
       "name": "Salesforce News",
       "type": "rss",
       "fetched": 10,
-      "candidates": 4,
-      "verified": 4,
+      "candidates": 2,
+      "verified": 2,
       "final": 0,
       "error": ""
     },
@@ -488,13 +485,22 @@
       "name": "OpenAI News",
       "type": "rss",
       "fetched": 20,
-      "candidates": 9,
-      "verified": 9,
+      "candidates": 8,
+      "verified": 8,
       "final": 0,
       "error": ""
     },
     {
       "name": "Inc42 India",
+      "type": "rss",
+      "fetched": 20,
+      "candidates": 0,
+      "verified": 0,
+      "final": 0,
+      "error": ""
+    },
+    {
+      "name": "Entrackr India",
       "type": "rss",
       "fetched": 20,
       "candidates": 2,
@@ -503,19 +509,10 @@
       "error": ""
     },
     {
-      "name": "Entrackr India",
-      "type": "rss",
-      "fetched": 20,
-      "candidates": 3,
-      "verified": 3,
-      "final": 2,
-      "error": ""
-    },
-    {
       "name": "YourStory India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 1,
+      "candidates": 0,
       "verified": 0,
       "final": 0,
       "error": ""
@@ -886,7 +883,7 @@
       "title": "Days after India-EU trade deal, Luxembourg Royals to visit Delhi with business delegation",
       "summary": "Days after India-EU trade deal, Luxembourg Royals to visit Delhi with business delegation The Indian Express",
       "source": "Google News · Hosted Buyer & Business Delegations",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDk3VkhzQzJvdkE4ME1JcVBHUHdkb2RncDFuQVFBOU9iSUhjVkphbE9hb3NhdV9OajBqTl9zcGNLNDBwd0lhRzNZaXdrazFtX2EzMXZuWDQ1ZmNCbGt2YTJ6SkMtLVE2LThYeHZDd1ZnMUI2bFdtZFVycFBsbkV4dTd5bEY0RVYzN1RYN0NPYjhVem9VdjJDZnh2dTZ0X3V4WXZUcjJDRVFGbUZ5Y0t1a1NVUk5neHh4azdxYzMtWXp3YlhQUWdqRkFsczZkMnFZMGt5MdIB2wFBVV95cUxQaXBRYl85VlVWYnV6VDJoY3lWeDBUcEk2dDA0SVlnYXk0cDdHSkRaTkZHalo3Z3lCNktvTVpzdmNTVTJZWUhvanJZODEtTldZTWQ2YTBNUDAxWWNaaGlqTzR6QzNCZU50Qm5tN2tndW9SbW9XQmFNblJrTzAtcmp4aGxvRTZwMTJ4SzZpVVlaU1E3RlpLZzEtSE12ZENDQ0U2MGxZN2ZxSXZGcmFFckVnZnZzOHhsWTlZQUdfYkhyNTIwVGtnZ3gtVjhUWkZLaTRNeFNfYzU1akZQaE0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTXlUUVkzdWZNd21vRWFhOHYtbm9tTG1yejFGZGp5RVRCRFFLelJ6TEF2WVlCUUdFd1VHVjVPQ1kzcUFQeDU2TTltalBOeVhnMzYzTDdNT2NqYmxDVG8zLWJEMDJKRDliUEo4RHdPczVNcjREMDVNUDV1eXJGRjJBaWYzZS1GWlBMZHpmQUlUQjBFUlZsT3NCUDYxVnFxWnZROGVRUXN3eUhRaFdkV3BBN0k4a9IBugFBVV95cUxOVlJqa25FZFFwNlp3c01PZDAtVVVVWHdCSld6bnZ1N3FlMUQxR3dBWTZtbWdaaFAyOG11ZXBvclJsN3NsVG84ZG1SeUpUTnpTQWhBWDBsNkFlYVRFa3BzSnI5WW95ZjdwenpxbFkzdXVfVVNFREtFQXQ2dmhOckNfaG9XbnQwU05YeUpINDE4TUlVbF9Jby1NSjcycHBIbXZ5TFBGeGxvQlpvdVRvcnhRTFpraDlfZ2ozbVE?oc=5&hl=en-US&gl=US&ceid=US:en",
       "date": "Tue, 29 Dec 2026 23:50:39 GMT",
       "location": "New Delhi, India",
       "defaultLocation": "India",
@@ -1291,7 +1288,7 @@
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit",
-          "Happening in 32 days — actionable window"
+          "Happening in 31 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1388,7 +1385,7 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,349 pass) not covered by organiser).",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,378 pass) not covered by organiser).",
       "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
@@ -1399,7 +1396,7 @@
         ],
         "scale": "",
         "bullets": [
-          "Self-funded (flights, hotel stay, ticket (~$1,349 pass) not covered by organiser).",
+          "Self-funded (flights, hotel stay, ticket (~$1,378 pass) not covered by organiser).",
           "Venue: Dubai World Trade Centre (DWTC) (Dubai, UAE).",
           "24 Feb – 25 Feb, 2027 · Dubai, UAE"
         ],
@@ -1455,7 +1452,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 56 days — actionable window"
+          "Happening in 55 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1513,12 +1510,12 @@
           "minNightInr": 7500,
           "maxNightInr": 13000
         },
-        "ticketPriceNote": "~$1,349 pass",
+        "ticketPriceNote": "~$1,378 pass",
         "applyUrl": "",
         "applyLabel": "",
         "flightStatus": "AMD: 3h 20m direct (₹18k–₹30k RT) · BOM: 3h 10m direct (₹17k–₹28k RT)",
         "hotelStatus": "Min 3★ near Dubai World Trade Centre (DWTC): ₹7.5k–₹13k/night (~₹30k–₹52k for 4n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,349 pass) not covered by organiser).",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,378 pass) not covered by organiser).",
         "estimatedOutOfPocketRange": "₹48k–₹82k",
         "estimatedOutOfPocketMinInr": 48000,
         "estimatedOutOfPocketMaxInr": 82000
@@ -2123,7 +2120,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 82 days — actionable window"
+          "Happening in 81 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2633,7 +2630,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 75 days — actionable window"
+          "Happening in 74 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2971,7 +2968,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Curated Calendar",
-          "Happening in 35 days — actionable window"
+          "Happening in 34 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -3193,281 +3190,6 @@
         ],
         "corroboration": 1,
         "conversationOpener": "Hi KleeNest — congrats on the $2.4M round (Gurugram). Saw how you position it: \"home care products - Shop top rated Floor cleaner, washing machine cleaner, toilet cleaner, dishwash liquid cleaner…\". I ran a quick check on KleeNest paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "Unilever Ventures leads Rs 15 Cr seed round in Mainrōse",
-      "summary": "Founded last year by Gia Bansal and Samraj Bhatia, Gurugram-based Mainrōse is building a fragrance-led personal care brand. Its portfolio currently includes Eau De Mist,",
-      "source": "Entrackr India",
-      "sourceUrl": "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774",
-      "date": "Thu, 24 Dec 2026 13:58:38 +0530",
-      "location": "India",
-      "defaultLocation": "India",
-      "sourceType": "Trusted India",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "unilever-ventures-leads-rs-15-cr-seed-round-in-mainr-se-entrackr-india",
-      "tags": [
-        "ads",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · India timezone",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed Rs 15 Cr — Mainr.",
-          "Fragrance-first body care brand Mainrōse has raised Rs 15 crore in a seed funding round led by Unilever Ventures."
-        ],
-        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · India timezone",
-      "nextMoves": [
-        "Open Mainr's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "Mainr",
-        "people": [],
-        "channels": [
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Mainr%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=Mainr%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Mainr",
-            "kind": "audit"
-          },
-          {
-            "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22Mainr%22%20official%20website%20contact",
-            "kind": "search"
-          }
-        ],
-        "pitchAngle": "Mainr just closed a $1.7M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": true
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 85,
-        "reasons": [
-          "Raised ~$1.7M",
-          "India-based — same timezone & easy pitch",
-          "Paid-acquisition category fit",
-          "Target company: Mainr",
-          "Core HandiAds performance marketing & ad-tech fit",
-          "Major MNC / flagship ecosystem",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "Mainr",
-            "amountUsd": 1724137.9310344828,
-            "amountDisplay": "Rs 15 Cr",
-            "series": "",
-            "investors": [],
-            "indiaBased": true
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "Mainr",
-        "website": "",
-        "websiteConfidence": 0,
-        "description": "",
-        "city": "",
-        "people": [],
-        "emails": [],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Mainr",
-        "googleAdsUrl": "",
-        "sources": [
-          "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774"
-        ],
-        "notes": [
-          "Company website not auto-confirmed — use the search links below."
-        ],
-        "conversationOpener": "Hi Mainr — congrats on the $1.7M round. I ran a quick check on Mainr paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
-      }
-    },
-    {
-      "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
-      "summary": "Founders are aggressively using AI to automate workflows, which is reshaping entry-level roles, pay and promotions.",
-      "source": "Inc42 India",
-      "sourceUrl": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
-      "date": "Tue, 29 Dec 2026 02:34:10 +0000",
-      "location": "India",
-      "defaultLocation": "India",
-      "sourceType": "Trusted India",
-      "discovery": "funding-news",
-      "extractionMethod": "Funding Feed",
-      "linkIsWrapper": false,
-      "eventStart": "",
-      "eventEnd": "",
-      "id": "year-of-hiring-reset-unmannd-nets-5-mn-more-inc42-india",
-      "tags": [
-        "ads",
-        "founder",
-        "funding"
-      ],
-      "sponsorship": "Client outreach lead (no travel needed)",
-      "distanceFromIndia": "near",
-      "highlights": {
-        "perks": [],
-        "travelNote": "Remote pitch · India timezone",
-        "leaders": [],
-        "scale": "",
-        "bullets": [
-          "Closed $5 Mn — UNMANND.",
-          "Founders are aggressively using AI to automate workflows, which is reshaping entry-level roles, pay and promotions."
-        ],
-        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
-      },
-      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
-      "cost": "Remote pitch · India timezone",
-      "nextMoves": [
-        "Open UNMANND's Meta Ad Library & Google Ads Transparency Center links below.",
-        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
-        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
-      ],
-      "outreach": {
-        "company": "UNMANND",
-        "people": [],
-        "channels": [
-          {
-            "label": "Official Website",
-            "url": "https://unmannd.in",
-            "kind": "official"
-          },
-          {
-            "label": "Google Ads Transparency",
-            "url": "https://adstransparency.google.com/?region=IN&domain=unmannd.in",
-            "kind": "audit"
-          },
-          {
-            "label": "Find Founder on LinkedIn",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=UNMANND%20founder%20CEO",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Head of Growth / Marketing",
-            "url": "https://www.linkedin.com/search/results/people/?keywords=UNMANND%20head%20of%20marketing%20growth%20performance",
-            "kind": "linkedin"
-          },
-          {
-            "label": "Audit Meta Ad Library",
-            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=UNMANND",
-            "kind": "audit"
-          },
-          {
-            "label": "Company & Press Contact",
-            "url": "https://www.google.com/search?q=%22UNMANND%22%20official%20website%20contact",
-            "kind": "search"
-          }
-        ],
-        "pitchAngle": "UNMANND just closed a $5M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
-        "indiaBased": true
-      },
-      "priority": {
-        "rank": 4,
-        "rankKey": "funding-outreach",
-        "rankLabel": "Rank 4",
-        "rankName": "Funded Startups (Pitch Leads)",
-        "score": 83,
-        "reasons": [
-          "Raised ~$5M — ready to scale acquisition",
-          "India-based — same timezone & easy pitch",
-          "Paid-acquisition category fit",
-          "Target company: UNMANND",
-          "Core HandiAds performance marketing & ad-tech fit",
-          "Trusted publication"
-        ],
-        "signals": {
-          "sponsorship": {
-            "level": "none",
-            "evidence": []
-          },
-          "reach": {
-            "tier": "india",
-            "label": "India · Low-cost domestic"
-          },
-          "vip": {
-            "level": "none",
-            "names": [],
-            "roles": [],
-            "brands": [],
-            "evidence": []
-          },
-          "funding": {
-            "isLead": true,
-            "company": "UNMANND",
-            "amountUsd": 5000000,
-            "amountDisplay": "$5 Mn",
-            "series": "",
-            "investors": [],
-            "indiaBased": true
-          },
-          "isEvent": false
-        },
-        "label": "Rank 4"
-      },
-      "dossier": {
-        "company": "UNMANND",
-        "website": "https://unmannd.in",
-        "websiteConfidence": 75,
-        "description": "",
-        "city": "",
-        "people": [],
-        "emails": [],
-        "linkedInCompanyUrl": "",
-        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=UNMANND",
-        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=unmannd.in",
-        "sources": [
-          "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
-          "https://unmannd.in"
-        ],
-        "notes": [
-          "No team names on site — use LinkedIn links.",
-          "No public email listed on site."
-        ],
-        "corroboration": 2,
-        "conversationOpener": "Hi UNMANND — congrats on the $5M round. I ran a quick check on UNMANND paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
