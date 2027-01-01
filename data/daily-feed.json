@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:09:17.153Z",
+  "generatedAt": "2027-01-01T02:27:09.325Z",
   "timezone": "Asia/Kolkata",
   "engineVersion": "2.0-multi-protocol",
   "status": "live-multi-protocol-verified",
@@ -11,19 +11,19 @@
     "officialPages": 8,
     "trustedRssFeeds": 13,
     "googleBackupFeeds": 4,
-    "fetchedSignals": 552,
-    "uniqueSignals": 541,
-    "recentSignals": 364,
-    "candidatePagesQueued": 196,
-    "candidatePagesVerified": 188,
-    "rankedSignals": 99,
-    "finalItems": 17,
+    "fetchedSignals": 549,
+    "uniqueSignals": 535,
+    "recentSignals": 351,
+    "candidatePagesQueued": 187,
+    "candidatePagesVerified": 179,
+    "rankedSignals": 97,
+    "finalItems": 20,
     "protocolsUsed": {
       "Official Page Schema": 9,
       "Google News RSS": 1,
       "JSON-LD Event": 4,
       "Curated Calendar": 2,
-      "Funding Feed": 1
+      "Funding Feed": 4
     },
     "newsApiEnabled": false,
     "theNewsApiEnabled": false
@@ -41,7 +41,7 @@
     },
     "rank2": {
       "name": "Near India (Low Travel Cost)",
-      "available": 37,
+      "available": 33,
       "published": 6,
       "topScores": [
         100,
@@ -65,15 +65,18 @@
     },
     "rank4": {
       "name": "Funded Startups (Pitch Leads)",
-      "available": 1,
-      "published": 1,
+      "available": 4,
+      "published": 4,
       "topScores": [
-        85
+        85,
+        77,
+        77,
+        75
       ]
     },
     "rank5": {
       "name": "Ad Tech & Global Watchlist",
-      "available": 38,
+      "available": 37,
       "published": 1,
       "topScores": [
         50,
@@ -89,8 +92,8 @@
       "name": "Microsoft Events API",
       "type": "json-api",
       "fetched": 12,
-      "candidates": 5,
-      "verified": 5,
+      "candidates": 3,
+      "verified": 3,
       "final": 0,
       "error": ""
     },
@@ -133,7 +136,7 @@
     {
       "name": "STEP Conference Dubai",
       "type": "flagship-schema",
-      "fetched": 1,
+      "fetched": 0,
       "candidates": 0,
       "verified": 0,
       "final": 0,
@@ -313,9 +316,9 @@
     {
       "name": "Luma Bengaluru",
       "type": "luma",
-      "fetched": 14,
-      "candidates": 14,
-      "verified": 14,
+      "fetched": 11,
+      "candidates": 11,
+      "verified": 11,
       "final": 0,
       "error": ""
     },
@@ -340,9 +343,9 @@
     {
       "name": "Luma Singapore",
       "type": "luma",
-      "fetched": 8,
-      "candidates": 8,
-      "verified": 8,
+      "fetched": 9,
+      "candidates": 9,
+      "verified": 9,
       "final": 0,
       "error": ""
     },
@@ -422,8 +425,8 @@
       "name": "Google India Blog",
       "type": "rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -467,8 +470,8 @@
       "name": "Meta Newsroom",
       "type": "rss",
       "fetched": 10,
-      "candidates": 1,
-      "verified": 1,
+      "candidates": 0,
+      "verified": 0,
       "final": 0,
       "error": ""
     },
@@ -476,8 +479,8 @@
       "name": "Salesforce News",
       "type": "rss",
       "fetched": 10,
-      "candidates": 2,
-      "verified": 2,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -485,8 +488,8 @@
       "name": "OpenAI News",
       "type": "rss",
       "fetched": 20,
-      "candidates": 8,
-      "verified": 8,
+      "candidates": 5,
+      "verified": 5,
       "final": 0,
       "error": ""
     },
@@ -494,9 +497,9 @@
       "name": "Inc42 India",
       "type": "rss",
       "fetched": 20,
-      "candidates": 0,
-      "verified": 0,
-      "final": 0,
+      "candidates": 2,
+      "verified": 2,
+      "final": 2,
       "error": ""
     },
     {
@@ -505,7 +508,7 @@
       "fetched": 20,
       "candidates": 2,
       "verified": 2,
-      "final": 1,
+      "final": 2,
       "error": ""
     },
     {
@@ -557,8 +560,8 @@
       "name": "Google News · Gujarat Business & Startup Expos",
       "type": "google-rss",
       "fetched": 20,
-      "candidates": 2,
-      "verified": 2,
+      "candidates": 1,
+      "verified": 1,
       "final": 0,
       "error": ""
     },
@@ -1288,7 +1291,7 @@
           "Founder program / accelerator track",
           "Major MNC / flagship ecosystem",
           "Verified flagship summit",
-          "Happening in 31 days — actionable window"
+          "Happening in 30 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1385,7 +1388,7 @@
         "ads",
         "founder"
       ],
-      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,378 pass) not covered by organiser).",
+      "sponsorship": "Self-funded (flights, hotel stay, ticket (~$1,407 pass) not covered by organiser).",
       "distanceFromIndia": "near",
       "highlights": {
         "perks": [],
@@ -1396,7 +1399,7 @@
         ],
         "scale": "",
         "bullets": [
-          "Self-funded (flights, hotel stay, ticket (~$1,378 pass) not covered by organiser).",
+          "Self-funded (flights, hotel stay, ticket (~$1,407 pass) not covered by organiser).",
           "Venue: Dubai World Trade Centre (DWTC) (Dubai, UAE).",
           "24 Feb – 25 Feb, 2027 · Dubai, UAE"
         ],
@@ -1452,7 +1455,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 55 days — actionable window"
+          "Happening in 54 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -1510,12 +1513,12 @@
           "minNightInr": 7500,
           "maxNightInr": 13000
         },
-        "ticketPriceNote": "~$1,378 pass",
+        "ticketPriceNote": "~$1,407 pass",
         "applyUrl": "",
         "applyLabel": "",
         "flightStatus": "AMD: 3h 20m direct (₹18k–₹30k RT) · BOM: 3h 10m direct (₹17k–₹28k RT)",
         "hotelStatus": "Min 3★ near Dubai World Trade Centre (DWTC): ₹7.5k–₹13k/night (~₹30k–₹52k for 4n)",
-        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,378 pass) not covered by organiser).",
+        "fundingSummary": "Self-funded (flights, hotel stay, ticket (~$1,407 pass) not covered by organiser).",
         "estimatedOutOfPocketRange": "₹48k–₹82k",
         "estimatedOutOfPocketMinInr": 48000,
         "estimatedOutOfPocketMaxInr": 82000
@@ -2120,7 +2123,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 81 days — actionable window"
+          "Happening in 80 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2630,7 +2633,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Verified flagship summit",
-          "Happening in 74 days — actionable window"
+          "Happening in 73 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -2968,7 +2971,7 @@
           "Major MNC / flagship ecosystem",
           "Registration or applications open",
           "Curated Calendar",
-          "Happening in 34 days — actionable window"
+          "Happening in 33 days — actionable window"
         ],
         "signals": {
           "sponsorship": {
@@ -3190,6 +3193,450 @@
         ],
         "corroboration": 1,
         "conversationOpener": "Hi KleeNest — congrats on the $2.4M round (Gurugram). Saw how you position it: \"home care products - Shop top rated Floor cleaner, washing machine cleaner, toilet cleaner, dishwash liquid cleaner…\". I ran a quick check on KleeNest paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Tradomate Raises $2.5 Mn To Build Broking Business",
+      "summary": "The analytics startup is moving into stockbroking, with brokerage expected to become its main revenue source",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/",
+      "date": "Thu, 31 Dec 2026 10:29:38 +0000",
+      "location": "Bengaluru, India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "tradomate-raises-2-5-mn-to-build-broking-business-inc42-india",
+      "tags": [
+        "ads",
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed $2.5 Mn — Tradomate.",
+          "The analytics startup is moving into stockbroking, with brokerage expected to become its main revenue source"
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open Tradomate's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "Tradomate",
+        "people": [],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://tradomate.com",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=IN&domain=tradomate.com",
+            "kind": "audit"
+          },
+          {
+            "label": "Company LinkedIn",
+            "url": "https://www.linkedin.com/company/tradomateone",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Tradomate%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Tradomate%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Tradomate",
+            "kind": "audit"
+          }
+        ],
+        "pitchAngle": "Tradomate just closed a $2.5M round (Bengaluru, India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 77,
+        "reasons": [
+          "Raised ~$2.5M",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: Tradomate",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "Tradomate",
+            "amountUsd": 2500000,
+            "amountDisplay": "$2.5 Mn",
+            "series": "",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "Tradomate",
+        "website": "https://tradomate.com",
+        "websiteConfidence": 75,
+        "description": "Experience the future of trading with Tradomate. Access AI-powered screener, backtesting, and data analysis for intelligent trading.",
+        "city": "Bangalore",
+        "people": [],
+        "emails": [
+          "contact@tradomate.one"
+        ],
+        "linkedInCompanyUrl": "https://www.linkedin.com/company/tradomateone",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Tradomate",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=tradomate.com",
+        "sources": [
+          "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/",
+          "https://tradomate.com"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links."
+        ],
+        "corroboration": 3,
+        "conversationOpener": "Hi Tradomate — congrats on the $2.5M round (Bangalore). Saw how you position it: \"Experience the future of trading with Tradomate. Access AI-powered screener, backtesting, and data analysis for…\". I ran a quick check on Tradomate paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
+      "summary": "Drivers4Me has raised $2 Mn in a pre-Series A round co-led by IPV, Firstport Capital, 888VC Fund, and VC Grid",
+      "source": "Inc42 India",
+      "sourceUrl": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
+      "date": "Thu, 31 Dec 2026 08:47:36 +0000",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform-inc42-india",
+      "tags": [
+        "ads",
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed $2 Mn (Series A) — Drivers4Me.",
+          "Drivers4Me has raised $2 Mn in a pre-Series A round co-led by IPV, Firstport Capital, 888VC Fund, and VC Grid"
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open Drivers4Me's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "Drivers4Me",
+        "people": [],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://drivers4me.com",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=IN&domain=drivers4me.com",
+            "kind": "audit"
+          },
+          {
+            "label": "Company LinkedIn",
+            "url": "https://in.linkedin.com/company/drivers4me",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Find Founder on LinkedIn",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Drivers4Me%20founder%20CEO",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Drivers4Me%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Drivers4Me",
+            "kind": "audit"
+          }
+        ],
+        "pitchAngle": "Drivers4Me just closed a $2M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 77,
+        "reasons": [
+          "Raised ~$2M (Series A)",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: Drivers4Me",
+          "Core HandiAds performance marketing & ad-tech fit",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "Drivers4Me",
+            "amountUsd": 2000000,
+            "amountDisplay": "$2 Mn",
+            "series": "A",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "Drivers4Me",
+        "website": "https://drivers4me.com",
+        "websiteConfidence": 75,
+        "description": "Book a verified car driver in minutes. On-demand, outstation &amp; subscription driver services in Kolkata, Delhi, Bangalore, Mumbai &amp; Hyderabad. Live tracking.",
+        "city": "Kolkata",
+        "people": [],
+        "emails": [
+          "contact@drivers4me.com",
+          "support@drivers4me.com"
+        ],
+        "linkedInCompanyUrl": "https://in.linkedin.com/company/drivers4me",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=Drivers4Me",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=drivers4me.com",
+        "sources": [
+          "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
+          "https://drivers4me.com",
+          "https://drivers4me.com/about",
+          "https://drivers4me.com/contact-us"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links."
+        ],
+        "corroboration": 4,
+        "conversationOpener": "Hi Drivers4Me — congrats on the $2M round (Kolkata). Saw how you position it: \"Book a verified car driver in minutes. On-demand, outstation &amp; subscription driver services in Kolkata, Delhi…\". I ran a quick check on Drivers4Me paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
+      }
+    },
+    {
+      "title": "Exclusive: ProcMart raises Rs 50 Cr from Fundamentum and Alteria Capital",
+      "summary": "B2B procurement marketplace ProcMart has raised Rs 50 crore ($5.3 million) through a mix of equity and debt from existing investors Fundamentum and Alteria Capital.",
+      "source": "Entrackr India",
+      "sourceUrl": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138",
+      "date": "Thu, 31 Dec 2026 11:09:26 +0530",
+      "location": "India",
+      "defaultLocation": "India",
+      "sourceType": "Trusted India",
+      "discovery": "funding-news",
+      "extractionMethod": "Funding Feed",
+      "linkIsWrapper": false,
+      "eventStart": "",
+      "eventEnd": "",
+      "id": "exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-entrackr",
+      "tags": [
+        "founder",
+        "funding"
+      ],
+      "sponsorship": "Client outreach lead (no travel needed)",
+      "distanceFromIndia": "near",
+      "highlights": {
+        "perks": [],
+        "travelNote": "Remote pitch · India timezone",
+        "leaders": [],
+        "scale": "",
+        "bullets": [
+          "Closed Rs 50 Cr — ProcMart.",
+          "B2B procurement marketplace ProcMart has raised Rs 50 crore ($5.3 million) through a mix of equity and debt from existing investors Fundamentum and Alteria Capital."
+        ],
+        "whyHandiAds": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch."
+      },
+      "why": "Newly funded Indian brand — run a quick Meta/Google ad audit and send a sharp founder pitch.",
+      "cost": "Remote pitch · India timezone",
+      "nextMoves": [
+        "Open ProcMart's Meta Ad Library & Google Ads Transparency Center links below.",
+        "Spot 1 concrete creative, hook, or funnel gap in their current live ads.",
+        "Send the customized 3-line founder DM below with a 60-second Loom audit offer."
+      ],
+      "outreach": {
+        "company": "ProcMart",
+        "people": [
+          {
+            "name": "Anish Popli",
+            "role": "Founder",
+            "linkedInUrl": "https://www.linkedin.com/search/results/people/?keywords=Anish%20Popli%20ProcMart"
+          }
+        ],
+        "channels": [
+          {
+            "label": "Official Website",
+            "url": "https://procmart.com",
+            "kind": "official"
+          },
+          {
+            "label": "Google Ads Transparency",
+            "url": "https://adstransparency.google.com/?region=IN&domain=procmart.com",
+            "kind": "audit"
+          },
+          {
+            "label": "Company LinkedIn",
+            "url": "https://www.linkedin.com/company/procmart",
+            "kind": "linkedin"
+          },
+          {
+            "label": "LinkedIn: Anish Popli",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=Anish%20Popli%20ProcMart",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Head of Growth / Marketing",
+            "url": "https://www.linkedin.com/search/results/people/?keywords=ProcMart%20head%20of%20marketing%20growth%20performance",
+            "kind": "linkedin"
+          },
+          {
+            "label": "Audit Meta Ad Library",
+            "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=ProcMart",
+            "kind": "audit"
+          }
+        ],
+        "pitchAngle": "ProcMart just closed a $5.7M round (India). Check their Meta Ad Library creatives first, spot 1 creative or landing-page leak, and send a 3-line teardown to the founder or growth lead.",
+        "indiaBased": true
+      },
+      "priority": {
+        "rank": 4,
+        "rankKey": "funding-outreach",
+        "rankLabel": "Rank 4",
+        "rankName": "Funded Startups (Pitch Leads)",
+        "score": 75,
+        "reasons": [
+          "Raised ~$5.7M — ready to scale acquisition",
+          "India-based — same timezone & easy pitch",
+          "Paid-acquisition category fit",
+          "Target company: ProcMart",
+          "Major MNC / flagship ecosystem",
+          "Trusted publication"
+        ],
+        "signals": {
+          "sponsorship": {
+            "level": "none",
+            "evidence": []
+          },
+          "reach": {
+            "tier": "india",
+            "label": "India · Low-cost domestic"
+          },
+          "vip": {
+            "level": "none",
+            "names": [],
+            "roles": [],
+            "brands": [],
+            "evidence": []
+          },
+          "funding": {
+            "isLead": true,
+            "company": "ProcMart",
+            "amountUsd": 5747126.436781609,
+            "amountDisplay": "Rs 50 Cr",
+            "series": "",
+            "investors": [],
+            "indiaBased": true
+          },
+          "isEvent": false
+        },
+        "label": "Rank 4"
+      },
+      "dossier": {
+        "company": "ProcMart",
+        "website": "https://procmart.com",
+        "websiteConfidence": 75,
+        "description": "",
+        "city": "Noida",
+        "people": [],
+        "emails": [],
+        "linkedInCompanyUrl": "https://www.linkedin.com/company/procmart",
+        "metaAdLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IN&q=ProcMart",
+        "googleAdsUrl": "https://adstransparency.google.com/?region=IN&domain=procmart.com",
+        "sources": [
+          "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138",
+          "https://procmart.com",
+          "https://procmart.com/contact",
+          "https://procmart.com/contact-us"
+        ],
+        "notes": [
+          "No team names on site — use LinkedIn links.",
+          "No public email listed on site."
+        ],
+        "corroboration": 3,
+        "conversationOpener": "Hi ProcMart — congrats on the $5.7M round (Noida). I ran a quick check on ProcMart paid acquisition funnel from HandiAds (Gujarat) and spotted 2 quick CAC wins worth testing as you scale spend this quarter. Open to a 60-second Loom audit?"
       }
     },
     {
